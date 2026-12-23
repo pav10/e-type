@@ -673,3 +673,53 @@ c*(E0[π⁵]) ⊂ Z. Then min L* ≥ 6 ⇔ every such cover has degree ≥ 96. N
 (a) compute the Dieudonné module of Jac(C) (Cartier operator on u² + u = t^65) to make Z explicit and look for a
 height formula for such covers; (b) attack the μ-weighted problem for C directly, using its invariance under
 E/A, the scalings, and right multiplication by the quaternion units.
+
+### 8.13 Dieudonné-module route (23 Dec 2026): complete 2-adic theory from the curve; archimedean step open
+
+**Dieudonné module of J = Jac C** (`scripts/mw128_dieudonne.py`). The eigenbasis e_w (w ∈ ℤ/65∖0) for t ↦ ζt has
+holomorphic weights S = {1..32}, and F e_w = p^{[w∈S]}·unit·e_{2w}. The ×2-orbits are four of length 12 (Φ65,
+from 1, 3, 7, 11), one of length 12 (Φ13) and one of length 4 (Φ5); each orbit has half its weights holomorphic,
+so J is supersingular. The largest superspecial submodule is D′ = ⊕ p^{a_w} W e_w, with the a_w forced by
+FD′ = VD′. Its colength is **log₂|Z| = 46**, where Z = ker(J → E0^32), with orbit lengths 15, 9, 9, 9, 3, 1.
+This matches the prediction from det MW128 = 2^120 (Nrd H′ = |Z|² = 2^92) and so independently confirms the
+quaternionic model. Z is deepest at a single eigenline (weight 64, a = 3).
+
+**Geometric dictionary.** For P ∈ L let E″ ⊂ J be the elliptic curve P†(E0). Then Z ∩ E″ = E″[π^j] with
+j = j(P) ∈ {1..5}, and j(P) ≥ j ⇔ P ∈ π^{j−1}L*. Hence
+
+  min L* = min over P of ĥ(P) / 2^{j(P)−1}.
+
+j ≥ 1 always holds: every elliptic curve in J meets Z, which is the geometric reason the heights are even.
+- **Proved:** j ≤ 2 gives ĥ/2^{j−1} ≥ 11, and j = 3 gives ≥ 6 (mod-4 argument).
+- **Open:** j = 4 needs ĥ ≥ 48, i.e. no P ∈ π³L* with ĥ ∈ {24, 32, 40}. j = 5 needs ĥ ≥ 96, i.e. no P ∈ 4L* with
+  ĥ ≤ 88. Equivalently, a curve E″ with |Z ∩ E″| = 16 has Θ·E″ ≥ 48, and one with |Z ∩ E″| = 32 has Θ·E″ ≥ 96.
+
+**Forced divisibility** (`scripts/mw128_depth.py`). A map ψ = P† gives π-valuations v_w of ψ*(e_w) with
+v_{2w} = v_w + 1 − 2s_w, and depth j means v_w ≥ j − 2a_w. So depth j forces the orbit-o piece of P into
+π^{t_o(j)}:
+
+  j:            1  2  3  4  5
+  Φ65 orbit 1:  0  0  0  0  0
+  Φ65 orbit 3:  0  0  0  1  2      (orbit 7 and Φ13: the same)
+  Φ65 orbit 11: 0  1  2  3  4      (Φ5: the same)
+
+These predict log₂[L : L ∩ π^{j−1}L*] = 0, 16, 32, 84, 136, and **all five match** the lattice computation
+exactly. The curve alone determines the entire 2-adic structure of MW128 and its dual.
+
+**Ideal-lattice structure.** φ commutes with the scalings, so L⊗ℚ = K65 ⊕ K13 ⊕ K5 with K_d = ℚ(ζ_d, √−2) (CM,
+degrees 96, 24, 8), each one-dimensional. MW128 is a glue of three ideal lattices, glued only at 5 and 13
+(2-adically it is an orthogonal sum): L ∩ V13 = √10·Leech (min 40), L ∩ V5 = √13·E8 (min 26), plus a degree-96
+ideal lattice N = L ∩ V65. Depth 5 is the prime-ideal condition 𝔓₃²𝔓₇²𝔓₁₁⁴ on the N-component (𝔓₁ unconstrained),
+together with π² and π⁴ on the Leech and E8 components.
+
+**De Rham form of depth ≥ 2.** It says c*H¹_dR(E0) ⊂ span{e_u : a_{−u} ≥ 1}. For c*ω = dx(t) this kills only
+the t²², t²⁶, t³⁰ terms. The real condition is on c*η (classes of weights 33–64), which may use only weights
+{33, 34, 35, 36, 37, 41, 45, 49, 50, 51, 53, 57, 61}. Depth 4–5 needs the same at W₂/W₃ precision
+(de Rham–Witt), i.e. conditions on Witt lifts of x(t).
+
+**Why this is still not a proof.** The depth condition differs across the four primes above 2 in ℚ(ζ65). Each
+of them is fixed by complex conjugation, so no similitude realises it (only π^k does), and there is no scaling
+argument. AM–GM on the degree-96 ideal lattice gives only γ ≥ 96/rd(K65) ≈ 96/99. The small pieces contribute
+little (|P13|² ≥ 6.4, |P5|² ≥ 2.5 at depth 5), because their projections are small (min 8/5 and 2/13; glue at
+5 and 13). The missing ingredient is a *height formula sensitive to depth*: from the Witt-lift conditions on
+x(t), show that a depth-4 or depth-5 point has many poles (P·O ≥ 13, resp. ≥ 37, since ĥ = 22 + 2 P·O).
