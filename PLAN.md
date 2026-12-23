@@ -811,3 +811,38 @@ unknowns p (10 coefficients, two fixed by E₃₃ and E₁₇) and D (degree 4),
 
 Note: a plain BKZ-20 probe of L₄ (`scripts/mw128_L4_bkz.py`) only reaches norm 288, while L₄ contains
 π³-images of minimal points at norm 176. It is not informative at the norms in question.
+
+### 8.16 Height 40 (four poles): enumeration status (23 Dec 2026)
+
+**Reduction at ∞** (`scripts/mw128_ct_support_tail.py`, now with the b-range bug fixed). With
+p = Σ g_i t^i over i ∈ {16, 10, 9, 8, 6, 5, 4, 2, 1, 0}, tail g_{−k} = p_{k−1}/c and p_j = Σ t_i^j:
+- E₄₁, E₃₇, E₂₇: g₉³ = g₁₆⁶e₁⁴, g₁₀⁴ = g₉g₁₆⁶, g₅ = g₉⁴/g₁₆⁶ (with e₁ = Σ t_i); E₂₉ and E₂₃ then hold.
+- E₁₅ holds identically (it filters nothing). E₃₃: g₁ = c·g₈⁴/g₁₆².
+- E₂₅, E₁₉, E₂₁ are jointly F₂-affine in (g₈, e₃, g₆, e₄), with e₂ = 0 after a translation. That leaves a
+  2¹⁶-point affine space for each (g₁₆, e₁).
+- E₁₇, E₁₃, E₁₁, E₉, E₇ are affine in (g₄, g₂, g₀).
+- In every case found, the remaining ∞-equations, the trace and the pole divisibility then hold
+  automatically.
+
+For e₁ = 0, squarefreeness forces e₃ ≠ 0 and e₂, e₃ are translation-invariant. Every solution found has
+D = t⁴ + e₃t, so the poles form an F₂-subspace.
+
+The point is recovered from y = Y/D³ with Y² + D³Y = X³ + (t⁶⁵ + a₆)D⁶ (F₂-linear). Then
+⟨P, Q⟩ = 20 − deg gcd(X − x_Q D², Y − y_Q D³), checked against `pair` (`scripts/mw128_ct40_point.py`).
+
+**Results:**
+- **e₁ = 0 branch, complete** for the 6 representatives of g₁₆ (`scripts/mw128_ct40_e10.py`,
+  results/mw128_ct40_e10.json): 112 solutions (80, 8, 16, 8, 0, 0). **All have depth 2.**
+- **e₁ ≠ 0 branch:** one slice done completely (g₁₆ = 11, e₁ = 3531, g₉ = 3487;
+  results/mw128_ct40_slice_11_3531.json): 3 stage-1 points × 4 F₄-shifts. **All depth 2.**
+  Sixteen further random slices (150 samples each) found no other hits.
+- Not done: the remaining roughly 24 500 e₁ ≠ 0 slices, at about 330 core-seconds each in Python. A C port should
+  bring this to hours.
+
+**Observation (unproved):** every height-32 c·t point has depth 3, and every height-40 c·t point
+found has depth 2. No parity obstruction exists: q₄ = ĥ/8 mod 2 takes both values on L₄ ∩ πL and does not descend
+to D₄.
+
+**Outlook.** Depth 5 (heights 56–88, 12–28 poles) is out of reach of this kind of enumeration. A depth criterion
+on (p, D) is needed, for example from the Witt-vector (W₂/W₃) refinement of the de Rham criterion.
+A cheaper test for depth ≥ 3: if P′ is a height-32 c·t point (depth 3), then depth P ≥ 3 ⇔ sel(π⁻¹(P − P′)) ∈ D₂.
