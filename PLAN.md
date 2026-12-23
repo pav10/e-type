@@ -560,3 +560,12 @@ No product reaches 10; the split norm (= ℤ-min of J, 10–16) is never the obs
 rank-88 pattern pushed one step too far: there the same construction gives 8, which is extremal at 88;
 at 96 it stays at ≤ 8 although J is denser. Larger d makes it worse (d = 39: norm 4 in 82 % of the pairs),
 in line with §8.1 (small O_K-sections of E8 when d grows).
+
+### 8.9 C3, rank 96: A2 ⊗ P48 — the d = 11 case is dead by a split vector
+
+Over ℤ[(1+√−11)/2] the only rank-2 Hermitian unimodular brick with hmin 2 is T = [[2, η], [η̄, 2]], and the
+O_K-structure on P48n is P ⊗ T (Coulangeon–Nebe, P a Leech structure). So T ⊗ P48n ≅ P ⊗ (T ⊗ T).
+Computed: T ⊗ T is a rank-8 lattice of det 11⁴ with **min 4** (12 minimal vectors), i.e. hmin(T ⊗ T) = 2.
+With hmin(P) = 2 the split vector p ⊗ w has Hermitian norm 4, ℤ-norm **8 < 10**: every T ⊗ P48n is dead,
+with no search. C3 needs a P48 with an O_K-structure that is not of the form P ⊗ T (P48p, P48q, P48m, or
+P48n over another field), together with a brick A with hmin(A ⊗ A-type sections) large.
