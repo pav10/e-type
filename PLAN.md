@@ -201,7 +201,7 @@ BKZ-50 kills (rigorous: explicit vectors) and survivors, `A ⊗ Leech`:
 | K | bricks used (hmin) | Leech structures | candidates | killed by BKZ | BKZ survivors |
 |---|---|---|---|---|---|
 | ℚ(√−5) | 3 even bricks (4) | 359 | 1077 | 1035 | 42, all killed exactly (below) |
-| ℚ(√−6) | 4 even bricks (4) | 348 | 1392 | 1378 | 14 (all brick #6, not free) |
+| ℚ(√−6) | 4 even bricks (4) | 348 | 1392 | 1378 | 14 (all brick #6, not free), all killed exactly (below) |
 | ℚ(√−43) | 1 brick (5) | 357 (m = 28, 21) | 357 | 357 (mostly norm 6) | 0 |
 | ℚ(√−43) | 11 bricks (4) | 357 | 3927 | all dead: explicit norm-8 vectors (see below) | 0 |
 | ℚ(√−67) | 2 bricks (6) | — | — | Leech structures not yet computed (PARI stack) | — |
@@ -248,6 +248,12 @@ Exact follow-up (BKZ survivors are not evidence; §4.1.1):
   so 1 ⊗ U⁻¹ carries that vector over (`scripts/d20_transfer.py`); BKZ-70 alone stops at 10
   there. All 42 vectors were rechecked by `D=20 scripts/verify_secX.py 3 4 5`: integral in
   A ⊗_{O_K} P, norm 8, 0 failures. Vectors: `results/secX_d20_{3,4,5}.jsonl`.
+- **All 14 ℚ(√−6) survivors killed** (23 Dec 2026; all brick 6, raw Leech indices
+  0, 7, 10, 13, 25, 27, 61, 79, 136, 196, 217, 223, 232, 254 via `D=24 scripts/survivors.py`).
+  Brick 6 has a saturated rank-2 section X of det 3. X ⊗ P (rank 48) gives norm **6** for
+  Leech 0, 7, 25, 136 and norm 8 for the other ten; BKZ-60 on the full rank-96 lattice had
+  missed even the norm-6 vectors. Rechecked by `D=24 scripts/verify_secX.py 6`: 14 records,
+  norms {6: 4, 8: 10}, 0 failures. Vectors: `results/secX_d24_6.jsonl`.
 - BKZ with rerandomised bases is *weaker* than plain BKZ here (d = 19 control:
   best 12 over 12 tries vs. 10), so no cheap heuristic screen is available.
 
