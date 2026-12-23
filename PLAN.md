@@ -550,8 +550,9 @@ and attacked by BKZ-60 with no early stop; vectors recomputed with Python intege
 | d | E8-structures | J with ℤ-min ≥ 10 | pairs screened | shortest found |
 |---|---|---|---|---|
 | 15 | 5 | 1 | 5 | 8 (all) |
-| 19 | 5 | 29 | ≥ 145 | 4, 6, 8 |
-| 23 | 9 | 95 | ≥ 130 of 855 | 4, 6, 8 |
+| 19 | 5 | 29 | 145 (all) | 4, 6, 8 |
+| 23 | 9 | 95 | ≥ 302 of 855 | 4, 6, 8 |
+| 35 | 7 | 3 | 21 (all) | 4, 6, 8 |
 | 39 | 10 | 22 | 220 (all) | 4 (180), 6, 8 |
 | 20, 24, 31, 47 | | 0 (none, or every degree-24 bnfinit timed out) | 0 | |
 
