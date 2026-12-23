@@ -766,3 +766,48 @@ In the open cases the frame identity alone is satisfiable: non-fixing b need onl
 translations on the depth-3 classes of the Q_b (D₂ is 48-dimensional and not translation-fixed), or an explicit
 analysis of points with Selmer class c·t (x ≡ c·t modulo Elkies' equivalence) via the Artin–Schreier canonical form
 of x³ + t^65 + a6.
+
+### 8.15 The class-c·t points (23 Dec 2026): structure theorem, and depth 4 at height 32 excluded
+
+The Selmer class of P is x(P) mod K² (additive, checked). Including every odd coefficient
+(t¹, t³, …, t²¹) confirms that the deep classes D₄ = D₅ are **exactly x ≡ c·t mod K²**, with all other odd
+coefficients zero. So write x = c·t + g² with g ∈ K and c ≠ 0, and put the curve in the form
+v² + v = g³ + ctg + ctg⁴ + c³t³ + t⁶⁵ + a₆ (y = g³ + ctg + v).
+
+**Structure theorem** (local Artin–Schreier reduction; rigorous):
+1. *At ∞.* g has a pole of order exactly 16, with g₁₆⁴ = 1/c. Otherwise the odd term t^{4d+1} (d = −ord_∞ g ≥ 17)
+   or t⁶⁵ (d ≤ 15) cannot be cancelled. The contribution to P·O at ∞ is 5.
+2. *At finite poles.* Every pole of g is simple: for e ≥ 2 the s^{1−4e} term of c·s·g⁴ is uncancelled. Every
+   residue is exactly 1/c (the s⁻³ condition r³ + c r⁴ = 0). So g = p(t) + c⁻¹·D′/D, with D squarefree of degree n.
+3. **ĥ(P) = 32 + 2n.** In particular every non-π-divisible point of depth ≥ 4 has ĥ ≥ 32.
+4. *Support of p.* At ∞, p ∈ span{t¹⁶, t¹⁰, t⁹, t⁸, t⁶, t⁵, t⁴, t², t, 1}
+   (`scripts/mw128_ct_support_tail.py`). If n = 0, then p = g is **additive plus a constant**:
+   g₁₆t¹⁶ + g₈t⁸ + g₄t⁴ + g₂t² + g₁t + g₀ (`scripts/mw128_ct_support.py`).
+5. *Pole condition* (the s⁻¹ condition): S_i := Σ_{j≠i} 1/(t_i − t_j) satisfies S_i² = c²Ψ(t_i), with
+   Ψ = p⁸ + p² + c⁴t⁴ + c·t + (p′)⁴/c⁴. Equivalently **D | (D^[2])² + c²·Ψ·(D′)²** (D^[2] = second Hasse derivative).
+
+Items 2, 3 and 5 and the support in item 4 were checked on five points P₁ + φ(R) with 24 or 30 poles
+(`gp/mw128_ct_polecheck.gp`; φ(x, y) = (x², y² + t⁶⁵ + a₆)).
+
+**Height 32 (n = 0), complete** (`scripts/mw128_ct32.py`, `scripts/mw128_ct32_depth.py`, results/mw128_ct32.json):
+- E₃₃ and E₁₇ give g₁ and g₂; E₉ and E₁ are F₂-affine in g₄ and g₀; E₅, E₃ and Tr(g₀³) = 1 are tests.
+- One g₁₆ per orbit of μ₁₉₅ × Gal (6 orbits) gives 916 224 x-solutions, about 6·10⁸ in all. The Galois and
+  μ₁₉₅ images g₁₆ = 2, 4 reproduce their representatives' counts.
+- Translations act by x ↦ x + κ_b (κ_b additive in b). So c_b = 0 off a 32-element W, consistent with the frame
+  identity. Orbits of translations and F₄-shifts give 7158 classes of 128 points each.
+- **Every class has depth exactly 3.** The depth comes from exact lattice coordinates via
+  ⟨P, Q⟩ = 16 − deg gcd(x_P − x_Q, y_P − y_Q) for 128 independent minimal Q, checked against `pair`.
+
+**Theorem.** No point of depth ≥ 4 has height ≤ 32 (heights 24 and 32 are both excluded). Hence every
+non-π-divisible depth-4 point has ĥ ≥ 40. On the layer L₃ of L*, norms 3 and 4 do not occur.
+
+**Status of min L* ≥ 6.** Proved apart from:
+- depth 4, height 40 (n = 4 simple poles), i.e. norm 5;
+- depth 5, heights 56–88 (n = 12–28 poles), i.e. norms 3.5–5.5.
+
+Heights 40–88 of depth ≥ 4 all have the form above with n = 4, …, 28. The next step is to enumerate n = 4:
+unknowns p (10 coefficients, two fixed by E₃₃ and E₁₇) and D (degree 4), subject to the conditions at ∞
+(now involving the power sums of the poles) and the divisibility in item 5.
+
+Note: a plain BKZ-20 probe of L₄ (`scripts/mw128_L4_bkz.py`) only reaches norm 288, while L₄ contains
+π³-images of minimal points at norm 176. It is not informative at the norms in question.
