@@ -206,6 +206,13 @@ BKZ-50 kills (rigorous: explicit vectors) and survivors, `A ⊗ Leech`:
 | ℚ(√−43) | 12 bricks (4) | 357 | 4284 | running | 424 of the first 3132 |
 | ℚ(√−67) | 2 bricks (6) | — | — | Leech structures not yet computed (PARI stack) | — |
 
+Family-level kill over ℚ(√−43), hmin-4 bricks (certificates supplied externally,
+checked independently by `scripts/verify_d43_family.py`): bricks 3, 4, 5, 17, 19, 20,
+26, 27 each contain a, b with h(a,a) = 4, h(b,b) = 12, h(a,b) = 2ω; every one of the
+357 Leech structures contains norm-4 y, z with z ≡ Jy (mod 2). Then t = a⊗x + b⊗y,
+x = (z − Jy)/2, lies in the tensor product and has norm exactly 8 in all
+8 × 357 = 2856 pairs (0 failures). Remaining hmin-4 bricks: 6, 7, 18 (raw indices).
+
 A larger brick minimum does **not** help: the hmin-5 brick over ℚ(√−43) gives
 vectors of norm 6, shorter than the hmin-3/4 bricks.
 
