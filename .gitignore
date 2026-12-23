@@ -38,3 +38,5 @@ logs/z120_*.log
 logs/c2_*.log
 logs/mw128_*.log
 logs/g6k_*.log
+logs/tb_*.log
+logs/mw128_*.log
