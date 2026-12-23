@@ -486,7 +486,7 @@ even, level 5) and attacked by BKZ-60; every vector is recomputed with Python in
 |---|---|---|
 | (a) N16 (min 6) ⊗ rank-4 brick, hmin 3 | no rank-16 block of min 6 for any d: all have min ≤ 4 (kissing 240 for the best). Guided neighbour walks in the Hermitian genus stall at 48 (d = 19) and 16 (d = 23) vectors of norm 4 | not reached |
 | (c) B8 (5-modular, min 4, kissing 120) ⊗ J8 (unimodular, ℤ-min ≥ 10) | d = 23: 1 pair, d = 35: 14 pairs | ≤ 12 (LLL alone) |
-| (d) E8-structure ⊗ J (ℤ-det (5d)⁸, ℤ-min ≥ 18), the rank-88 pattern | d = 15: 35 pairs, 19: 10, 23: 18, 31: 228, 35: 140, 39: 20, 43: 184; none for d = 8, 11, 20, 24, 40 (d = 47 not finished) | **12** at best (d = 15, 23, 31, 35, 43); 8 for d = 19, 39 |
+| (d) E8-structure ⊗ J (ℤ-det (5d)⁸, ℤ-min ≥ 18), the rank-88 pattern | d = 15: 35 pairs, 19: 10, 23: 18, 31: 228, 35: 140, 39: 20, 43: 184, 47: 540; none for d = 8, 11, 20, 24, 40 | **14** at best (4 pairs at d = 47, BKZ-60 upper bound); 12 for d = 15, 23, 31, 35, 43; 8 for d = 19, 39 |
 
 No survivor, and no near miss: the best lattices have vectors of norm 12, two thirds of the target. A first
 reading of 16 for 19 pairs was the early-stop artefact above; with it removed they give 8–12.
