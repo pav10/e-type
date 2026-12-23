@@ -577,3 +577,25 @@ HNF(P)/d of each target and recomputes the norm: 8 for all three (`results/c2_tr
 Two lessons: the nine E8-structures over ℚ(√−23) fall into only a few O_K-classes (deduplicate across
 fields, and against the conjugate structure), and BKZ-60 at rank 96 misses norm-8 vectors in two of three
 copies of the same lattice, so a BKZ value of 10 means nothing without a section or isometry argument.
+
+### 8.10 Mordell–Weil lattices; MW128 and its dual (23 Dec 2026, in progress)
+
+Record lattices below 100 (Nebe–Sloane table via search snippets; Chen arXiv:1110.1950): the Mordell–Weil
+family y² = x³ + t^{p+1} + 1 (p ≡ 2 mod 3; rank 2p−2, min (p+1)/3, det p^{(p−5)/3}) gives γ/√n = 0.83 (56),
+0.90 (80), 0.93 (92), 0.96 (104); Γ72 gives 0.94. No known lattice below 100 has γ ≥ √n, so none can be a
+witness: γ(L)γ(L*) ≤ γ_record² < n. Above 100 the first crossing is **MW128** (Elkies, arXiv:math/0011171):
+rank 128, even, det 2^120, min 22, γ = 11.49 > √128 = 11.31. It is a witness iff min(L*) ≥ 128/22 = 5.82.
+
+Construction (`gp/mw128.gp`, `scripts/mw128_build.py`): E: y² + y = x³ + t^65 + a6 over F_4096(t), height
+= deg x; Elkies' minimal point (stabiliser of order 24) and its images under t ↦ ζt, t ↦ t + b (with
+y ↦ y + g_b), the 24 automorphisms of E0. 220 minimal points span a lattice of **rank 128, even, det 2^120**:
+exactly MW128. Generator matrices (order 65, 3, translations, E0-automorphisms, and the isogeny φ with
+φ² = −2, φᵀGφ = 2G) in `results/mw128_gens.json`.
+
+Dual: L*/L ≅ (ℤ/2)^72 × (ℤ/4)^24; L* ⊂ ¼L, not ⊂ π^{-3}L (π = φ); norms of L* lie in ½ℤ.
+- Order-2 classes: u = v/2 with Gv ≡ 0 mod 2; that sublattice has all norms ≡ 0 mod 4, so u·u ≥ 24/4 = 6 (proof).
+- Order-4 classes: open. Every probe so far gives ≥ 6:
+  L*^{⟨s13⟩} = √13·E8 (min 26), L*^{⟨s5⟩} = (5/2)·Leech (min 10, 196560 vectors),
+  L*^{⟨tr⟩} rank 64 (BKZ finds 6), L*^{⟨tr1,tr9⟩} rank 32 exact min 8 (146880 vectors, as BW32).
+  min L* = 6 would give min(L)·min(L*) = 132 > 128: **MW128 would be non-E-type**. A single dual vector of
+  norm 5.5 gives 121 and kills it. Deciding this is the current task.
