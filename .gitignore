@@ -29,3 +29,7 @@ logs/verify_secX_d43_*.log
 logs/secX_d20_*.log
 logs/bkz_d20_*.log
 logs/secX_d24_*.log
+logs/c1_*.log
+logs/control_rank*.log
+results/c1_blocks_*.json
+results/control88_J*.json

@@ -40,6 +40,24 @@ def ideal_family(K, m, c="1", reduce_pol=True, maxsol=4):
     return [lll(R[i][2], R[i][3][0]) for i in range(len(R))]
 
 
+def modular_family(K, m, ell, maxsol=4):
+    """Ideal lattices (I, alpha) over L = Q(zeta_m, eta) with alpha * I * conj(I) * Diff_L = C for every
+    ideal C with C * conj(C) = (ell): Z-lattices of det ell^(deg/2) with O_K-structure, candidates for
+    ell-modular lattices.  Returns [(G, J)] LLL-reduced (not deduplicated)."""
+    N, t = _K(K)
+    pari("P = polcompositum(polcyclo(%d), x^2 - %d*x + %d)[1]" % (m, t, N))
+    deg = int(pari("poldegree(P)")); ph = int(pari("eulerphi(%d)" % m))
+    if deg not in (ph, 2 * ph):
+        return []
+    pari("P = polredbest(P); P = subst(P, x, t); bnf = bnfinit(P, 1); et = Mod(nfroots(bnf.nf, x^2 - %d*x + %d)[1], P);" % (t, N))
+    nC = int(pari("CC = norm_ideals(bnf.nf, cm_conj(bnf.nf), %d); #CC" % ell))
+    out = []
+    for k in range(1, nC + 1):
+        R = pari("ideal_lattices(bnf, CC[%d], [et], %d)" % (k, maxsol))
+        out += [lll(R[i][2], R[i][3][0]) for i in range(len(R))]
+    return out
+
+
 def leech_structures(K, ms=(13, 21, 28, 36), verbose=True):
     """Leech lattices with an O_K-structure, found as ideal lattices over
     Q(zeta_m, eta), phi(m) = 12.  Even unimodular rank 24 without roots = Leech."""

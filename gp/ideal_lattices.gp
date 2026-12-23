@@ -121,3 +121,14 @@ kron(A, B) =
 { my(ra = matsize(A)[1], ca = matsize(A)[2], rb = matsize(B)[1], cb = matsize(B)[2]);
   matrix(ra * rb, ca * cb, i, j, A[(i - 1) \ rb + 1, (j - 1) \ cb + 1] * B[(i - 1) % rb + 1, (j - 1) % cb + 1]);
 }
+
+\\ All integral ideals C of L with C * conj(C) = (l)  (l a rational prime): the possible "(c)" for
+\\ l-modular ideal lattices.  s = cm_conj(nf).
+norm_ideals(nf, s, l) =
+{ my(P = idealprimedec(nf, l), n = #P, out = List(), C, T = idealhnf(nf, l));
+  forvec (e = vector(n, i, [0, P[i].e]),
+    C = idealhnf(nf, 1);
+    for (i = 1, n, if (e[i], C = idealmul(nf, C, idealpow(nf, P[i], e[i]))));
+    if (idealmul(nf, C, nfgaloisapply(nf, lift(s), C)) == T, listput(out, C)));
+  Vec(out);
+}
