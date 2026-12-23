@@ -463,3 +463,32 @@ class-field-tower witness (rank ≈ 7040). Writing tasks; no search.
 Stated plainly: every target here is a new density record in its dimension, so the prior for
 each single candidate is low. The campaign is ordered so that failures are cheap, explicit and
 informative, and so that a survivor is believable because the controls passed.
+
+### 8.5 Status after the first pass (23 Dec 2026)
+
+**Controls.**
+- Rank 88 (arXiv:2609.15633), `scripts/control_rank88.py`: E rebuilt from the printed Hermitian Gram over
+  ℤ[(1+√−23)/2] (even unimodular, 240 roots), J = all three ideal classes of ℚ(ζ23) from our own code
+  (ℤ-min 12, kissing 506 / 1012 / 1012). E ⊗ J is even unimodular of rank 88 and BKZ-60 finds norm 8 and
+  nothing shorter in all three; split vectors have norm 12. Passed.
+- Γ72, `scripts/control_rank72.py`: Barnes (det 7³, min 4, kissing 42) ⊗ the 14 Leech structures from
+  ℚ(ζ13, √−7): shortest found 8 in all 14. Passed on the positive side only: this family contains no bad
+  sibling (the qfisom deduplication of Leech structures was too slow and is skipped here).
+- P48n: BKZ control as before (§3). Not redone with the section tools.
+- A bug found on the way: `bkz_shortest(target=…)` stops at the target, so a screen with kill target T
+  reports T for anything ≤ T. All screens now run with no early stop when the *value* matters.
+
+**C1, rank 64, 5-modular genus, target min 18.** Building blocks are ideal lattices over ℚ(ζ_m, √−d)
+(`modular_family`, `norm_ideals` in `gp/ideal_lattices.gp`); every product is checked (rank 64, det 5³²,
+even, level 5) and attacked by BKZ-60; every vector is recomputed with Python integers.
+
+| variant | blocks found | best minimum reached (target 18) |
+|---|---|---|
+| (a) N16 (min 6) ⊗ rank-4 brick, hmin 3 | no rank-16 block of min 6 for any d: all have min ≤ 4 (kissing 240 for the best). Guided neighbour walks in the Hermitian genus stall at 48 (d = 19) and 16 (d = 23) vectors of norm 4 | not reached |
+| (c) B8 (5-modular, min 4, kissing 120) ⊗ J8 (unimodular, ℤ-min ≥ 10) | d = 23: 1 pair, d = 35: 14 pairs | ≤ 12 (LLL alone) |
+| (d) E8-structure ⊗ J (ℤ-det (5d)⁸, ℤ-min ≥ 18), the rank-88 pattern | d = 15: 35 pairs, 19: 10, 23: 18, 31: 228, 35: 140, 39: 20, 43: ≥ 128; none for d = 8, 11, 20, 24, 40 | **12** at best (d = 15, 23, 31, 35, 43); 8 for d = 19, 39 |
+
+No survivor, and no near miss: the best lattices have vectors of norm 12, two thirds of the target. A first
+reading of 16 for 19 pairs was the early-stop artefact above; with it removed they give 8–12.
+Not covered yet: J over composita with totally real octic fields (class group too slow; needs `twist`
+sampling), rank-16 blocks of min 6 from non-ideal constructions, variant (b) (d = 43, 67).

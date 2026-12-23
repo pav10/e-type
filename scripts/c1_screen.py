@@ -34,7 +34,7 @@ for k, (var, B, J) in enumerate(pairs):
     tag = "%s: %s(m=%s, %s) (x) %s(m=%s, %s)" % (var, B["kind"], B["m"], tuple(B["inv"][:2]), J["kind"], J["m"], tuple(J["inv"][:2]))
     if not ok:
         print("%s: NOT in the genus (rank %d, det %s, even %s)" % (tag, len(G), pari.factor(pari.matdet(G)), is_even(G)), flush=True); continue
-    t0 = time.time(); nr, x = bkz_shortest(G, block=block, target=16, input_coords=True)
+    t0 = time.time(); nr, x = bkz_shortest(G, block=block, target=2, input_coords=True)   # no early stop
     Gi = [[int(G[a, b]) for b in range(64)] for a in range(64)]; x = [int(e) for e in x]
     n = sum(x[a] * Gi[a][b] * x[b] for a in range(64) for b in range(64)); assert n == nr
     split = B["inv"][0] * J["inv"][0] // 2

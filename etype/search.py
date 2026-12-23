@@ -40,20 +40,23 @@ def ideal_family(K, m, c="1", reduce_pol=True, maxsol=4):
     return [lll(R[i][2], R[i][3][0]) for i in range(len(R))]
 
 
-def modular_family(K, m, ell, maxsol=4):
-    """Ideal lattices (I, alpha) over L = Q(zeta_m, eta) with alpha * I * conj(I) * Diff_L = C for every
-    ideal C with C * conj(C) = (ell): Z-lattices of det ell^(deg/2) with O_K-structure, candidates for
-    ell-modular lattices.  Returns [(G, J)] LLL-reduced (not deduplicated)."""
+def modular_family(K, m, ell, maxsol=4, extra="1", pol=None):
+    """Ideal lattices (I, alpha) over L = Q(zeta_m, eta) (or, with `pol` a GP polynomial expression in x,
+    over the compositum of Q[x]/(pol) and K) with  alpha * I * conj(I) * Diff_L = C * extra  for every ideal C
+    with C * conj(C) = (ell)  (ell = 1: C = (1)).  `extra`: GP expression in `et`, e.g. "2*et-1" = sqrt(-d).
+    Returns [(G, J)] LLL-reduced (not deduplicated), J = multiplication by eta."""
     N, t = _K(K)
-    pari("P = polcompositum(polcyclo(%d), x^2 - %d*x + %d)[1]" % (m, t, N))
-    deg = int(pari("poldegree(P)")); ph = int(pari("eulerphi(%d)" % m))
-    if deg not in (ph, 2 * ph):
-        return []
+    pari("P = polcompositum(%s, x^2 - %d*x + %d)[1]" % (pol if pol else "polcyclo(%d)" % m, t, N))
+    deg = int(pari("poldegree(P)"))
+    if pol is None:
+        ph = int(pari("eulerphi(%d)" % m))
+        if deg not in (ph, 2 * ph):
+            return []
     pari("P = polredbest(P); P = subst(P, x, t); bnf = bnfinit(P, 1); et = Mod(nfroots(bnf.nf, x^2 - %d*x + %d)[1], P);" % (t, N))
-    nC = int(pari("CC = norm_ideals(bnf.nf, cm_conj(bnf.nf), %d); #CC" % ell))
+    nC = int(pari("CC = %s; #CC" % ("[idealhnf(bnf.nf, 1)]" if ell == 1 else "norm_ideals(bnf.nf, cm_conj(bnf.nf), %d)" % ell)))
     out = []
     for k in range(1, nC + 1):
-        R = pari("ideal_lattices(bnf, CC[%d], [et], %d)" % (k, maxsol))
+        R = pari("ideal_lattices(bnf, idealmul(bnf.nf, CC[%d], %s), [et], %d)" % (k, extra, maxsol))
         out += [lll(R[i][2], R[i][3][0]) for i in range(len(R))]
     return out
 
