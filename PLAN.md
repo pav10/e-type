@@ -518,3 +518,24 @@ rank 2: ζ51 3.6·10⁶, ζ64 9.6·10⁹, ζ68 2.8·10⁸, ζ80 3.5·10⁷, ζ96
 Only rank 2 over ℚ(ζ120) (5 ramified, so no large factor at 5 is forced) is within reach: ≥ 6.6·10⁷ classes,
 too many to enumerate here but a realistic target for random neighbour sampling with a cheap minimum filter.
 The local factors at 2, 3, 5 for that genus are not yet worked out.
+
+### 8.7 Rank 2 over ℤ[ζ120] (23 Dec 2026): first sampling, negative
+
+Tools: `etype/cyc.py` (Kneser neighbours at degree-one primes of ℤ[ζ_m] computed from the trace form and the
+matrix of ζ only), `scripts/z120_start.py`, `scripts/z120_walk.py`.
+
+- Rank-1 lattices (ideal lattices of ℚ(ζ120), rank 32, det 5¹⁶): of the 25 ideals C with C·C̄ = (5) only one
+  gives any; best (min 8, kissing 21600), also (min 4, kissing 480). `results/z120_rank1.json`.
+- Starts for rank 2 (rank 64, det 5³², even, ζ120 acting; both checked): I ⊥ I for the min-8 ideal lattice,
+  and E8 ⊗_ℤ B8 with ζ8 ⊗ ζ15 (min 8).
+- Four annealed walks at the primes above 241, score = BKZ-40 upper bound for the minimum (BKZ-60 above 12;
+  BKZ-20 is unreliable here, it reports 16 where BKZ-30 finds 12). About 9 s per neighbour.
+  After ≥ 200 neighbours: **every lattice has min ≤ 12**, almost all exactly "12 found", none at 14.
+- This matches the Siegel mean: the expected number of vectors of norm ≤ N in this genus is
+  V₆₄·N³²/5¹⁶, i.e. about 20 for N = 10, 6.9·10³ for N = 12 (58 orbits of ζ120), 6.9·10⁷ for N = 16.
+  A generic member therefore has min 12 with dozens of orbits of minimal vectors; min 14 already needs a
+  10⁻²⁵-type deviation, and the genus has only about 10⁸ classes. Random or annealed sampling cannot reach
+  18 here; only a lattice with much larger symmetry could, and then it should be built directly.
+
+Stop rule applied: sampling in this genus is closed. What remains for rank 64 is a construction with a large
+prescribed group (quaternionic / group-theoretic, as for the known extremal lattices), not a genus search.
