@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kill  A (x)_{O_K} P  (Q(sqrt-43), rank 96) through the rank-48 lattices  X (x) P,
+"""Kill  A (x)_{O_K} P  (rank 96; field from env D = 43, 20, 24, 19; default 43) through the rank-48 lattices  X (x) P,
 X a saturated rank-2 O_K-section of the brick A (X (x) P is a sublattice of A (x) P).
 
 1. Saturated sections X of A spanned by pairs of brick vectors of norm <= 2*HB, Hermitian det <= DMAX,
@@ -15,12 +15,13 @@ from fractions import Fraction as F
 from etype.search import *
 from etype.certify import ok_basis
 from etype.core import _kron
-K = (11, 1); N, t = K; D = disc(K)
+FIELDS = {43: (11, 1), 20: (5, 0), 24: (6, 0), 19: (5, 1)}
+DD = int(os.environ.get("D", 43)); K = FIELDS[DD]; N, t = K; D = disc(K)
 i = int(sys.argv[1])
 arg = sys.argv[2]
 LST = list(range(*map(int, arg.split(":")))) if ":" in arg else [int(x) for x in arg.split(",")]
 DMAX = F(sys.argv[3]) if len(sys.argv) > 3 else F(6); HB = int(sys.argv[4]) if len(sys.argv) > 4 else 10
-B = json.load(open(os.path.join(RES, "bricks_d43_m4.json")))[i]
+B = json.load(open(os.path.join(RES, "bricks_d%d_m4.json" % DD)))[i]
 A, JA = pari(B["G"]), pari(B["J"])
 def np_(M): return np.array([[int(M[r, c]) for c in range(len(M))] for r in range(len(M))], dtype=np.int64)
 An, JAn = np_(A), np_(JA)
@@ -33,23 +34,24 @@ for k1 in range(len(VA)):
         if pari.matrank(M) < 4: continue
         Q = pari.matrixqz(M, -2)
         GQ = pari.mattranspose(Q) * A * Q
-        det = F(str(pari.matdet(GQ)))                        # = 43^2 dW^2
-        dW = F(int(round(float(det) ** 0.5)), 43)
+        det = F(str(pari.matdet(GQ)))                        # = (d dW)^2
+        dW = F(int(round(float(det) ** 0.5)), D)              # det_Z = (d * dW)^2
         if dW > DMAX: continue
         JQ = pari.matsolve(Q, JA * Q)
-        if any(dW == s[0] and pari.qfisom([GQ, GQ * (2 * JQ - t)], [s[2], s[2] * (2 * s[3] - t)]) != 0 for s in secs):
+        inv = (dW, tuple(int(pari.qfminim(GQ, 2 * h, 0)[0]) for h in range(4, HB + 1)))   # cheap isometry invariant
+        if any(inv == s[4] and pari.qfisom([GQ, GQ * (2 * JQ - t)], [s[2], s[2] * (2 * s[3] - t)]) != 0 for s in secs):
             continue
-        secs.append((dW, Q, GQ, JQ))
+        secs.append((dW, Q, GQ, JQ, inv))
 secs.sort(key=lambda s: s[0])
 print("brick %d: %d saturated rank-2 sections with det <= %s (from vectors of h <= %d); dets %s"
       % (i, len(secs), DMAX, HB, [str(s[0]) for s in secs]), flush=True)
-leech = load("leech_d43.json")
-out = os.path.join(RES, "secX_d43_%d.jsonl" % i)
+leech = load("leech_d%d.json" % DD)
+out = os.path.join(RES, "secX_d%d_%d.jsonl" % (DD, i))
 EXACT = bool(os.environ.get("EXACT"))
 for j in LST:
     t0 = time.time(); P = leech[j]; G, J = P["G"], P["J"]
     res = {"brick": i, "leech": j}
-    for si, (dW, Q, GQ, JQ) in enumerate(secs):
+    for si, (dW, Q, GQ, JQ, _) in enumerate(secs):
         # X (x) P inside A (x) P: projection of (Q Z^4) (x) Z^24
         Pm = -(_kron(JA, pari.matid(24)) + _kron(pari.matid(8), J) - t * pari.matid(192)) * _kron(2 * JA - t * pari.matid(8), pari.matid(24))
         Bx = pari.mathnf(Pm * _kron(Q, pari.matid(24)))         # D * (X (x) P) in V_A (x) V_P coordinates
