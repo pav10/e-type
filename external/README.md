@@ -41,3 +41,14 @@ The manuscript itself does not claim extremality (shells 4, 6, 8 stated as open)
   component P-norms (|a1|², |a2|², |b1|², |b2|²) = (12, 22, 10, 12), total 56,
   b ≡ F a (mod 7), and (56)/7 = 8 by their formula (1.2).  This violates their
   criterion (8.1) (total ≥ 70), so **min(L_F) = 8: the candidate is not extremal.**
+
+# External candidate 3: "conductor-520" rank-96 Gram matrix (supplied by the user, Dec 2026)
+
+- `rank96-conductor520-gram.m` — the supplied Magma file (Gram matrix G and a norm-10 witness).
+- `c520_G96.txt`, `c520_witness_norm10.txt` — the same data in PARI format. Checked: symmetric,
+  even, det 1, positive definite; the supplied witness has norm 10.
+- `c520_short_vector.txt` — a vector of norm **8** (found by BKZ-60 in 166 s; rechecked with plain
+  Python integers). **The lattice is not extremal.**
+- `c520_norm8_check.m` — Magma snippet verifying it (load the supplied file first).
+- Norm 6: a BKZ search up to block 70 is run separately (`logs/c520_norm6.log`); not finding a
+  norm-6 vector would not prove there is none.
