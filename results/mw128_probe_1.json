@@ -1,0 +1,26 @@
+[
+{
+"word": "gal^1 E5 tr1tr2tr3tr7tr8tr9tr10",
+"rank": 6,
+"det": "2985984",
+"count55": 0
+},
+{
+"word": "gal^5 E6 tr3tr5tr7tr9tr10",
+"rank": 8,
+"det": "2985984",
+"count55": 0
+},
+{
+"word": "gal^6 tr4tr5tr6tr8tr9tr10",
+"rank": 32,
+"det": "4294967296",
+"count55": 0
+},
+{
+"word": "gal^9 s^51 tr0tr4tr5tr11",
+"rank": 16,
+"det": "4294967296",
+"count55": 0
+}
+]

@@ -65,3 +65,9 @@ aut_E0(P, u, s) =
 w5 = z^(4095/5);
 X0(A) = t^22+t^21+(A^8+1)*t^20+t^19+(A^8+A)*t^18+A*t^17+(A^3+A^2+A)*t^16+t^14+t^13+(A^3+1)*t^12+t^11+(A^3+A+1)*t^10+(A+1)*t^9+(A^2+A)*t^8+(A^3+A^2+A)*t^6+(A^4+1)*t^5+(A+1)*t^4+A^4*t^3+t^2+(A^2+1)*t+(A^2+A);
 P0x = X0(w5); P0 = [[P0x, 1 + 0*g], [ASsolve(P0x^3 + F), 1 + 0*g]];
+
+\\ Galois automorphism: Frobenius c -> c^2 on the constants, (x, y) -> (x^s, y^s + a6)
+\\ (valid since (y^s + a6)^2 + (y^s + a6) = x^s^3 + t^65 + a6^2 + a6^2 + a6 ... ; order 24 on M, s^12 = -1)
+frobc(c) = if (type(c) == "t_POL", Pol(apply(e -> e^2, Vec(c)), 't), c^2);
+frobr(r) = [frobc(r[1]), frobc(r[2])];
+aut_gal(P) = if (P === "O", P, [frobr(P[1]), fadd(frobr(P[2]), [a6, 1])]);

@@ -33,12 +33,15 @@ G0 = pari(json.load(open(R + "/results/mw128_gram.json"))["G"]); assert pari("G"
 print("points and basis rebuilt  (%.0fs)" % (time.time() - t0), flush=True)
 # BB: lattice basis in terms of the rational basis PTS[ix].  An automorphism s: coordinates of s(PTS[ix[i]]) are
 # GB^-1 * (pairings with PTS[ix]); matrix on the lattice basis = BB^-1 * S * BB.
+# usage: mw128_gens.py [name ...]   (no names: all generators; names: compute only these and merge into the json)
 auts = {"s65": "aut_scale(P, 1)", "w": "aut_E0(P, z^1365, 0*g)", "e1": "aut_E0(P, 1+0*g, 1+0*g)", "ew": "aut_E0(P, 1+0*g, z^1365)",
-        "phi": "[fmul(P[1], P[1]), fadd(fmul(P[2], P[2]), [F, 1])]"}
+        "phi": "[fmul(P[1], P[1]), fadd(fmul(P[2], P[2]), [F, 1])]", "gal": "aut_gal(P)"}
 for i in range(12): auts["tr%d" % i] = "aut_shift(P, z^%d)" % i
-mats = {}
-for name, ex in auts.items():
-    t1 = time.time()
+want = sys.argv[1:] or list(auts)
+out = R + "/results/mw128_gens.json"
+mats = json.load(open(out)) if sys.argv[1:] and os.path.exists(out) else {}
+for name in want:
+    ex = auts[name]; t1 = time.time()
     pari("SP = vector(128, i, my(P = PTS[ix[i]]); %s)" % ex)
     pari("S = GB^-1 * matrix(128, 128, a, b, pair(PTS[ix[a]], SP[b])); A = BB^-1 * S * BB")
     sc = 2 if name == "phi" else 1
@@ -46,4 +49,4 @@ for name, ex in auts.items():
     print("%s: integral, scales the form by %d: %s  (%.0fs)" % (name, sc, ok, time.time() - t1), flush=True)
     assert ok
     mats[name] = str(pari("A"))
-json.dump(mats, open(R + "/results/mw128_gens.json", "w"))
+json.dump(mats, open(out, "w"))

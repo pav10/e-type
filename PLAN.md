@@ -592,10 +592,19 @@ y ↦ y + g_b), the 24 automorphisms of E0. 220 minimal points span a lattice of
 exactly MW128. Generator matrices (order 65, 3, translations, E0-automorphisms, and the isogeny φ with
 φ² = −2, φᵀGφ = 2G) in `results/mw128_gens.json`.
 
-Dual: L*/L ≅ (ℤ/2)^72 × (ℤ/4)^24; L* ⊂ ¼L, not ⊂ π^{-3}L (π = φ); norms of L* lie in ½ℤ.
-- Order-2 classes: u = v/2 with Gv ≡ 0 mod 2; that sublattice has all norms ≡ 0 mod 4, so u·u ≥ 24/4 = 6 (proof).
-- Order-4 classes: open. Every probe so far gives ≥ 6:
-  L*^{⟨s13⟩} = √13·E8 (min 26), L*^{⟨s5⟩} = (5/2)·Leech (min 10, 196560 vectors),
-  L*^{⟨tr⟩} rank 64 (BKZ finds 6), L*^{⟨tr1,tr9⟩} rank 32 exact min 8 (146880 vectors, as BW32).
-  min L* = 6 would give min(L)·min(L*) = 132 > 128: **MW128 would be non-E-type**. A single dual vector of
-  norm 5.5 gives 121 and kills it. Deciding this is the current task.
+Dual: L*/L ≅ (ℤ/2)^72 × (ℤ/4)^24. φ (= π, π² = −2) preserves L*, and as a ℤ[π]-module
+L*/L ≅ (ℤ[π]/π²)^36 ⊕ (ℤ[π]/π⁴)^12 (|ker π^k| = 2^48, 2^96, 2^108, 2^120). Norms of L* lie in ½ℤ.
+- **Proved:** the 2^96 classes killed by 2 (u with 2u ∈ L) have u·u ≥ 6: the radical of G mod 2 has all norms
+  ≡ 0 mod 4, so |2u|² ≥ 24.
+- **Open:** the classes of order 4 (from the 12 summands ℤ[π]/π⁴). One vector of norm 5.5 there would give
+  min(L)·min(L*) = 121 < 128 and kill the witness; min L* = 6 gives 132 > 128 and makes **MW128 non-E-type**.
+- Evidence so far, all ≥ 6 (`scripts/mw128_analyse.py`, `mw128_survey2.py`, `mw128_probe.py`, exact
+  Fincke–Pohst): L*^{⟨s13⟩} = √13·E8 (min 26); L*^{⟨s5⟩} = (5/2)·Leech (min 10, 196560 vectors);
+  translation subgroups of order 4: rank 32, min 8; Galois σ (order 24 on L, σ^12 = −1; new generator
+  `aut_gal`) times E0-automorphisms, scalings and translations: fixed ranks 6–32 with exact minima
+  12, 12, 15, 9, 8, 8, 7, 7, 7, 6, 6, 6 and no vector of norm ≤ 5.5. Norm 6 occurs (several rank-32 fixed
+  sublattices), so min L* ∈ {5.5, 6}.
+- BKZ cannot settle it: reaching norm 5.5 in L* (Gaussian heuristic ≈ 4.3) needs root-Hermite factor ≈ 1.009,
+  i.e. block size ~110; BKZ-60 on 4L* gets only to 8. Similarly BKZ does not rediscover min L = 22.
+  A G6K pump (sieve around dim 110) would decide the "find a 5.5 vector" side heuristically; not installed here.
+  A proof of min L* ≥ 6 needs theory (e.g. the O-Hermitian structure M = Hom(Jac C, E0), O = End E0).

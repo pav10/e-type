@@ -1,0 +1,50 @@
+[
+{
+"word": "gal^2 E7 s^30 tr3tr5tr6tr8tr9tr11",
+"rank": 8,
+"det": "1679616",
+"count55": 0
+},
+{
+"word": "gal^18 E0 tr2tr4tr8tr9tr10tr11",
+"rank": 32,
+"det": "4294967296",
+"count55": 0
+},
+{
+"word": "gal^8 s^39 tr3tr4tr5tr7tr8",
+"rank": 8,
+"det": "2562890625/256",
+"count55": 0
+},
+{
+"word": "gal^9 E1 tr0tr1tr3tr4tr6tr9tr10",
+"rank": 16,
+"det": "4294967296",
+"count55": 0
+},
+{
+"word": "gal^10 E2 s^43 tr1tr4tr5tr8tr9tr11",
+"rank": 12,
+"det": "34012224",
+"count55": 0
+},
+{
+"word": "gal^11 E5 tr1tr5tr8tr9",
+"rank": 12,
+"det": "967458816",
+"count55": 0
+},
+{
+"word": "gal^3 E5",
+"rank": 32,
+"det": "17179869184",
+"count55": 0
+},
+{
+"word": "gal^7 E0 tr2tr3tr4",
+"rank": 8,
+"det": "2985984",
+"count55": 0
+}
+]
