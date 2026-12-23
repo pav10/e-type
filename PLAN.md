@@ -492,3 +492,29 @@ No survivor, and no near miss: the best lattices have vectors of norm 12, two th
 reading of 16 for 19 pairs was the early-stop artefact above; with it removed they give 8–12.
 Not covered yet: J over composita with totally real octic fields (class group too slow; needs `twist`
 sampling), rank-16 blocks of min 6 from non-ideal constructions, variant (b) (d = 43, 67).
+
+### 8.6 The order-17 gate (23 Dec 2026): closed
+
+`gp/mass_hermitian.gp` (run: `python3 -c "import cypari2; cypari2.Pari()('read(\"gp/mass_hermitian.gp\")')"`)
+computes the mass of the genus of rank-4 Hermitian ℤ[ζ17]-lattices whose trace lattice has rank 64 and
+det 5³². Local data: 5 is inert in ℚ(ζ17) (order of 5 mod 17 is 16), so the Jordan type at 5 is
+(unimodular rank 2) ⊥ (5-modular rank 2), q = 5⁸; at 17 the lattice is of the same type as a unimodular
+trace lattice (λ = 1). Formula: Mass = 2^{1−nd} ∏_{j≤n} |L_F(1−j, χ^j)| ∏ λ_v, with exact L-values from
+generalised Bernoulli numbers and λ₅ = (q²−q+1)(q²+1).
+
+Validation (exact): E8 over ℤ[ω] gives 1/155520 = 1/|G₃₂|; D4⊥D4 over ℤ[ω] (same Jordan type at the inert
+prime 2) gives 1/10368 = 1/(2·72²); E8 over ℤ[ζ5] gives 1/600; rank 1 over ℚ(ζ_m), m = 12, 15, 20, 24, 60
+gives 1/m.
+
+| genus | mass |
+|---|---|
+| rank 4 over ℤ[ζ17], unimodular trace lattice (rank 64) | 4.1·10¹⁷ |
+| rank 4 over ℤ[ζ17], trace lattice of det 5³² | **9.6·10³⁹** (≥ 3.3·10⁴¹ classes) |
+
+The genus cannot be enumerated: an automorphism of order 17 alone is far too small a group. Base masses
+(all λ_v = 1, so only orders of magnitude) for other cyclotomic structures of trace rank 64:
+rank 4: ζ32 4·10²¹, ζ40 1.5·10¹⁷, ζ48 1.2·10¹⁸, ζ60 1.7·10¹³;
+rank 2: ζ51 3.6·10⁶, ζ64 9.6·10⁹, ζ68 2.8·10⁸, ζ80 3.5·10⁷, ζ96 1.5·10⁸, **ζ120 5.5·10⁵**.
+Only rank 2 over ℚ(ζ120) (5 ramified, so no large factor at 5 is forced) is within reach: ≥ 6.6·10⁷ classes,
+too many to enumerate here but a realistic target for random neighbour sampling with a cheap minimum filter.
+The local factors at 2, 3, 5 for that genus are not yet worked out.
