@@ -34,3 +34,4 @@ logs/control_rank*.log
 results/c1_blocks_*.json
 results/control88_J*.json
 logs/c1d_*.log
+logs/z120_*.log
