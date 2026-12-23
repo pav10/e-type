@@ -551,12 +551,12 @@ and attacked by BKZ-60 with no early stop; vectors recomputed with Python intege
 |---|---|---|---|---|
 | 15 | 5 | 1 | 5 | 8 (all) |
 | 19 | 5 | 29 | 145 (all) | 4, 6, 8 |
-| 23 | 9 | 95 | ≥ 655 of 855 | 4, 6, 8; two BKZ-60 results of 10, killed below |
+| 23 | 9 | 95 | 855 (all) | 4 (45), 6 (281), 8 (526); three BKZ-60 results of 10, all killed below |
 | 35 | 7 | 3 | 21 (all) | 4, 6, 8 |
 | 39 | 10 | 22 | 220 (all) | 4 (180), 6, 8 |
 | 20, 24, 31, 47 | | 0 (none, or every degree-24 bnfinit timed out) | 0 | |
 
-No product reaches 10; the split norm (= ℤ-min of J, 10–16) is never the obstruction. This is the
+**C2 first pass complete: 1546 products, no survivor.** No product reaches 10; the split norm (= ℤ-min of J, 10–16) is never the obstruction. This is the
 rank-88 pattern pushed one step too far: there the same construction gives 8, which is extremal at 88;
 at 96 it stays at ≤ 8 although J is denser. Larger d makes it worse (d = 39: norm 4 in 82 % of the pairs),
 in line with §8.1 (small O_K-sections of E8 when d grows).
@@ -570,10 +570,10 @@ With hmin(P) = 2 the split vector p ⊗ w has Hermitian norm 4, ℤ-norm **8 < 1
 with no search. C3 needs a P48 with an O_K-structure that is not of the form P ⊗ T (P48p, P48q, P48m, or
 P48n over another field), together with a brick A with hmin(A ⊗ A-type sections) large.
 
-**The two d = 23 BKZ "survivors" (killed).** K(ζ8)#0 ⊗ J and K(ζ12)#0 ⊗ J with J = K(ζ28)#14 (ℤ-min 12,
-kissing 280) gave 10 under BKZ-60. Both E8-structures are O_K-isometric to K(ζ5)#1 (qfisom on [G, G(2J−1)]),
-and K(ζ5)#1 ⊗ J has a norm-8 vector. `scripts/c2_transfer.py` moves it along U ⊗ 1, checks membership in
-HNF(P)/d of each target and recomputes the norm: 8 for both (`results/c2_transfer_d23.jsonl`).
+**The three d = 23 BKZ "survivors" (killed).** K(ζ8)#0, K(ζ12)#0 and K(ζ12)#2 ⊗ J with J = K(ζ28)#14 (ℤ-min 12,
+kissing 280) gave 10 under BKZ-60. The first two E8-structures are O_K-isometric to K(ζ5)#1, the third to K(ζ5)#2 (qfisom on
+[G, G(2J−1)]), and K(ζ5)#1 ⊗ J, K(ζ5)#2 ⊗ J have norm-8 vectors. `scripts/c2_transfer.py` moves it along U ⊗ 1, checks membership in
+HNF(P)/d of each target and recomputes the norm: 8 for all three (`results/c2_transfer_d23.jsonl`).
 Two lessons: the nine E8-structures over ℚ(√−23) fall into only a few O_K-classes (deduplicate across
 fields, and against the conjugate structure), and BKZ-60 at rank 96 misses norm-8 vectors in two of three
 copies of the same lattice, so a BKZ value of 10 means nothing without a section or isometry argument.
