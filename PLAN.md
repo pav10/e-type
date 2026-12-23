@@ -723,3 +723,46 @@ argument. AM–GM on the degree-96 ideal lattice gives only γ ≥ 96/rd(K65) �
 little (|P13|² ≥ 6.4, |P5|² ≥ 2.5 at depth 5), because their projections are small (min 8/5 and 2/13; glue at
 5 and 13). The missing ingredient is a *height formula sensitive to depth*: from the Witt-lift conditions on
 x(t), show that a depth-4 or depth-5 point has many poles (P·O ≥ 13, resp. ≥ 37, since ĥ = 22 + 2 P·O).
+
+### 8.14 Witt-lift / Selmer step (23 Dec 2026): depth in Elkies' coordinates, and a first archimedean exclusion
+
+**Depth in Selmer coordinates** (`scripts/mw128_selmer.py`). In Elkies' coordinates of L/πL ≅ Sel_φ (the
+coefficients x₁, x₅, x₉, x₁₃, x₁₇, x₂₁ of t^1, …, t^21 in x(P); the per-coefficient ranks 12, 12, 12, 4, 12, 12
+reproduce his x₁₃ ∈ F₁₆), the images D_j of L_j = L ∩ π^{j−1}L* are:
+- depth ≥ 2 (= depth ≥ 3): x₁₃ = x₂₁ = 0 (dimension 48);
+- depth ≥ 4 (= depth ≥ 5): only x₁ ≠ 0 (dimension 12, one F₄₀₉₆-line, the "c·t" classes).
+
+(The odd t^{3 mod 4} terms of x carry no extra Selmer information.) Translations fix D₄ pointwise mod πL
+(`scripts/mw128_schur_check.py`, exact).
+
+**Reduction by φ.** If P = πQ then depth P = depth Q + 1 and ĥ(P) = 2ĥ(Q). From the proved bound
+B₃ = 24 (depth 3 ⇒ ĥ ≥ 24), induction disposes of all π-divisible deep points: depth 4 ⇒ ĥ ≥ 48, then depth 5 ⇒ ĥ ≥ 96.
+**Only deep points with P ∉ πL remain, and their Selmer class is c·t (c ∈ F₄₀₉₆^×).**
+
+**Frame identity.** E = 2^{1+12}_− acts irreducibly on ℝ^128 with commutant ℍ, and ℍ acts by similitudes of
+norm nrd. Schur orthogonality then gives, exactly (and checked numerically),
+  Σ_{b ∈ F₄₀₉₆} ⟨τ_b v, v⟩² = 32 |v|⁴  (one lift τ_b per translation).
+
+**Theorem (new, rigorous): no point of depth ≥ 4 has height 24**, i.e. no dual vector in L₃ ∖ L₂ has norm 3.
+Proof:
+- If P = πQ, then ĥ(Q) = 12 < 22, which is impossible.
+- Otherwise τ_bP ≡ ±P mod πL, so Q_b^± = π^{-1}(P ∓ τ_bP) are depth-3 points with ĥ = h ∓ c_b, where
+  c_b = ⟨τ_bP, P⟩. Each is 0 or ≥ 24, so for h = 24 we get c_b ∈ {0, ±24}.
+- The identity gives exactly 32 translations with τ_bP = ±P. They form a 5-dimensional W, so x(P) ∈ k(ℓ_W)
+  with deg ℓ_W = 32.
+- Finite poles come in free W-orbits, giving ĥ ≥ 22 + 2·32. A polynomial x has ĥ = deg x ∈ 32ℤ (and constant x
+  is impossible because t^65 is not Artin–Schreier). Hence ĥ ≠ 24.
+
+The same argument shows that, *if* depth 4 ⇒ ĥ ≥ 48, there is no depth-5 point of height 48.
+
+**Status of min L* ≥ 6** (u = π^{1−j}P, |u|² = ĥ(P)/2^{j−1}):
+- Proved: all of L₂; on L₃ the value 3 is excluded; on L* ∖ L₃ the values 1.5 and 3 (the latter conditionally,
+  given the open depth-4 cases).
+- Still open: depth-4 points P ∉ πL of height 32 or 40 (norms 4 and 5 on L₃), and depth-5 points P ∉ πL of
+  height 56–88 (norms 3.5–5.5 on L* ∖ L₃).
+
+In the open cases the frame identity alone is satisfiable: non-fixing b need only |c_b| ≤ h − B, and
+Σ c_b² = 32h² can be met by many small c_b. Closing them needs a second invariant: for example the action of
+translations on the depth-3 classes of the Q_b (D₂ is 48-dimensional and not translation-fixed), or an explicit
+analysis of points with Selmer class c·t (x ≡ c·t modulo Elkies' equivalence) via the Artin–Schreier canonical form
+of x³ + t^65 + a6.
