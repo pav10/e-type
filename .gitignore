@@ -22,3 +22,5 @@ logs/srfp_kill_det.log
 logs/srfp_kill_seed142.log
 logs/four_leech_kill.log
 logs/c520_*.log
+logs/c147*.log
+logs/verify_d43*.log

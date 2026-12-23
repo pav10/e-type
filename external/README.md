@@ -52,3 +52,16 @@ The manuscript itself does not claim extremality (shells 4, 6, 8 stated as open)
 - `c520_norm8_check.m` — Magma snippet verifying it (load the supplied file first).
 - Norm 6: a BKZ search up to block 70 is run separately (`logs/c520_norm6.log`); not finding a
   norm-6 vector would not prove there is none.
+
+# External candidates 4–5: rank-84 "conductor 147" Grams, switch-01 and switch-02 (user, Dec 2026)
+
+- `conductor147-switch-01.m`, `conductor147-switch-02.m` — the supplied Magma files.
+  `c147s1_G84.txt`, `c147s2_G84.txt` — same matrices in PARI format. Checked: symmetric, even,
+  positive definite, det 3^42, level 3 (3·G⁻¹ integral); witnesses have norms 18 and 20.
+- `c147s1_short_vector.txt`, `c147s2_short_vector.txt` — vectors of norm **14** (BKZ-30 resp. BKZ-40,
+  found in 2 s and 4 s; rechecked with plain Python integers). By the stated criterion (norm ≤ 14)
+  **both candidates are rejected**.
+- `c147s1_norm14_check.m`, `c147s2_norm14_check.m` — Magma snippets (load the supplied file first).
+
+Conductor-520 (rank 96): the norm-6 search was stopped at the user's request; only min = 10 (Y/N)
+mattered, and the norm-8 vector already answers it: no.
