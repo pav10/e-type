@@ -200,7 +200,7 @@ BKZ-50 kills (rigorous: explicit vectors) and survivors, `A ⊗ Leech`:
 
 | K | bricks used (hmin) | Leech structures | candidates | killed by BKZ | BKZ survivors |
 |---|---|---|---|---|---|
-| ℚ(√−5) | 3 even bricks (4) | 359 | 1077 | 1035 | 42 (brick #3: 2, #4: 24, #5: 16) |
+| ℚ(√−5) | 3 even bricks (4) | 359 | 1077 | 1035 | 42, all killed exactly (below) |
 | ℚ(√−6) | 4 even bricks (4) | 348 | 1392 | 1378 | 14 (all brick #6, not free) |
 | ℚ(√−43) | 1 brick (5) | 357 (m = 28, 21) | 357 | 357 (mostly norm 6) | 0 |
 | ℚ(√−43) | 11 bricks (4) | 357 | 3927 | all dead: explicit norm-8 vectors (see below) | 0 |
@@ -237,7 +237,17 @@ Exact follow-up (BKZ survivors are not evidence; §4.1.1):
   for the other brick-4 survivors tested so far the shape does not occur — those
   stay undecided until their own kill test or full decision.
 - Brick #3 survivors (|Aut_h(P)| = 2184 = |SL₂(13)|, the same symmetry as the dead
-  d = 19 lattice): kill test running.
+  d = 19 lattice): see the next item.
+- **All 42 ℚ(√−5) survivors killed** (23 Dec 2026). Raw Leech indices are recovered from the
+  shuffled survivor names by `scripts/d20_survivors.py`, which checks each against the stored Gram.
+  Bricks 4 (24 survivors) and 5 (16) each have a saturated rank-2 section X of det 3, and
+  X ⊗ P (rank 48) contains a norm-8 vector in every case (`D=20 scripts/brick_sections_kill.py`).
+  Brick 3 (2 survivors) has no section of det < 4, and sections of det ≤ 10 fail. BKZ-70
+  on the full lattice kills Leech 41, with a vector of tensor rank 4 (the brick side has
+  index 16 in the brick). Leech 16 is O_K-isometric to Leech 41 (`scripts/d20_isom.py`),
+  so 1 ⊗ U⁻¹ carries that vector over (`scripts/d20_transfer.py`); BKZ-70 alone stops at 10
+  there. All 42 vectors were rechecked by `D=20 scripts/verify_secX.py 3 4 5`: integral in
+  A ⊗_{O_K} P, norm 8, 0 failures. Vectors: `results/secX_d20_{3,4,5}.jsonl`.
 - BKZ with rerandomised bases is *weaker* than plain BKZ here (d = 19 control:
   best 12 over 12 tries vs. 10), so no cheap heuristic screen is available.
 
