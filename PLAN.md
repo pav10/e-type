@@ -608,3 +608,33 @@ L*/L ≅ (ℤ[π]/π²)^36 ⊕ (ℤ[π]/π⁴)^12 (|ker π^k| = 2^48, 2^96, 2^10
   i.e. block size ~110; BKZ-60 on 4L* gets only to 8. Similarly BKZ does not rediscover min L = 22.
   A G6K pump (sieve around dim 110) would decide the "find a 5.5 vector" side heuristically; not installed here.
   A proof of min L* ≥ 6 needs theory (e.g. the O-Hermitian structure M = Hom(Jac C, E0), O = End E0).
+
+### 8.11 Attempted proof of min(MW128*) ≥ 6 (not achieved)
+
+Setting: L = E(K), ĥ(P) = 2χ + 2(P·O) = 22 + 2(P·O) (χ = 11, no reducible fibres), so
+⟨P,Q⟩ = 11 + P·O + Q·O − P·Q. Layers L ⊂ L₂ ⊂ L₃ ⊂ L₄ = L*, L_k = L* ∩ π^{-k}L, π = φ, π² = −2,
+πᵗ = −π, indices 2^96, 2^12, 2^12 (checked in PARI).
+
+Proved (exact computation plus a two-line argument):
+1. L₂ = L* ∩ ½L: norms are integers and ≥ 6, because 2L₂ = rad(G mod 2) has all norms ≡ 0 mod 4 and ≥ 22.
+2. L₃: norms are integers (its Gram matrix has integral diagonal and half-integral off-diagonal entries), and
+   |u|² = |πu|²/2 ≥ 3 since πu ∈ L₂. So only |u|² ∈ {3, 4, 5} remains to be excluded there.
+3. L* \ L₃: norms lie in ½ℤ (all four residues mod 2 occur), and the only available bound is |u|² = |4u|²/16 ≥ 1.5.
+
+Equivalent geometric statement: min L* ≥ 6 ⇔ every 0 ≠ W ∈ 4L* = {W ∈ L : ⟨W,Q⟩ ≡ 0 mod 4 ∀Q} has W·O ≥ 37,
+where 4L* membership means W·Q ≡ 11 + W·O (mod 4) for every minimal (polynomial) section Q.
+Equivalently in the quaternionic model M = Hom(Jac C, E0), h(f,g) = f∘ĝ ∈ O = End E0, ⟨f,g⟩ = ½Trd h(f,g):
+L* = π·M^# (M^# = Hermitian dual over O) and min L* ≥ 6 ⇔ h(g,g) ≥ 3 on M^# \ 0.
+
+Why the standard routes fail:
+- Congruences alone cannot do it: the strongest are |4u|² ≡ 0 mod 8 and the parities above; a lower bound of
+  the right size has to come from geometry, as ĥ ≥ 22 does for L.
+- No element α ∈ O maps L* into L with nrd α < 4. One would give min L* ≥ 22/nrd α ≥ 7.3, contradicting the
+  norm-6 vectors that exist. The annihilator of L*/L is exactly P⁴ = 4O.
+- If Jac C were superspecial (≅ E0^32), M would be O-unimodular. It is not (det 2^120 ≠ 2^64), so M^# has no
+  ready-made description.
+
+Stakes: if min L* = 6, the centre density of L* is 3^64/2^4 = 2^97.438, which is *higher* than MW128's
+11^64/2^124 = 2^97.404. So L* would be the densest known 128-dimensional lattice, as far as the tables I know
+go. That makes a cheap proof unlikely, and min L* = 5.5 (centre density 2^89.4) a priori more plausible, though
+every exact probe so far found ≥ 6.
