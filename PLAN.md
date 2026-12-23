@@ -638,3 +638,38 @@ Stakes: if min L* = 6, the centre density of L* is 3^64/2^4 = 2^97.438, which is
 11^64/2^124 = 2^97.404. So L* would be the densest known 128-dimensional lattice, as far as the tables I know
 go. That makes a cheap proof unlikely, and min L* = 5.5 (centre density 2^89.4) a priori more plausible, though
 every exact probe so far found ≥ 6.
+
+### 8.12 Quaternionic route: Barnes–Wall frame, exact reformulation, rigorous partial bounds (23 Dec 2026)
+
+**Structure (verified).** The translations t ↦ t+b (with y ↦ y + g_b) generate an *extraspecial group
+E = 2^{1+12}_−* acting on MW128: all commutators and squares are ±1, the commutator form has rank 12, and there are 2016
+singular vectors (minus type). E commutes with O = End(E0) (the 24 units and φ = π). The faithful part of ℚ[E]
+is M₃₂(B) with B = B_{2,∞}, so L⊗ℚ is its simple module and the commutant is exactly B ⊇ O. MW128 is thus a lattice in
+the **quaternionic Barnes–Wall representation** (2^{1+10}_+ on ℝ^32 tensor Q8 on ℍ). At odd primes such
+lattices are unique up to scaling, so everything is 2-adic glue (`scripts/mw128_frame.py`).
+
+**Frame.** A totally singular 2^5 ⊂ E gives 32 orthogonal quaternionic lines V_χ (χ ∈ F₂⁵). In each line
+Λ_χ = p_χ(L*) ≅ O with norm nrd/16 (min 1/16, det 2^{-18}), and L* ∩ V_χ = π⁷Λ_χ (min 8). Hence
+L* = { x ∈ O^32 : x mod π⁷ ∈ C } with |x|² = (1/16)Σ nrd(x_χ), for one O-code C ⊂ (O/π⁷)^32. Since nrd mod 16
+depends only on x mod π⁷, this gives the **exact formula**
+
+  min L* = min( 8, (1/16) · min_{0≠c∈C} Σ_χ μ(c_χ) ),  μ(r) = least nrd in the residue class r.
+
+So min L* ≥ 6 ⇔ no nonzero codeword of C has μ-weight ≤ 88. (Most unit residues mod π⁷ have μ ≥ 17: O has only
+~2000 elements of nrd ≤ 15, against 12288 unit classes.)
+
+**Rigorous bounds from the frame** (`scripts/mw128_treebound.py`: recursive (u | u+πv)-type bound along a binary
+tree on χ; z(T,S) ≥ min(z(H,S∖H′), z(H′,S∖H), z(H,S)+z(H′,S)); all exact integer linear algebra):
+- Full tree down to rank-4 leaves: min L ≥ 8 (true value 22) and min L* ≥ 2.
+- Exact rank-32 blocks (8 coordinates): L* ∩ V_T has min ≥ 6 for each block T (proved). But the projections of L*
+  onto blocks have min 2 (onto 16 coordinates) and 1/2 (onto 8). The mixed case stays weak, and the bound is 2.
+
+**Diagnosis.** The frame and 2-adic code structure determine L* exactly, but they do not *see* the minimum:
+the same method cannot even recover min L = 22, which geometry gives at once (ĥ = 22 + 2(P·O)). A proof of
+min L* ≥ 6 therefore needs a geometric description of L* rather than a 2-adic one. The quaternionic model
+supplies a candidate (derived, not independently checked): with Z = ∩ ker(J → E0) = ker(J → E0^32), a 2-group
+scheme of order 2^46 killed by π⁵, a point W ∈ L lies in 4L* iff the cover c : C → E0 satisfies
+c*(E0[π⁵]) ⊂ Z. Then min L* ≥ 6 ⇔ every such cover has degree ≥ 96. Next steps, if pursued:
+(a) compute the Dieudonné module of Jac(C) (Cartier operator on u² + u = t^65) to make Z explicit and look for a
+height formula for such covers; (b) attack the μ-weighted problem for C directly, using its invariance under
+E/A, the scalings, and right multiplication by the quaternion units.
