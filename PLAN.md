@@ -203,7 +203,7 @@ BKZ-50 kills (rigorous: explicit vectors) and survivors, `A ⊗ Leech`:
 | ℚ(√−5) | 3 even bricks (4) | 359 | 1077 | 1035 | 42 (brick #3: 2, #4: 24, #5: 16) |
 | ℚ(√−6) | 4 even bricks (4) | 348 | 1392 | 1378 | 14 (all brick #6, not free) |
 | ℚ(√−43) | 1 brick (5) | 357 (m = 28, 21) | 357 | 357 (mostly norm 6) | 0 |
-| ℚ(√−43) | 12 bricks (4) | 357 | 4284 | running | 424 of the first 3132 |
+| ℚ(√−43) | 11 bricks (4) | 357 | 3927 | all dead: explicit norm-8 vectors (see below) | 0 |
 | ℚ(√−67) | 2 bricks (6) | — | — | Leech structures not yet computed (PARI stack) | — |
 
 Family-level kill over ℚ(√−43), hmin-4 bricks (certificates supplied externally,
@@ -211,7 +211,21 @@ checked independently by `scripts/verify_d43_family.py`): bricks 3, 4, 5, 17, 19
 26, 27 each contain a, b with h(a,a) = 4, h(b,b) = 12, h(a,b) = 2ω; every one of the
 357 Leech structures contains norm-4 y, z with z ≡ Jy (mod 2). Then t = a⊗x + b⊗y,
 x = (z − Jy)/2, lies in the tensor product and has norm exactly 8 in all
-8 × 357 = 2856 pairs (0 failures). Remaining hmin-4 bricks: 6, 7, 18 (raw indices).
+8 × 357 = 2856 pairs (0 failures).
+
+The remaining hmin-4 bricks 6, 7, 18 (`scripts/brick_sections_kill.py`): each has a saturated
+rank-2 O_K-section X of Hermitian det 4 (from brick vectors with h ≤ 10, h(a) ≥ 6), and for
+every one of the 357 Leech structures the rank-48 lattice X ⊗ P ⊂ A ⊗ P contains a vector
+of norm 8 (BKZ-30 in rank 48, about a second per pair). For bricks 6 and 7, BKZ-40/50 on the
+full rank-96 lattice misses about half of these, even with six re-randomised attempts. In the
+brick 7 ⊗ Leech 0 case the Leech side of the kill is a section of minimum 6, which pairs of
+norm-4 vectors cannot produce. All 3 × 357 = 1071 vectors were rechecked by
+`scripts/verify_secX_d43.py`: integral in the basis HNF(Pm)/D of A ⊗_{O_K} P (det 1, even)
+and norm 8 by integer arithmetic (0 failures). Vectors: `results/secX_d43_{6,7,18}.jsonl`.
+
+**So every A ⊗ Leech over ℚ(√−43) with hmin(A) ≥ 4 has minimum ≤ 8** (11 bricks × 357
+Leech structures; the hmin-5 brick was already dead by BKZ). Caveat: the 357 O_K-structures
+come from ideal lattices with m = 28, 21, and it is not proved that this list is complete.
 
 A larger brick minimum does **not** help: the hmin-5 brick over ℚ(√−43) gives
 vectors of norm 6, shorter than the hmin-3/4 bricks.

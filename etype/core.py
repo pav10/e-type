@@ -155,9 +155,14 @@ def bkz_shortest(G, block=40, loops=8, target=None, verbose=False, seed=0, input
             nr = sum(x[i] * y[i] for i in range(n))
             if nr > 0 and (best[0] is None or nr < best[0]):
                 best = (nr, x)
+    def result():
+        if input_coords and best[1] is not None:
+            xin = U0 * pari.matrix(n, 1, best[1])
+            return best[0], [int(xin[i, 0]) for i in range(n)]
+        return best
     scan()
     if target is not None and best[0] <= target:
-        return best
+        return result()                                  # (input_coords conversion was skipped here before)
     bkz = BKZReduction(M)
     betas = sorted(set([b for b in (20, 30, 40, 50, 60, 70, 80) if b < block] + [min(block, len(G))]))
     for b in betas:
@@ -172,10 +177,7 @@ def bkz_shortest(G, block=40, loops=8, target=None, verbose=False, seed=0, input
             print("   BKZ-%d: shortest found %d" % (b, best[0]), flush=True)
         if target is not None and best[0] <= target:
             break
-    if input_coords and best[1] is not None:
-        xin = U0 * pari.matrix(n, 1, best[1])
-        return best[0], [int(xin[i, 0]) for i in range(n)]
-    return best
+    return result()
 
 
 # ----------------------------------------------------------------------------

@@ -65,3 +65,9 @@ The manuscript itself does not claim extremality (shells 4, 6, 8 stated as open)
 
 Conductor-520 (rank 96): the norm-6 search was stopped at the user's request; only min = 10 (Y/N)
 mattered, and the norm-8 vector already answers it: no.
+
+Note (23 Dec 2026): `srfp_short_vector.txt` is an early by-product, a vector of norm 10 written in the
+LLL-reduced basis of `srfp_G96.txt` (qflllgram), **not** in its input basis. It is not a certificate.
+The certificate is `srfp_G96_norm8_vector.txt` (input basis, norm 8). Cause: `bkz_shortest(...,
+input_coords=True)` skipped the change of basis when plain LLL already reached the target. Fixed in
+`etype/core.py`. All other saved vectors here were rechecked against their Gram matrices (14, 14, 8, 8, 8, 8).

@@ -24,3 +24,5 @@ logs/four_leech_kill.log
 logs/c520_*.log
 logs/c147*.log
 logs/verify_d43*.log
+logs/secX_d43_*.log
+logs/verify_secX_d43_*.log
