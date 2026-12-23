@@ -362,3 +362,104 @@ This track is independent of the constructions and not started in code.
 | `scripts/mass_p17.py` | mass estimate for the p = 17 genus |
 | `results/`, `logs/` | outputs of the runs reported in §4 |
 | `archive/` | the uploaded brief and files, unchanged |
+
+---
+
+## 8. Campaign after the A ⊗ Leech family (23 Dec 2026)
+
+### 8.1 What the kills taught us
+
+1. **A ⊗ Leech with a rank-4 brick is structurally weak, not unlucky.** Every kill so far is
+   a small-section effect. By C–N Prop. 3.3 a tensor of rank r has
+   `h ≥ r·(d_r(A)·d_r(B))^{1/r}`, and the kills sit where that product is small: brick
+   sections of det 3 or 4 against Leech sections of det < 1 (d = 43: brick det 4, Leech
+   det 32/43 to 39/43). Raising d raises hmin(A) and d_2(A) but lowers d_2(Leech) at the
+   same rate (a J-stable rank-4 section has ℤ-det (d·d_2)², bounded below only by 64), so
+   the product does not improve with d. The hmin-5 brick giving norm 6 is the same effect.
+2. **The side with small O_K-rank bounds the tensor rank.** Tensor rank ≤ min(rank A, rank B).
+   Families where one factor has O_K-rank 2 need only rank-2 control: one invariant.
+3. **Cheap exact kills exist and BKZ-96 is unreliable in both directions.** X ⊗ B for a
+   small-det section X of the brick (rank 48, 1 s) found vectors that BKZ-50/60/70 on rank 96
+   missed (including norm 6); conversely one kill needed BKZ-70 and had tensor rank 4.
+4. **Structure lists contain duplicates** (ℚ(√−5): Leech 16 ≅ Leech 41 over O_K). Deduplicate
+   before any search; transfer kills along isometries.
+
+### 8.2 Screening protocol for every family (in this order)
+
+| step | test | cost | outcome |
+|---|---|---|---|
+| S0 | deduplicate both factors up to O_K-isometry and conjugation (`qfisom` on [G, G(2J−t)]) | s | fewer pairs |
+| S1 | section score: min over r of `r·(d_r(A)·d_r(B))^{1/r}` from enumerated small sections | s | rank candidates; score ≥ target/2 for all r is a *proof* |
+| S2 | section kill X ⊗ B (and A ⊗ Y for small sections Y of B), rank ≤ 48, BKZ-30 | 1 s | explicit vector |
+| S3 | BKZ-70 on the full lattice, then isometry transfer | 10 min | explicit vector |
+| S4 | exact decision (`etype/exact.py`, shapes + embedding search) | hours | vector or proof |
+| S5 | G6K sieve on a larger machine; proof along C–N §5 | days | only for a survivor of S4 |
+
+Positive controls that must pass before any survivor is believed (S2–S4 must *not* kill
+them, and must kill their known bad siblings): Γ72 = Barnes ⊗ Leech over ℤ[(1+√−7)/2]
+(1 good structure of 9), P48n = P ⊗ T over ℤ[(1+√−11)/2] (done for BKZ; redo for S2/S4),
+and the rank-88 lattice of arXiv:2609.15633 (E8-structure ⊗ rank-11 J), not yet reproduced.
+
+### 8.3 Campaigns, ranked by (chance × cheapness)
+
+**C1 — rank 64, ℓ = 5, min 18: `N16 ⊗ A4` (smallest live rank; reuses our bricks).**
+B = extremal 5-modular lattice of rank 16 (min 6) with O_K-structure (O_K-rank 8), A = our
+rank-4 bricks with hmin ≥ 3 (d = 19, 20, 23, 24, 31; hmin 4 for d = 20, 24, 43). Split norm
+6·3 = 18 = target, so hmin-3 bricks are admissible and hmin-4 bricks have margin. Tensor rank
+≤ 4; all tools exist. Work: (i) list 5-modular rank-16 min-6 lattices with O_K-structure as
+ideal lattices over ℚ(ζ_m, √−d), φ(m) = 8 (m = 15, 16, 20, 24, 30), c·c̄ = 5 or via the
+`twist`; (ii) S0–S4. Variants in the same code: rank-8 5-modular (min 4) ⊗ rank-8 J with
+hmin 5; rank-32 5-modular min 10 (existence open) ⊗ rank-2 brick with hmin 2.
+Kill: any vector of norm ≤ 16. Acceptance: det 5³², even, kissing 21 281 280 000.
+
+**C2 — rank 96: `E8 ⊗ J12` (the pattern that produced rank 88).**
+E8 with O_K-structure (O_K-rank 4) ⊗ J Hermitian unimodular of O_K-rank 12 with hmin ≥ 5
+(ℤ-rank 24, det d¹², min 10). Tensor rank ≤ 4, and the hard invariants live on J, a
+24-dimensional lattice: sufficient for min 10 is `d_2(E)·d_2(J) ≥ 6.25`, `d_3(J) ≥ 4.63`
+(d_3(E) = d_1(E) = 1), `d_4(J) ≥ 2.44`, all computable exactly. Sources of J: ideal lattices
+over degree-24 CM fields containing K (ℚ(ζ_m), φ(m) = 24: m = 35, 39, 45, 52, 56, 72, 84;
+composita ℚ(ζ_m, √−d) with φ(m) = 12), then neighbour walks in the genus from the best
+ones, steered by the section score. Fields: d with a dense enough rank-24 lattice of det d¹²
+and min 10, i.e. d ≥ 23; start with d = 23 (as at rank 88), 31, 39, 47.
+First step is the control: reproduce the rank-88 lattice and its proof with our code.
+
+**C3 — rank 96: `A2 ⊗ P48` (only tensor rank 2 to control).**
+A = rank-2 Hermitian unimodular brick with hmin 2 (d = 11, 15, 19, 20, …; split norm 12),
+B = extremal even unimodular rank 48 with O_K-structure. min ≥ 10 iff no rank-2 O_K-section
+W of B has min(A ⊗ W) ≤ 4, a condition on pairs of short vectors of B with large |h(x, y)|,
+the exact analogue of C–N Thm 5.3 for Γ72. Work: (i) O_K-structures on P48n/p/q/m: from their
+constructions (d = 11 for P48n) and as ideal lattices over degree-48 CM fields containing
+ℚ(√−d) (ℚ(ζ_m), φ(m) = 48: m = 65, 104, 105, 112, 140, 144, 156, 168, 180, via `twist`);
+(ii) per structure, orbit representatives of minimal vectors under Aut_h(B) and the pair
+invariant; (iii) S2 with Y = small sections of B (A ⊗ Y has rank 8: instant).
+Cost is dominated by (i); the decision itself is finite and small.
+
+**C4 — rank 84, ℓ = 3, min 16: `K12 ⊗ J7` and relatives.**
+K12 with O_K-structure (O_K-rank 6, Hermitian min 2) ⊗ J Hermitian unimodular of rank 7 with
+hmin ≥ 4 (ℤ-rank 14, det d⁷, min 8: needs d ≥ 15 or so; d = 11 would need a record
+14-dimensional lattice). The product lies in the genus of K12⁷. Tensor rank ≤ 6. Relatives:
+rank-14 extremal 3-modular (min 4) ⊗ J6; rank-24/26/28 3-modular (min 6) ⊗ rank-3 brick
+with hmin 3. Needs: which d admit an O_K-structure on K12 (an endomorphism J with
+J·J* = N; to be computed in Aut/End of K12, not assumed).
+
+**C5 — close A ⊗ Leech cheaply.** With S0 + S2 the remaining fields (d = 23 hmin-4 bricks,
+31, 35, 39, 40, 47, 67) cost seconds per pair. Expected outcome: all dead; value: a clean
+negative statement with explicit vectors, plus the d_2 data supporting 8.1(1). Same for
+rank-3 bricks ⊗ rank-32 lattices of min 4 (d = 20, 23, 31).
+
+**C6 — independent of constructions:** the 43 → 48 E-type note (§6) and the explicit
+class-field-tower witness (rank ≈ 7040). Writing tasks; no search.
+
+### 8.4 Order of work and stop rules
+
+1. Infrastructure (1–2 days): S0 and S1 as library functions; `brick_sections_kill.py`
+   generalised to either factor and to rank-3 sections; the three positive controls.
+2. C1 (days): smallest rank, existing bricks. Stop rule: all pairs dead at S2/S3 for
+   d ≤ 43 and both variants ⇒ record the section data and move on.
+3. C2 and C3 in parallel (C3's structure search is mostly waiting on `nfinit`).
+4. C5 in the background whenever cores are idle. C4 after C1, reusing its code.
+5. Any S3 survivor: S4 immediately, then tell the user before S5.
+
+Stated plainly: every target here is a new density record in its dimension, so the prior for
+each single candidate is low. The campaign is ordered so that failures are cheap, explicit and
+informative, and so that a survivor is believable because the controls passed.
