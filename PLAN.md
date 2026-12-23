@@ -539,3 +539,23 @@ matrix of ζ only), `scripts/z120_start.py`, `scripts/z120_walk.py`.
 
 Stop rule applied: sampling in this genus is closed. What remains for rank 64 is a construction with a large
 prescribed group (quaternionic / group-theoretic, as for the known extremal lattices), not a genus search.
+
+### 8.8 C2, rank 96: E8 ⊗_{O_K} J12 (23 Dec 2026), first pass
+
+`scripts/c2.py d`: E = E8 with O_K-structure (ideal lattices over K(ζ5), K(ζ8), K(ζ12), all O_K-classes by
+qfisom), J = Hermitian unimodular of O_K-rank 12 (ideal lattices over K(ζ_m), φ(m) = 12, and over
+ℚ(ζ_m) ⊃ K, φ(m) = 24; ℤ-rank 24, det d¹², ℤ-min ≥ 10). Every product is checked even unimodular of rank 96
+and attacked by BKZ-60 with no early stop; vectors recomputed with Python integers.
+
+| d | E8-structures | J with ℤ-min ≥ 10 | pairs screened | shortest found |
+|---|---|---|---|---|
+| 15 | 5 | 1 | 5 | 8 (all) |
+| 19 | 5 | 29 | ≥ 145 | 4, 6, 8 |
+| 23 | 9 | 95 | ≥ 130 of 855 | 4, 6, 8 |
+| 39 | 10 | 22 | 220 (all) | 4 (180), 6, 8 |
+| 20, 24, 31, 47 | | 0 (none, or every degree-24 bnfinit timed out) | 0 | |
+
+No product reaches 10; the split norm (= ℤ-min of J, 10–16) is never the obstruction. This is the
+rank-88 pattern pushed one step too far: there the same construction gives 8, which is extremal at 88;
+at 96 it stays at ≤ 8 although J is denser. Larger d makes it worse (d = 39: norm 4 in 82 % of the pairs),
+in line with §8.1 (small O_K-sections of E8 when d grows).
