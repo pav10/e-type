@@ -1,0 +1,450 @@
+[
+{
+"lattice": "PGL2_17_1_p2_1",
+"p": 2,
+"index_exponent": 1,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 11.469026548672566
+},
+{
+"lattice": "PGL2_17_1_p2_10",
+"p": 2,
+"index_exponent": 55,
+"twists": 12,
+"best": 16.0,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p2_11",
+"p": 2,
+"index_exponent": 71,
+"twists": 12,
+"best": 19.764705882352942,
+"best_base": 11.515570934256056
+},
+{
+"lattice": "PGL2_17_1_p2_2",
+"p": 2,
+"index_exponent": 17,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p2_3",
+"p": 2,
+"index_exponent": 18,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p2_4",
+"p": 2,
+"index_exponent": 19,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p2_5",
+"p": 2,
+"index_exponent": 35,
+"twists": 12,
+"best": 19.764705882352942,
+"best_base": 11.515570934256056
+},
+{
+"lattice": "PGL2_17_1_p2_6",
+"p": 2,
+"index_exponent": 36,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 10.752212389380531
+},
+{
+"lattice": "PGL2_17_1_p2_7",
+"p": 2,
+"index_exponent": 37,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 11.469026548672566
+},
+{
+"lattice": "PGL2_17_1_p2_8",
+"p": 2,
+"index_exponent": 53,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p2_9",
+"p": 2,
+"index_exponent": 54,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 9.529411764705882
+},
+{
+"lattice": "PGL2_17_1_p17_1",
+"p": 17,
+"index_exponent": 3,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 14.117647058823529
+},
+{
+"lattice": "PGL2_17_1_p17_10",
+"p": 17,
+"index_exponent": 18,
+"twists": 12,
+"best": 35.76470588235294,
+"best_base": 35.76470588235294
+},
+{
+"lattice": "PGL2_17_1_p17_11",
+"p": 17,
+"index_exponent": 22,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 16.052106655811112
+},
+{
+"lattice": "PGL2_17_1_p17_12",
+"p": 17,
+"index_exponent": 18,
+"twists": 12,
+"best": 37.16262975778547,
+"best_base": 9.379198046000408
+},
+{
+"lattice": "PGL2_17_1_p17_13",
+"p": 17,
+"index_exponent": 26,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 11.737024221453288
+},
+{
+"lattice": "PGL2_17_1_p17_14",
+"p": 17,
+"index_exponent": 18,
+"twists": 12,
+"best": 14.57439446366782,
+"best_base": 10.212439300979907
+},
+{
+"lattice": "PGL2_17_1_p17_15",
+"p": 17,
+"index_exponent": 21,
+"twists": 12,
+"best": 29.84083044982699,
+"best_base": 14.596376959088133
+},
+{
+"lattice": "PGL2_17_1_p17_16",
+"p": 17,
+"index_exponent": 21,
+"twists": 12,
+"best": 29.397923875432525,
+"best_base": 14.57439446366782
+},
+{
+"lattice": "PGL2_17_1_p17_17",
+"p": 17,
+"index_exponent": 25,
+"twists": 12,
+"best": 26.07612456747405,
+"best_base": 23.91695501730104
+},
+{
+"lattice": "PGL2_17_1_p17_18",
+"p": 17,
+"index_exponent": 25,
+"twists": 12,
+"best": 30.454915530225932,
+"best_base": 30.454915530225932
+},
+{
+"lattice": "PGL2_17_1_p17_19",
+"p": 17,
+"index_exponent": 21,
+"twists": 12,
+"best": 28.65051903114187,
+"best_base": 15.778546712802768
+},
+{
+"lattice": "PGL2_17_1_p17_2",
+"p": 17,
+"index_exponent": 7,
+"twists": 12,
+"best": 24.802768166089965,
+"best_base": 24.802768166089965
+},
+{
+"lattice": "PGL2_17_1_p17_20",
+"p": 17,
+"index_exponent": 29,
+"twists": 12,
+"best": 30.505190311418684,
+"best_base": 23.83879503358437
+},
+{
+"lattice": "PGL2_17_1_p17_21",
+"p": 17,
+"index_exponent": 29,
+"twists": 12,
+"best": 22.920415224913494,
+"best_base": 22.66639527783432
+},
+{
+"lattice": "PGL2_17_1_p17_22",
+"p": 17,
+"index_exponent": 33,
+"twists": 12,
+"best": 34.1038062283737,
+"best_base": 14.926665922535998
+},
+{
+"lattice": "PGL2_17_1_p17_23",
+"p": 17,
+"index_exponent": 21,
+"twists": 12,
+"best": 35.538367596173416,
+"best_base": 15.241196824750661
+},
+{
+"lattice": "PGL2_17_1_p17_24",
+"p": 17,
+"index_exponent": 29,
+"twists": 12,
+"best": 41.522491349480966,
+"best_base": 21.718705475269694
+},
+{
+"lattice": "PGL2_17_1_p17_25",
+"p": 17,
+"index_exponent": 33,
+"twists": 12,
+"best": 37.32871972318339,
+"best_base": 16.329448533515425
+},
+{
+"lattice": "PGL2_17_1_p17_26",
+"p": 17,
+"index_exponent": 25,
+"twists": 12,
+"best": 31.750865051903116,
+"best_base": 21.718705475269694
+},
+{
+"lattice": "PGL2_17_1_p17_27",
+"p": 17,
+"index_exponent": 33,
+"twists": 12,
+"best": 29.688581314878892,
+"best_base": 16.81660899653979
+},
+{
+"lattice": "PGL2_17_1_p17_28",
+"p": 17,
+"index_exponent": 25,
+"twists": 12,
+"best": 19.627736779251002,
+"best_base": 19.627736779251002
+},
+{
+"lattice": "PGL2_17_1_p17_29",
+"p": 17,
+"index_exponent": 33,
+"twists": 12,
+"best": 25.640138408304498,
+"best_base": 14.244657032363119
+},
+{
+"lattice": "PGL2_17_1_p17_3",
+"p": 17,
+"index_exponent": 11,
+"twists": 12,
+"best": 20.59515570934256,
+"best_base": 20.59515570934256
+},
+{
+"lattice": "PGL2_17_1_p17_30",
+"p": 17,
+"index_exponent": 29,
+"twists": 12,
+"best": 25.897007938123345,
+"best_base": 25.897007938123345
+},
+{
+"lattice": "PGL2_17_1_p17_31",
+"p": 17,
+"index_exponent": 32,
+"twists": 12,
+"best": 23.252595155709344,
+"best_base": 15.431711785060045
+},
+{
+"lattice": "PGL2_17_1_p17_32",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 18.352941176470587,
+"best_base": 8.721555058009363
+},
+{
+"lattice": "PGL2_17_1_p17_33",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 37.81729527405169,
+"best_base": 37.81729527405169
+},
+{
+"lattice": "PGL2_17_1_p17_34",
+"p": 17,
+"index_exponent": 28,
+"twists": 12,
+"best": 27.695501730103807,
+"best_base": 11.294117647058824
+},
+{
+"lattice": "PGL2_17_1_p17_35",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 10.752212389380531
+},
+{
+"lattice": "PGL2_17_1_p17_36",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 37.23834724201099,
+"best_base": 37.23834724201099
+},
+{
+"lattice": "PGL2_17_1_p17_37",
+"p": 17,
+"index_exponent": 40,
+"twists": 12,
+"best": 31.972318339100347,
+"best_base": 16.19377162629758
+},
+{
+"lattice": "PGL2_17_1_p17_38",
+"p": 17,
+"index_exponent": 28,
+"twists": 12,
+"best": 28.67820069204152,
+"best_base": 12.733319043390392
+},
+{
+"lattice": "PGL2_17_1_p17_39",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 36.56760536561985,
+"best_base": 36.56760536561985
+},
+{
+"lattice": "PGL2_17_1_p17_4",
+"p": 17,
+"index_exponent": 15,
+"twists": 12,
+"best": 16.941176470588236,
+"best_base": 16.134453781512605
+},
+{
+"lattice": "PGL2_17_1_p17_40",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 17.93771626297578,
+"best_base": 8.946166523312082
+},
+{
+"lattice": "PGL2_17_1_p17_41",
+"p": 17,
+"index_exponent": 44,
+"twists": 12,
+"best": 30.505190311418684,
+"best_base": 12.235294117647058
+},
+{
+"lattice": "PGL2_17_1_p17_42",
+"p": 17,
+"index_exponent": 32,
+"twists": 12,
+"best": 34.567474048442904,
+"best_base": 20.004070832485244
+},
+{
+"lattice": "PGL2_17_1_p17_43",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 36.90860981070629,
+"best_base": 10.0724148572254
+},
+{
+"lattice": "PGL2_17_1_p17_44",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 37.56401384083045,
+"best_base": 8.382658253612863
+},
+{
+"lattice": "PGL2_17_1_p17_45",
+"p": 17,
+"index_exponent": 44,
+"twists": 12,
+"best": 28.069204152249135,
+"best_base": 12.235294117647058
+},
+{
+"lattice": "PGL2_17_1_p17_46",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 16.97718712680283,
+"best_base": 8.946166523312082
+},
+{
+"lattice": "PGL2_17_1_p17_47",
+"p": 17,
+"index_exponent": 40,
+"twists": 12,
+"best": 32.2318339100346,
+"best_base": 21.76267046611032
+},
+{
+"lattice": "PGL2_17_1_p17_48",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 35.46102177895379,
+"best_base": 35.46102177895379
+},
+{
+"lattice": "PGL2_17_1_p17_49",
+"p": 17,
+"index_exponent": 36,
+"twists": 12,
+"best": 15.944636678200691,
+"best_base": 8.721555058009363
+},
+{
+"lattice": "PGL2_17_1_p17_5",
+"p": 17,
+"index_exponent": 10,
+"twists": 12,
+"best": 16.0,
+"best_base": 9.882352941176471
+}
+]

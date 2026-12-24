@@ -1219,3 +1219,29 @@ Need 72; nothing above 40. Not done: 2.A₇ × 3, 4∘2.A₇, 6.A₇ (no subgrou
 Schur index 2, so the entries of deg72_characters.txt with indicator 0 may be spurious); the parameter-free groups
 A₆ × PΓL₂(8), S₄ × U₄(2).2, 3⁵:U₄(2), 2.U₄(2).2, S₃ × J₂.2; 3².3^(1+2):8; everything needing the ATLAS. Several
 sublattice scans were cut by a time cap (2.L₂(19).2 at p = 19 has 362 sublattices, none scanned).
+
+### 8.28 Rank 72: all SL₂(13)-lattices of the cuspidal representation (25 Dec 2026)
+
+`scripts/sl2_13c_classes.py`, `sl2_13c_dual.py`, `sl2_13c_scan.py`, `sl2_13c_pool.py`, `gap/sl2_13c_local.g`;
+results/sl2_13c_classes.json (28 bases), sl2_13c_dual.json, sl2_13c_pool.json.
+
+**Structure.** End_G(M) is a maximal order in the definite quaternion algebra D over F = ℚ(ζ₇)⁺ ramified at the prime
+above 7 only (trace-form discriminant 7¹⁰, 28 units of norm 1). M/pM: at 2 and 3 two copies of a simple module; at 7 a
+uniserial chain (D₇ division); at 13 = 𝔮₈𝔮₇𝔮₁₀ the 𝔮₈-part is 2 × (12), the 𝔮₇-part has factors 2 and 10, the 𝔮₁₀-part
+4 and 8. So besides M·I there are three local types (B, A, E) at each of 𝔮₇ and 𝔮₁₀: **9 genera, 28 classes**
+(BB, BA, AB, AA: 1 each; BE, AE, EB, EA: 2 each; EE: 16). Found by 2-neighbours with an exact isomorphism test; the
+Eichler mass (1/14, 1, 14) is met in each genus. Duality: BB ↔ AA, BA ↔ AB, BE ↔ AE, EB ↔ EA, EE self-dual.
+The depth-1 counts of `gap/sublattices.g` (capped at 60 per prime) were not a classification.
+
+**Pooled bound.** A vector v found at any twist, with α = h(v, v) ∈ F, gives min(N, a) ≤ Tr(a u² α) for every a and
+unit u, and likewise on the dual side. This bounds the product at every real twist from the pooled vectors (no
+continuity factor except the grid cell, 1.084), and is much sharper than one BKZ per twist (raw BKZ-20/30 values were 48–75).
+
+| classes | pooled best at a sample | bound for the whole real family |
+|---|---|---|
+| BB (= M), BA, BE, EB and duals | 27.1 – 31.8 | 29.3 – 35.9 |
+| 14 of the 16 EE classes | 36.0 (even unimodular, min ≤ 6) | ≤ 38.8 |
+| EE₁₄ | 37.7 | 40.6 |
+| EE₉ | 41.0 | 45.0 |
+
+**No twist of any SL₂(13)-lattice in this representation has min·min* above 45.** The representation is closed.
