@@ -1007,3 +1007,16 @@ q⁵⁰. Exact arithmetic throughout.
 - **So the theta programme cannot decide the question**: both "min L* = 6" and "short dual vectors exist" are
   compatible with modularity and positivity. It would become sharp only with about 9 further exact coefficients
   (point counts of height 24, 26, … on the surface).
+
+### 8.21 MW128: closed for now (24 Dec 2026)
+
+Work on MW128 is stopped at the user's request. State at closing:
+- **Proved:** min L = 22; every dual vector of depth ≤ 4 has norm ≥ 6, and norm 6 is attained (depth 4, height 48).
+  Depth-5 vectors without translation stabiliser have norm ≥ 3.5 (§8.19).
+- **Open:** depth-5 vectors of norm 3.5–5.5 (heights 56–88), and depth-5 vectors in the 64-dimensional
+  translation eigenlattices (the exact enumeration there was stopped unfinished after four hours).
+- **So:** min L · min L* ∈ [77, 132]; MW128 is non-E-type iff min L* = 6, which is neither proved nor refuted.
+- **Not decisive:** bootstrap/frame inequalities, design bounds, theta-series LP (§8.19, §8.20). The H0 and H6
+  theta runs were stopped before writing their result files; their figures in §8.20 are from the logs.
+- **Remaining route:** the finite search of §8.19 (about 2⁴⁵ classes of R mod 2L per orbit, each decided by a Padé
+  computation at ∞ to order s⁷⁷), or a lattice sieve in dimension 128 on L*.
