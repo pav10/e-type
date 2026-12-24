@@ -1,0 +1,17 @@
+{
+ "0": {
+  "feasible": "optimal",
+  "a(norm 22)": [
+   "optimal",
+   0.0,
+   "optimal",
+   55080244673968.445
+  ],
+  "b(norm 6.0)": [
+   "optimal",
+   0.0,
+   "optimal",
+   56676315145110.04
+  ]
+ }
+}
