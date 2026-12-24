@@ -1020,3 +1020,38 @@ Work on MW128 is stopped at the user's request. State at closing:
   theta runs were stopped before writing their result files; their figures in §8.20 are from the logs.
 - **Remaining route:** the finite search of §8.19 (about 2⁴⁵ classes of R mod 2L per orbit, each decided by a Padé
   computation at ∞ to order s⁷⁷), or a lattice sieve in dimension 128 on L*.
+
+### 8.22 Density scan below rank 100 (24 Dec 2026): Nebe–Sloane table and the Mordell–Weil families
+
+Source: the Nebe–Sloane table "Densest packings presently known" (last modified Feb 2012), pasted by the user (the
+host is not reachable from this environment). `scripts/density_scan.py` → results/density_scan.json.
+
+A witness needs min L · min L* ≥ n, so max(γ(L), γ(L*)) ≥ √n. With γ = 4δ^{2/n}:
+
+| n | best known lattice | γ | γ/√n | density gain needed to reach √n |
+|---|---|---|---|---|
+| 48 | P48 | 6.000 | 0.866 | 2^10.0 |
+| 54 | Elkies MW54 (char 3) | 6.013 | 0.818 | 2^15.6 |
+| 56 | MW56 (Shioda, p = 29) | 6.181 | 0.826 | 2^15.4 |
+| 64 | Ne64 | 6.928 | 0.866 | 2^13.3 |
+| 72 | Γ72 | 8.000 | 0.943 | 2^6.1 |
+| 80 | MW80 (Shioda, p = 41) | 8.02 | 0.897 | 2^12.6 |
+| 84 | Chen A84 (arXiv:1110.1950) | 7.37 | 0.804 | 2^26.5 |
+| 92 | MW92 (Shioda, p = 47) | 8.906 | 0.928 | 2^9.9 |
+| 104 | MW104 (p = 53) | 9.772 | 0.958 | 2^6.4 |
+| 116 | MW116 (p = 59) | 10.62 | 0.986 | 2^2.3 |
+| 128 | MW128 | 11.49 | 1.015 | — |
+
+- The table lists nothing between 48 and 128 except 54, 56, 64, 72, 80. The other dimensions are not gaps in our
+  data; no record is listed there.
+- **Mordell–Weil scan, on paper.** Shioda's family (y² = x³ + 1 + t^{p+1}, p ≡ 5 mod 6: rank 2p − 2, min (p+1)/3,
+  det p^{(p−5)/3}) and Elkies' characteristic-2 family (rank 2q, q = 4^k: min (q+2)/3, det q^{(q−4)/3}) reproduce the
+  table values at 56, 80, 128 and Q32's density at 32. In both, γ/√n grows monotonically with the rank
+  (0.70, 0.74, 0.79, 0.83, 0.90, 0.93, 0.96, 0.99) and first exceeds 1 at rank 128. Elkies' rank-64 member is below
+  Ne64 (math/0011171, introduction). Members with reducible fibres (6 ∤ p+1, or the j = 1728 quartic twists) lose
+  to these: their narrow lattices have much larger determinant.
+- Not checked: sub-families t^m with m a proper divisor of q+1 for a prime power q (determinant not computed; the
+  expected exponent scales with q, which makes them worse than the prime case), and non-isotrivial Delsarte
+  surfaces.
+- **Conclusion.** No known lattice below rank 100 is within a factor 2⁶ in density of a witness. The smallest gap is
+  rank 72, then rank 92 and rank 48.

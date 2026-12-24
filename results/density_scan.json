@@ -1,0 +1,200 @@
+[
+ {
+  "n": 8,
+  "name": "Shioda j=0, p = 5: min 2, det 5^0",
+  "log2_centre_density": -4.0,
+  "gamma": 2.0,
+  "sqrt_n": 2.8284,
+  "ratio": 0.7071,
+  "log2_density_gain_needed": 4.0
+ },
+ {
+  "n": 8,
+  "name": "Elkies char 2, q = 4: min 2, det 4^0",
+  "log2_centre_density": -4.0,
+  "gamma": 2.0,
+  "sqrt_n": 2.8284,
+  "ratio": 0.7071,
+  "log2_density_gain_needed": 4.0
+ },
+ {
+  "n": 20,
+  "name": "Shioda j=0, p = 11: min 4, det 11^2",
+  "log2_centre_density": -3.459,
+  "gamma": 3.1472,
+  "sqrt_n": 4.4721,
+  "ratio": 0.7037,
+  "log2_density_gain_needed": 10.14
+ },
+ {
+  "n": 32,
+  "name": "Elkies char 2, q = 16: min 6, det 16^4",
+  "log2_centre_density": 1.359,
+  "gamma": 4.2426,
+  "sqrt_n": 5.6569,
+  "ratio": 0.75,
+  "log2_density_gain_needed": 13.28
+ },
+ {
+  "n": 32,
+  "name": "Shioda j=0, p = 17: min 6, det 17^4",
+  "log2_centre_density": 1.184,
+  "gamma": 4.2106,
+  "sqrt_n": 5.6569,
+  "ratio": 0.7443,
+  "log2_density_gain_needed": 13.63
+ },
+ {
+  "n": 44,
+  "name": "Shioda j=0, p = 23: min 8, det 23^6",
+  "log2_centre_density": 8.429,
+  "gamma": 5.2167,
+  "sqrt_n": 6.6332,
+  "ratio": 0.7865,
+  "log2_density_gain_needed": 15.25
+ },
+ {
+  "n": 48,
+  "name": "P48 (table)",
+  "log2_centre_density": 14.039,
+  "gamma": 6.0,
+  "sqrt_n": 6.9282,
+  "ratio": 0.866,
+  "log2_density_gain_needed": 9.96
+ },
+ {
+  "n": 54,
+  "name": "Elkies MW54, char 3 (table)",
+  "log2_centre_density": 15.88,
+  "gamma": 6.0133,
+  "sqrt_n": 7.3485,
+  "ratio": 0.8183,
+  "log2_density_gain_needed": 15.62
+ },
+ {
+  "n": 56,
+  "name": "MW56 (table)",
+  "log2_centre_density": 17.58,
+  "gamma": 6.1811,
+  "sqrt_n": 7.4833,
+  "ratio": 0.826,
+  "log2_density_gain_needed": 15.45
+ },
+ {
+  "n": 56,
+  "name": "Shioda j=0, p = 29: min 10, det 29^8",
+  "log2_centre_density": 17.582,
+  "gamma": 6.1814,
+  "sqrt_n": 7.4833,
+  "ratio": 0.826,
+  "log2_density_gain_needed": 15.44
+ },
+ {
+  "n": 64,
+  "name": "Ne64 (table)",
+  "log2_centre_density": 25.359,
+  "gamma": 6.9282,
+  "sqrt_n": 8.0,
+  "ratio": 0.866,
+  "log2_density_gain_needed": 13.28
+ },
+ {
+  "n": 72,
+  "name": "Gamma72 (table)",
+  "log2_centre_density": 36,
+  "gamma": 8.0,
+  "sqrt_n": 8.4853,
+  "ratio": 0.9428,
+  "log2_density_gain_needed": 6.12
+ },
+ {
+  "n": 80,
+  "name": "Shioda j=0, p = 41: min 14, det 41^12",
+  "log2_centre_density": 40.149,
+  "gamma": 8.0207,
+  "sqrt_n": 8.9443,
+  "ratio": 0.8967,
+  "log2_density_gain_needed": 12.58
+ },
+ {
+  "n": 80,
+  "name": "MW80 (table)",
+  "log2_centre_density": 40.14,
+  "gamma": 8.0194,
+  "sqrt_n": 8.9443,
+  "ratio": 0.8966,
+  "log2_density_gain_needed": 12.6
+ },
+ {
+  "n": 84,
+  "name": "Chen analogous Craig A84",
+  "log2_centre_density": 37.006,
+  "gamma": 7.3671,
+  "sqrt_n": 9.1652,
+  "ratio": 0.8038,
+  "log2_density_gain_needed": 26.47
+ },
+ {
+  "n": 85,
+  "name": "Chen (lower bound)",
+  "log2_centre_density": 35.83,
+  "gamma": 7.1754,
+  "sqrt_n": 9.2195,
+  "ratio": 0.7783,
+  "log2_density_gain_needed": 30.74
+ },
+ {
+  "n": 86,
+  "name": "Chen (lower bound)",
+  "log2_centre_density": 37.33,
+  "gamma": 7.3012,
+  "sqrt_n": 9.2736,
+  "ratio": 0.7873,
+  "log2_density_gain_needed": 29.67
+ },
+ {
+  "n": 92,
+  "name": "Shioda j=0, p = 47: min 16, det 47^14",
+  "log2_centre_density": 53.118,
+  "gamma": 8.9057,
+  "sqrt_n": 9.5917,
+  "ratio": 0.9285,
+  "log2_density_gain_needed": 9.85
+ },
+ {
+  "n": 104,
+  "name": "Shioda j=0, p = 53: min 18, det 53^16",
+  "log2_centre_density": 67.013,
+  "gamma": 9.7724,
+  "sqrt_n": 10.198,
+  "ratio": 0.9583,
+  "log2_density_gain_needed": 6.4
+ },
+ {
+  "n": 116,
+  "name": "Shioda j=0, p = 59: min 20, det 59^18",
+  "log2_centre_density": 81.728,
+  "gamma": 10.6229,
+  "sqrt_n": 10.7703,
+  "ratio": 0.9863,
+  "log2_density_gain_needed": 2.31
+ },
+ {
+  "n": 128,
+  "name": "MW128 (table)",
+  "log2_centre_density": 97.4,
+  "gamma": 11.4866,
+  "sqrt_n": 11.3137,
+  "ratio": 1.0153,
+  "log2_density_gain_needed": 0.0
+ },
+ {
+  "n": 128,
+  "name": "Elkies char 2, q = 64: min 22, det 64^20",
+  "log2_centre_density": 97.404,
+  "gamma": 11.487,
+  "sqrt_n": 11.3137,
+  "ratio": 1.0153,
+  "log2_density_gain_needed": 0.0
+ }
+]
