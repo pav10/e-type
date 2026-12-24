@@ -49,5 +49,164 @@
 "dim": 32,
 "min": 8.0,
 "count": 146880
+},
+{
+"generators (bitmasks of z^i)": [
+3424,
+9,
+126
+],
+"dim": 16,
+"min": 8.0,
+"count": 4320
+},
+{
+"generators (bitmasks of z^i)": [
+3424,
+9,
+126,
+92
+],
+"dim": 8,
+"min": 8.0,
+"count": 240
+},
+{
+"generators (bitmasks of z^i)": [
+3424,
+9,
+126,
+92,
+2914
+],
+"dim": 4,
+"min": 8.0,
+"count": 24
+},
+{
+"generators (bitmasks of z^i)": [
+3836,
+2080
+],
+"dim": 32,
+"min": 6.0,
+"count": 15360
+},
+{
+"generators (bitmasks of z^i)": [
+3836,
+2080,
+3467
+],
+"dim": 16,
+"min": 8.0,
+"count": 4320
+},
+{
+"generators (bitmasks of z^i)": [
+3836,
+2080,
+3467,
+2070
+],
+"dim": 8,
+"min": 8.0,
+"count": 240
+},
+{
+"generators (bitmasks of z^i)": [
+3836,
+2080,
+3467,
+2070,
+1657
+],
+"dim": 4,
+"min": 8.0,
+"count": 24
+},
+{
+"generators (bitmasks of z^i)": [
+3472,
+24
+],
+"dim": 32,
+"min": 8.0,
+"count": 146880
+},
+{
+"generators (bitmasks of z^i)": [
+3472,
+24,
+3844
+],
+"dim": 16,
+"min": 8.0,
+"count": 4320
+},
+{
+"generators (bitmasks of z^i)": [
+3472,
+24,
+3844,
+2300
+],
+"dim": 8,
+"min": 8.0,
+"count": 240
+},
+{
+"generators (bitmasks of z^i)": [
+3472,
+24,
+3844,
+2300,
+1941
+],
+"dim": 4,
+"min": 8.0,
+"count": 24
+},
+{
+"generators (bitmasks of z^i)": [
+1407,
+771
+],
+"dim": 32,
+"min": 8.0,
+"count": 146880
+},
+{
+"generators (bitmasks of z^i)": [
+1407,
+771,
+4001
+],
+"dim": 16,
+"min": 8.0,
+"count": 4320
+},
+{
+"generators (bitmasks of z^i)": [
+1407,
+771,
+4001,
+3955
+],
+"dim": 8,
+"min": 8.0,
+"count": 240
+},
+{
+"generators (bitmasks of z^i)": [
+1407,
+771,
+4001,
+3955,
+1748
+],
+"dim": 4,
+"min": 8.0,
+"count": 24
 }
 ]
