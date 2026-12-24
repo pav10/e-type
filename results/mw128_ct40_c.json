@@ -1,0 +1,26 @@
+{
+ "branch": "e1 != 0, height 40 (four poles)",
+ "slices": 24570,
+ "slices_per_g16": {
+  "1": 4095,
+  "3": 4095,
+  "7": 4095,
+  "11": 4095,
+  "15": 4095,
+  "31": 4095
+ },
+ "solutions": 367840,
+ "solutions_per_g16": {
+  "1": 64064,
+  "11": 60660,
+  "15": 61012,
+  "3": 60348,
+  "31": 60336,
+  "7": 61420
+ },
+ "F4_classes": 91960,
+ "depth_distribution": {
+  "2": 91960
+ },
+ "conclusion": "no class-c*t point of height 40 with e1 != 0 has depth >= 3; with results/mw128_ct40_e10.json (e1 = 0, all depth 2) depth 4 at height 40 is excluded"
+}
