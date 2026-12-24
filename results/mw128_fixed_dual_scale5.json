@@ -1,0 +1,10 @@
+{
+ "automorphisms": [
+  "aut_scale(P, 13)"
+ ],
+ "dim": 24,
+ "denominator": 2,
+ "lll_diagonal_min": 10.0,
+ "min": 10.0,
+ "count_min": 196560
+}

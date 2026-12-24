@@ -1,0 +1,8 @@
+{
+ "automorphisms": [
+  "aut_shift(P, z^0)"
+ ],
+ "dim": 64,
+ "denominator": 2,
+ "lll_diagonal_min": 7.0
+}

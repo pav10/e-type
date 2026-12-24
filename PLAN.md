@@ -899,3 +899,34 @@ height-40 points of depth 2), all consistent.
 Additional data (`scripts/mw128_ct_depthdata.py`, results/mw128_ct_depthdata*.json): for P₁ + φᵏ(Q) and
 P₁ + φ(Q − τ_bQ), depth(P) = 3 when depth(R) ≥ 2 and depth(P) = 2 when depth(R) ≤ 1 (70 cases). No pole-divisor
 invariant (e₁, additivity of D, factor degrees) tracks depth beyond what the criterion says.
+
+### 8.18 Height 40 closed; min L* ≤ 6 is attained; where the problem now stands (24 Dec 2026)
+
+**Height 40 (four poles), complete.** The C port (`c/ct40.c`, `c/ct40depth.c`, input exported by
+`scripts/mw128_ct40_export.py`) ran all 24 570 slices of the e₁ ≠ 0 branch: 367 840 solutions in 91 960 F₄-classes,
+**all of depth 2** (results/mw128_ct40_c.json). With the e₁ = 0 branch (§8.16), **no depth-4 point has height ≤ 40**.
+
+**Sublattices of L\* fixed by automorphisms** (`scripts/mw128_fixed_dual.py`, `mw128_shift_group.py`,
+`mw128_fixed_shift_sub.py`, `mw128_fixed64.py`):
+- t ↦ ζt of order 13: fixed sublattice of L* has dimension 8, minimum 26, 240 minimal vectors (scaled E₈).
+- t ↦ ζt of order 5: dimension 24, minimum 10, 196 560 minimal vectors (scaled Leech).
+- The order-3 automorphism has no fixed vectors.
+- The translations τ_b generate an extraspecial group 2^(1+12) on L (squares and commutators ±1;
+  results/mw128_shift_group.json). For commuting sets of r translations with square +1, the fixed sublattice of L*
+  has dimension 128/2^r. For r = 2, 3, 4, 5 it has minimum 8 with 146 880, 4 320, 240, 24 minimal vectors (scaled
+  Barnes–Wall lattices BW₃₂, BW₁₆, E₈, D₄; results/mw128_fixed_shift_sub.json).
+- r = 1 (dimension 64, det 2⁻⁴ in the L* scale): BKZ finds **vectors of norm exactly 6**, on both the +1 and the −1
+  eigenlattice. They are w with π³w ∈ L: **depth-4 points of height 48** (`scripts/mw128_dual_norm6.py`).
+
+**Consequences.**
+- **min L\* ≤ 6**, so min L · min L* ≤ 132. The target min L* ≥ 6 is therefore an equality statement, and the bound
+  "depth 4 needs height ≥ 48" is sharp: excluded at 32 and 40, attained at 48.
+- What remains is exactly: **no depth-5 point of height 48, 56, …, 88** (8 to 28 poles).
+
+**Assessment.**
+- A Gaussian count for 4L* predicts about e^18.8 ≈ 10⁸ vectors at height 88 and 3·10⁵ at height 80, against an
+  automorphism group of order about 4·10⁷. So a generic lattice of this density would have a few orbits at height 88.
+  The same count would predict e^18 vectors of norm 20 in L, where there are none. The statement is plausible but
+  not safe; the fixed-sublattice searches are the cheap way to refute it.
+- The depth-5 criterion cannot be linear (§8.17). Even with a quadratic criterion, enumeration at 28 poles is out
+  of reach, so a proof needs a structural argument, not a larger search.

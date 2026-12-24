@@ -1,0 +1,7 @@
+{
+ "automorphisms": [
+  "aut_shift(P, z^0)",
+  "aut_shift(P, z^1365)"
+ ],
+ "dim": 0
+}
