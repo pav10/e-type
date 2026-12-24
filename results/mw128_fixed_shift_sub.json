@@ -1,0 +1,53 @@
+[
+{
+"generators (bitmasks of z^i)": [
+551,
+3472
+],
+"dim": 32,
+"min": 8.0,
+"count": 146880
+},
+{
+"generators (bitmasks of z^i)": [
+551,
+3472,
+1842
+],
+"dim": 16,
+"min": 8.0,
+"count": 4320
+},
+{
+"generators (bitmasks of z^i)": [
+551,
+3472,
+1842,
+1999
+],
+"dim": 8,
+"min": 8.0,
+"count": 240
+},
+{
+"generators (bitmasks of z^i)": [
+551,
+3472,
+1842,
+1999,
+117
+],
+"dim": 4,
+"min": 8.0,
+"count": 24
+},
+{
+"generators (bitmasks of z^i)": [
+3424,
+9
+],
+"dim": 32,
+"min": 8.0,
+"count": 146880
+}
+]
