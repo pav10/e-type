@@ -1245,3 +1245,21 @@ continuity factor except the grid cell, 1.084), and is much sharper than one BKZ
 | EE₉ | 41.0 | 45.0 |
 
 **No twist of any SL₂(13)-lattice in this representation has min·min* above 45.** The representation is closed.
+
+### 8.29 Rank 72: automorphism types of the minimum-18 targets (26 Dec 2026)
+
+`scripts/aut_types72.py` (2 s; all checks are asserts), results/aut_types72.md (lemmas with proofs, tables, masses).
+Prime-order automorphisms σ of a target L (type q-(n_q, n_1)-s) are restricted by: index and determinant bookkeeping,
+parity, the residue degree of p in ℚ(ζ_q), the norm residue symbol of the Hermitian determinant, existence of the
+genus of the fixed lattice, Hermite bounds on the fixed lattice, its perp and their partners L* ∩ ℚF, L* ∩ ℚZ, and
+θ_F ≡ θ_L mod q. Checked on Leech (all 16 known types survive) and Γ72 (all types allowed by Nebe survive).
+
+- **No prime q ≥ 23 is possible for any target; no type with Hermitian rank ≤ 2 survives.** In particular 37 and 73
+  are excluded, so the SL₂(37) route could never have reached these targets.
+- (34; 18, 20) at p = 5: only q = 2, 3, 5 and 7-(10,12)-10. (32; 18, 20): also 13-(6,0)-0. (36; 20, 20): also
+  19-(4,0)-0, 7-(12,0)-0. Level 7 (28; 18, 28): only q ≤ 7.
+- Fixed-point-free genera have masses 10⁴⁷ and more: not enumerable.
+- Feasible: ideal lattices over ℚ(ζ_m), m = 135, 95, 228, 252, 152, 216 — about 1.2·10⁵ lattices, **only for the
+  5-modular target (36; 20, 20)**; the cheaper targets are not ideal lattices over any cyclotomic field.
+  Needs class groups in degree 72 (not attempted in PARI).
+All exclusions are proofs (with published Hermite bounds); for q ≤ 7 the lists are necessary conditions only.
