@@ -1,0 +1,450 @@
+[
+{
+"lattice": "S44M2b_1_p2_1",
+"p": 2,
+"index_exponent": 4,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_10",
+"p": 2,
+"index_exponent": 8,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_11",
+"p": 2,
+"index_exponent": 8,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_12",
+"p": 2,
+"index_exponent": 6,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_13",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_14",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_15",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_16",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_17",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_18",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_19",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_2",
+"p": 2,
+"index_exponent": 4,
+"twists": 12,
+"best": 2.4,
+"best_base": 2.4
+},
+{
+"lattice": "S44M2b_1_p2_20",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_21",
+"p": 2,
+"index_exponent": 9,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_22",
+"p": 2,
+"index_exponent": 12,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_23",
+"p": 2,
+"index_exponent": 10,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_24",
+"p": 2,
+"index_exponent": 10,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_25",
+"p": 2,
+"index_exponent": 10,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_26",
+"p": 2,
+"index_exponent": 10,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_27",
+"p": 2,
+"index_exponent": 13,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_28",
+"p": 2,
+"index_exponent": 13,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_29",
+"p": 2,
+"index_exponent": 13,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_3",
+"p": 2,
+"index_exponent": 4,
+"twists": 12,
+"best": 2.4,
+"best_base": 2.4
+},
+{
+"lattice": "S44M2b_1_p2_30",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_31",
+"p": 2,
+"index_exponent": 11,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_32",
+"p": 2,
+"index_exponent": 11,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_33",
+"p": 2,
+"index_exponent": 11,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_34",
+"p": 2,
+"index_exponent": 14,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_35",
+"p": 2,
+"index_exponent": 14,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_36",
+"p": 2,
+"index_exponent": 14,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_37",
+"p": 2,
+"index_exponent": 14,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_38",
+"p": 2,
+"index_exponent": 17,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_39",
+"p": 2,
+"index_exponent": 17,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_4",
+"p": 2,
+"index_exponent": 4,
+"twists": 12,
+"best": 2.4,
+"best_base": 2.4
+},
+{
+"lattice": "S44M2b_1_p2_40",
+"p": 2,
+"index_exponent": 17,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_41",
+"p": 2,
+"index_exponent": 12,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_42",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_43",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_44",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_45",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_46",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_47",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_48",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_49",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_5",
+"p": 2,
+"index_exponent": 5,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_50",
+"p": 2,
+"index_exponent": 15,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_51",
+"p": 2,
+"index_exponent": 18,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_52",
+"p": 2,
+"index_exponent": 18,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_53",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 6.4,
+"best_base": 6.4
+},
+{
+"lattice": "S44M2b_1_p2_54",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_55",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_56",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_57",
+"p": 2,
+"index_exponent": 16,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_58",
+"p": 2,
+"index_exponent": 19,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_59",
+"p": 2,
+"index_exponent": 19,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+},
+{
+"lattice": "S44M2b_1_p2_6",
+"p": 2,
+"index_exponent": 5,
+"twists": 12,
+"best": 3.2,
+"best_base": 3.2
+}
+]

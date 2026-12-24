@@ -1,0 +1,30 @@
+{
+"name": "4L3_4a_1",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "2^84",
+"min": 6,
+"min_dual_scaled": 8,
+"product": 18.0,
+"base_product": 12.0,
+"filtration": [
+[
+2,
+1,
+18.0
+]
+],
+"log": [
+0.0
+]
+}
+],
+"best": 18.0,
+"family_bound": 12.0
+}

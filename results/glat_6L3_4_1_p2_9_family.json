@@ -1,0 +1,24 @@
+{
+"name": "6L3_4_1_p2_9",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "2^60 3^36",
+"min": 16,
+"min_dual_scaled": 12,
+"product": 32.0,
+"base_product": 32.0,
+"filtration": [],
+"log": [
+0.0
+]
+}
+],
+"best": 32.0,
+"family_bound": 32.0
+}

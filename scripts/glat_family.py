@@ -25,7 +25,9 @@ def prepare():
         U = pari.qflllgram(G0, 1); G = pari.mattranspose(U) * G0 * U; G = G / pari.content(G)
         return {"n": n, "e": 1, "grams": [[[int(G[i, j]) for j in range(n)] for i in range(n)]], "emb": [[1.0]], "units": []}
     if pari.mattranspose(Z) * G0 != G0 * Z:                      # CM centre: keep its real subfield
-        Z = Z + G0**-1 * pari.mattranspose(Z) * G0
+        Zs = G0**-1 * pari.mattranspose(Z) * G0                   # adjoint = complex conjugate
+        # Z + Zs can be 0 or generate too small a field (e.g. Z = i r); take the self-adjoint combination of largest degree
+        Z = max([Z + Zs, Z * Zs, Z * Z + Zs * Zs, Z * Zs + Z + Zs], key=lambda T: int(pari.poldegree(pari.minpoly(T))))
         if pari.poldegree(pari.minpoly(Z)) == 1:
             Z = 0 * Z
     if pari.poldegree(pari.minpoly(Z)) == 1:

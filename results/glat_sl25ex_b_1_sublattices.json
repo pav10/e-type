@@ -1,0 +1,154 @@
+[
+{
+"lattice": "sl25ex_b_1_p2_1",
+"p": 2,
+"index_exponent": 36,
+"twists": 6,
+"best": 30.31578947368421,
+"best_base": 30.31578947368421
+},
+{
+"lattice": "sl25ex_b_1_p2_2",
+"p": 2,
+"index_exponent": 36,
+"twists": 6,
+"best": 29.09090909090909,
+"best_base": 29.09090909090909
+},
+{
+"lattice": "sl25ex_b_1_p3_1",
+"p": 3,
+"index_exponent": 1,
+"twists": 6,
+"best": 29.941520467836256,
+"best_base": 29.941520467836256
+},
+{
+"lattice": "sl25ex_b_1_p3_10",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_11",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_12",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_13",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 20.0,
+"best_base": 20.0
+},
+{
+"lattice": "sl25ex_b_1_p3_14",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_15",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_16",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_17",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_18",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_19",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_2",
+"p": 3,
+"index_exponent": 4,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_20",
+"p": 3,
+"index_exponent": 11,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_21",
+"p": 3,
+"index_exponent": 11,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_22",
+"p": 3,
+"index_exponent": 11,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_23",
+"p": 3,
+"index_exponent": 11,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+},
+{
+"lattice": "sl25ex_b_1_p3_24",
+"p": 3,
+"index_exponent": 9,
+"twists": 6,
+"best": 24.0,
+"best_base": 24.0
+}
+]

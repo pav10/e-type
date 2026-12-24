@@ -1190,3 +1190,32 @@ Smallest Hermite-invariant jump over Γ72 (γ = 8): about 6.5–7 %, at non-modu
 p = 5, det 5³⁴, min 18, dual min 20/5 (γ(L) = 8.42, γ(L*) = 8.55; kissing numbers 25257310000 and 50631009480),
 or p = 7, det 7²⁸, min 18, dual min 28/7. The modular targets need 12–13 %.
 Composite levels are not treated.
+
+### 8.27 Rank 72: second round of the group screen (25 Dec 2026)
+
+`gap/glattice2.g`, `gap/deg72_groups2.g`, `scripts/glat_family1.py`, `glat_sublattices1.py`, `glat_climb1.py`.
+
+**Bug.** `Image(IsomorphismPermGroup(SL(2,q)))` returned a group of order |GL(2,q)|, so the SL₂(13) and SL₂(5) × A₅
+tasks of §8.24 were run on the wrong group. `glattice2.g` checks the order and compares the character table with the
+library table. Sp₄(3) and 2.A₇ of §8.24 were not affected. Second bug: a CM centre whose class sum is purely imaginary
+was read as ℚ (fixed in `glat_family.py`); the §8.24 entries had the right centre degrees.
+
+Products are BKZ-30 upper bounds; "lattices" = base lattice plus depth-1 sublattices scanned.
+
+| group | character | real centre degree | lattices | best (twists) | best (sublattices) | refined |
+|---|---|---|---|---|---|---|
+| 4₂.L₃(4) | 36 | 1 | 25 + climb | 18.0 | 36.0 (unimodular, min ≤ 6) | – |
+| 2.L₂(13) | 12 | 3 | 1 | 36.9 | – | 24.6 |
+| 3^(1+4):4A₅ | 36 | 2 | 13 | 20.0 | 33.6 | – |
+| perfect group of order 29160 | 18 | 2 | 20 | 32.0 | 30.3 | 28.4 |
+| 6.L₃(4) | 36 | 1 | 32 + climb | 12.0 | 32.0 | – |
+| 2.L₂(19).2 | 18 | 2 | 34 | 28.4 | 28.4 | – |
+| (A₇ × L₂(7)):2 | 36 | 2 | 25 | 11.8 | 13.7 | – |
+| isoclinic L₂(13).2 × 2 | 12 | 3 | 1 | 11.1 | – | – |
+| 2.A₅ × A₅ | 18 | 2 | 44 | 2.0 | 8.0 | – |
+| 2⁶:(3 × A₅), two classes | 36 | 2 | 63, 57 | 2.4 | 6.4 | – |
+
+Need 72; nothing above 40. Not done: 2.A₇ × 3, 4∘2.A₇, 6.A₇ (no subgroup with a one-dimensional fixed space; probably
+Schur index 2, so the entries of deg72_characters.txt with indicator 0 may be spurious); the parameter-free groups
+A₆ × PΓL₂(8), S₄ × U₄(2).2, 3⁵:U₄(2), 2.U₄(2).2, S₃ × J₂.2; 3².3^(1+2):8; everything needing the ATLAS. Several
+sublattice scans were cut by a time cap (2.L₂(19).2 at p = 19 has 362 sublattices, none scanned).

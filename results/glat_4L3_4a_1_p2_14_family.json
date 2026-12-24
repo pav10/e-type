@@ -1,0 +1,24 @@
+{
+"name": "4L3_4a_1_p2_14",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "1",
+"min": 6,
+"min_dual_scaled": 6,
+"product": 36.0,
+"base_product": 36.0,
+"filtration": [],
+"log": [
+0.0
+]
+}
+],
+"best": 36.0,
+"family_bound": 36.0
+}
