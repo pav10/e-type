@@ -53,7 +53,7 @@ if __name__ == "__main__":
         for j in range(K):
             pt = [i / K * U1[k] + j / K * U2[k] for k in range(3)]
             worst = max(worst, min(r["product"] * math.exp(spread([pt[k] - r["log"][k] for k in range(3)])) for r in rows))
-    cell = math.exp(spread([U1[k] / K + U2[k] / K for k in range(3)]))
+    cell = math.exp(max(spread([i * U1[k] / K + j * U2[k] / K for k in range(3)]) for i in (0, 1) for j in (0, 1)))   # all cell vertices
     best = max(rows, key=lambda r: r["product"])
     print("best product found %.3f at a = %s;  bound for the whole real family %.2f (grid %.2f x cell factor %.3f)" % (best["product"], best["a"], worst * cell, worst, cell))
     json.dump({"block": block, "rows": rows, "family_bound": worst * cell}, open(R + "/results/sl2_13c_family_c%d.json" % cmax, "w"), indent=0)

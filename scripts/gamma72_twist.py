@@ -30,13 +30,15 @@ if not os.path.exists(out):
         Z72 = pari.matinverseimage(B, _kron(I1, Z) * B)
         U = pari.qflllgram(G72, 1); G72 = pari.mattranspose(U) * G72 * U; Z72 = U**-1 * Z72 * U
         assert pari.matdet(G72) == 1 and is_even(G72) and pari.mattranspose(Z72) * G72 * Z72 == G72 and Z72**13 == 1
-        # BKZ on one basis can miss norm-6 vectors (it did, on structure 0): test isometric copies as well
-        nr = 99
-        for k in range(0, 7):
-            Uk = pari.matid(72) if k == 0 else Z72**k + Z72**-k          # unit of Z[zeta + 1/zeta]: an isometric copy
-            Gk = pari.mattranspose(Uk) * G72 * Uk
-            for M in (Gk, Gk**-1):
-                nr = min(nr, bkz_shortest(M, block=40)[0])
+        # BKZ on one basis can miss norm-6 vectors; unit twists and dual bases are not reliable either (audit, PLAN 8.25).
+        # Random unimodular changes of basis found norm 6 in 12/12 trials on the bad structures.
+        import random as _r
+        rg = _r.Random(i); nr = 99
+        for k in range(12):
+            Uk = pari.matid(72)
+            for _ in range(288):
+                a_, b_ = rg.sample(range(72), 2); E = pari.matid(72); E[a_, b_] = rg.choice((-1, 1)); Uk = Uk * E
+            nr = min(nr, bkz_shortest(pari.mattranspose(Uk) * G72 * Uk, block=40)[0])
             if nr < 8: break
         print("Leech structure %d: tensor shortest found %d" % (i, nr), flush=True)
         if nr >= 8:
@@ -59,7 +61,7 @@ for c in itertools.product(range(-amax, amax + 1), repeat=6):
     e = [c[0] + sum(c[k] * rho[j][k] for k in range(1, 6)) for j in range(6)]
     if min(e) <= 1e-9: continue
     Na = round(math.prod(e))
-    key = tuple(round(x / math.prod(e) ** (1 / 6), 6) for x in sorted(e))      # up to Galois conjugation (not units)
+    key = tuple(round(x / math.prod(e) ** (1 / 6), 6) for x in sorted(e))      # up to Galois conjugation: only the order-2 conjugates are known to give isometric lattices, so this drops some twists
     if key in seen: continue
     seen[key] = 1; cands.append((Na, c))
 cands.sort()

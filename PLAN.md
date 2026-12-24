@@ -1143,3 +1143,32 @@ table. So this table excludes these particular lattices, not the representations
 construct without the ATLAS (3.J₃, covers of L₃(4), 3₂.U₄(3), 6.A₇, the sporadic local subgroups), SL₂(5) × A₅ and
 SL₂(13) through this pipeline (the character filter found no match; not debugged), (A₇ × L₂(7)):2, S₃ × J₂.2 (too slow).
 (iii) Groups outside the library.
+
+### 8.25 Audit of §8.23–8.24 and literature (25 Dec 2026)
+
+Independent audit: results/audit_rank72.md, scripts/audit_*.py. Literature: results/lit_rank72.md.
+
+**Confirmed.** The lemma product(ts) ≤ (max s / min s)·product(t) (proved; 0 violations on 256 exact pairs at p = 13) and its
+use in the code. SL₂(37): the group generated is SL₂(37) (order 50616, perfect, centre 2); the 18-dimensional constituent is
+absolutely irreducible mod 2, 3, 19, 37 and the endomorphism order is maximal, so every G-lattice is M·I; Brandt-matrix
+symmetry confirms unit counts 24 and 6; two classes. Explicit vectors: norm 6 in the unimodular member of class 1, norm 10
+in the level-3 member of class 2. The p = 13 table (exact minima). The GAP/PARI conventions, CM handling, O_F-closure and
+dual scaling of the glat pipeline. The Hermitian tensor statement (Barnes ⊗ B): it holds for every B because γ₂₄² = 16.
+
+**Corrections to §8.23–8.24.**
+- All "best product" figures there, apart from the p = 13 table, are products of BKZ-30 upper bounds, not exact values.
+  They are loose: sublattice values of 53–58 fell to 27–32 under BKZ-45 on several copies (`scripts/glat_refine.py`).
+- "3-modular member" (SL₂(37) class 2; Γ72 twist with N(a) = 27): only even, level 3, det 3³⁶ is verified.
+- Γ72 control. Nebe (arXiv:1008.2862, Table 1): one of the nine ℤ[α]-structures of the Leech lattice gives minimum 8,
+  eight give 6. Our structures 0 and 1 have explicit norm-6 vectors. The "14 isometric copies" test was not reliable
+  (from the HNF basis all 14 return 8 on the min-6 lattices); random unimodular base changes find norm 6 in 12/12
+  trials, and `scripts/gamma72_twist.py` now uses those. That structure 2 is Γ72 rests on BKZ finding nothing below 8.
+- Γ72 twists: the scan identified Galois conjugates of a; only the order-2 conjugates are known to give isometric
+  lattices, so up to two further lattices per listed twist were not scanned.
+- `glat_family.py` stored a family bound that mixed in sublattice products (72.9 for PGL₂(19)); fixed. With the exact
+  cell factor the bounds are 55.3 (PGL₂(19)) and 44.7 (PGL₂(17)).
+
+**Literature.** No rank-72 lattice with min·min* > 64 found. Γ72 is dual strongly perfect, hence a local maximum of the
+product. Golden lattices give 51–54. Extremal lattices of levels 7, 11, 14, 15, 23 do not exist in rank 72
+(arXiv:2612.22402), which leaves level 7 with minimum 24 open. Generic upper bound: min·min* < 89.95.
+Nebe's 1998 paper on the SL₂(p)-lattices could not be reached.

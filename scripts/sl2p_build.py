@@ -20,6 +20,7 @@ pari("S = matrix(hh, hh, yy, xx, z^(2*xx*yy) - z^(-2*xx*yy)) / Gs")
 assert pari("Gs^2 == pp") and pari("S^2 == -matid(hh)")
 if pari("(S*T)^3 == matid(hh)"): pari("S = -S")
 assert pari("(S*T)^3 == S^2") and pari("T^pp == matid(hh)")
+# these relations do not present SL2(p); that <S, T> is SL2(p) is checked in scripts/audit_sl2p_group.py (order, perfect, centre)
 g = int(pari.znprimroot(p).lift()); C0 = sorted({pow(g, 4 * k, p) for k in range(h)})
 v = [0] * h
 for xx in C0:

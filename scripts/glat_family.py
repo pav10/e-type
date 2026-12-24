@@ -97,12 +97,14 @@ if __name__ == "__main__":
         print("  a = %-16s det %-28s min %5d  min* %5d  product %7.3f %s" % (" ".join(map(str, r["a"])), r["det"], r["min"], r["min_dual_scaled"], r["product"], "<-- WITNESS?" if r["product"] >= n - 1e-9 else ""))
     best = max(r["product"] for r in rows); bound = best
     if e > 1:
-        K = {2: 400, 3: 60, 4: 22}.get(e, 10); L = np.array([r["log"] for r in rows]); Pr = np.array([r["product"] for r in rows]); worst = 0
+        K = {2: 400, 3: 60, 4: 22}.get(e, 10); L = np.array([r["log"] for r in rows]); Pr = np.array([r["base_product"] for r in rows])     # the lemma covers the twists only, not their sublattices; worst = 0
         for idx in itertools.product(range(K), repeat=e - 1):
             pt = sum((i / K) * u for i, u in zip(idx, units))
             worst = max(worst, float((Pr * np.exp(spread(pt - L))).min()))
         cell = math.exp(float(spread(sum(u / K for u in units)[None, :])[0])) if True else 1
         cell = math.exp(sum(float(np.abs(u).max()) * 2 / K for u in units))
         bound = worst * cell
+    else:
+        bound = max(r["base_product"] for r in rows)
     print("  best product found %.3f (need %d); bound for the whole real family %.2f" % (best, n, bound))
     json.dump({"name": name, "rank": n, "field_degree": e, "block": block, "rows": rows, "best": best, "family_bound": bound}, open(PRE + "_family.json", "w"), indent=0)
