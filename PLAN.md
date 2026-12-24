@@ -1101,3 +1101,45 @@ they are not all of the form M·I; I have not enumerated them. (ii) Other groups
 degree 72 (needs character tables, i.e. GAP). (iii) Twists of Γ72 over the degree-12 real subfield of ℚ(ζ₁₃, √−7).
 
 **Reading.** In all three families every product found away from Γ72 itself is at most 49, against the 72 required.
+
+### 8.24 Rank 72: screen of the GAP character table library (24–25 Dec 2026)
+
+GAP 4.12 with the character table library is installed from the Ubuntu archive
+(`apt-get install gap-core gap-libs gap-character-tables gap-primgrp …`; the ATLAS server is not reachable from here).
+
+**List.** `gap/deg72.g` runs through all library tables of order ≤ 10¹³ and lists the faithful irreducible characters χ
+with χ(1)·[ℚ(χ):ℚ]·m = 72 (m = 2 when the indicator is −1). Result: results/deg72_characters.txt, 204 entries on 180
+tables. Most are local subgroups of sporadic groups. With a real twist parameter: PGL₂(17) and PGL₂(19) (degree 18 over a
+real quartic field, 3 parameters), 2.L₂(13) (2 parameters; §8.23), 3 × L₂(13), 3 × L₂(17), 3 × L₂(19), 2.A₅ × A₅,
+2.L₂(19).2, (A₇ × L₂(7)):2, 2⁶:(3 × A₅), 3.J₃ (degree 18 over ℚ(√5, √−3)), 6.M₂₂-related and some 3-local groups; and
+73:3, 91:3 (ideal lattices of ℚ(ζ₇₃), ℚ(ζ₉₁) with 11 parameters). SL₂(37) is not in the library.
+
+**Pipeline.** `gap/glattice.g` builds one G-lattice per character: it finds H with ⟨1_H^G, χ⟩ = m, projects ℤ[G/H] with
+the central idempotent, and writes the Gram matrix, the generators and a class sum generating the centre.
+`scripts/glat_family.py` forms the O_F-closure, scans the twists up to unit squares, and also tests the canonical
+sublattices M ∩ p^k M*. `scripts/glat_summary.py` recomputes the bound for the real family. Driver:
+`scripts/glat_batch.sh` with the groups of `gap/deg72_groups.g`.
+
+| group, character | centre degree | best product (twists) | best product (sublattices) | bound for the real family |
+|---|---|---|---|---|
+| PGL₂(19), 18 | 4 | 25.3 | 22.7 | 68.2 |
+| PGL₂(17), 18 | 4 | 10.8 | 22.0 | 60.4 |
+| 3 × L₂(19), 18 (two characters) | 2 | 10.1, 8.4 | 16.8, 9.8 | 11.0, 9.2 |
+| 3 × L₂(17), 18 | 2 | 13.2 | 13.2 | 14.5 |
+| 3 × L₂(13), 12 | 3 | 9.9 | 14.8 | 11.5 |
+| L₃(2) ≀ 2, 36 | 1 | 15.7 | 20.6 | — |
+| 3 × J₂.2, 36 | 1 | 7.7 | 12.8 | — |
+| 2.A₇, 36 | 1 | 8.4 | — | — |
+| A₄ × U₄(2), 72 | 1 | 5.4 | 7.2 | — |
+| Sp₄(3), 36 | 1 | 3.6 | — | — |
+| S₁₀ × S₃, 72 (two characters) | 1 | 3.2 | — | — |
+| L₃(8), 72 | 1 | 2.0 | — | — |
+
+Need: 72. **Nothing is near.**
+
+**Limits.** (i) One G-lattice per character, plus its twists and canonical sublattices. The other G-lattice classes are
+not enumerated, and the lattice matters: the hand-built SL₂(37) lattices of §8.23 reach 46–49, far above anything in this
+table. So this table excludes these particular lattices, not the representations. (ii) Not built: groups GAP cannot
+construct without the ATLAS (3.J₃, covers of L₃(4), 3₂.U₄(3), 6.A₇, the sporadic local subgroups), SL₂(5) × A₅ and
+SL₂(13) through this pipeline (the character filter found no match; not debugged), (A₇ × L₂(7)):2, S₃ × J₂.2 (too slow).
+(iii) Groups outside the library.

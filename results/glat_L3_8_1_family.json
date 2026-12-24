@@ -1,0 +1,24 @@
+{
+"name": "L3_8_1",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "73^71",
+"min": 72,
+"min_dual_scaled": 2,
+"product": 1.9726027397260273,
+"base_product": 1.9726027397260273,
+"filtration": [],
+"log": [
+0.0
+]
+}
+],
+"best": 1.9726027397260273,
+"family_bound": 1.9726027397260273
+}

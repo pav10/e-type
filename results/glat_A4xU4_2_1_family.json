@@ -1,0 +1,35 @@
+{
+"name": "A4xU4_2_1",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "2^138 3^30 5^69",
+"min": 54,
+"min_dual_scaled": 12,
+"product": 7.2,
+"base_product": 5.4,
+"filtration": [
+[
+2,
+1,
+7.2
+],
+[
+2,
+2,
+6.4
+]
+],
+"log": [
+0.0
+]
+}
+],
+"best": 7.2,
+"family_bound": 7.2
+}

@@ -1,0 +1,30 @@
+{
+"name": "C3xJ2_2_2",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "3^36 5^98",
+"min": 36,
+"min_dual_scaled": 16,
+"product": 12.8,
+"base_product": 7.68,
+"filtration": [
+[
+5,
+1,
+12.8
+]
+],
+"log": [
+0.0
+]
+}
+],
+"best": 12.8,
+"family_bound": 12.8
+}

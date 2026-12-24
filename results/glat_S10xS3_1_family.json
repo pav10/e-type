@@ -1,0 +1,24 @@
+{
+"name": "S10xS3_1",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "2^56 3^36 5^56",
+"min": 16,
+"min_dual_scaled": 6,
+"product": 3.2,
+"base_product": 3.2,
+"filtration": [],
+"log": [
+0.0
+]
+}
+],
+"best": 3.2,
+"family_bound": 3.2
+}

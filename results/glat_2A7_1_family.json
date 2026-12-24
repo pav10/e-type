@@ -1,0 +1,24 @@
+{
+"name": "2A7_1",
+"rank": 72,
+"field_degree": 1,
+"block": 30,
+"rows": [
+{
+"a": [
+1
+],
+"det": "2^72 5^64 7^32",
+"min": 42,
+"min_dual_scaled": 28,
+"product": 8.4,
+"base_product": 8.4,
+"filtration": [],
+"log": [
+0.0
+]
+}
+],
+"best": 8.4,
+"family_bound": 8.4
+}

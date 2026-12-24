@@ -1,0 +1,122 @@
+[
+ {
+  "name": "2A7_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 8.4,
+  "best_sublattice": 0,
+  "family_bound": 8.4
+ },
+ {
+  "name": "A4xU4_2_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 5.4,
+  "best_sublattice": 7.2,
+  "family_bound": 5.4
+ },
+ {
+  "name": "C3xJ2_2_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 7.68,
+  "best_sublattice": 12.8,
+  "family_bound": 7.68
+ },
+ {
+  "name": "C3xJ2_2_2",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 7.68,
+  "best_sublattice": 12.8,
+  "family_bound": 7.68
+ },
+ {
+  "name": "C3xL2_13_1",
+  "field_degree": 3,
+  "twists": 120,
+  "best_base": 9.846153846153847,
+  "best_sublattice": 14.76923076923077,
+  "family_bound": 11.491881305956923
+ },
+ {
+  "name": "C3xL2_17_1",
+  "field_degree": 2,
+  "twists": 42,
+  "best_base": 13.176470588235293,
+  "best_sublattice": 13.176470588235293,
+  "family_bound": 14.517920782869975
+ },
+ {
+  "name": "C3xL2_19_1",
+  "field_degree": 2,
+  "twists": 43,
+  "best_base": 10.105263157894736,
+  "best_sublattice": 16.842105263157894,
+  "family_bound": 10.98097556988206
+ },
+ {
+  "name": "C3xL2_19_2",
+  "field_degree": 2,
+  "twists": 43,
+  "best_base": 8.421052631578947,
+  "best_sublattice": 9.824561403508772,
+  "family_bound": 9.15081297490172
+ },
+ {
+  "name": "L3_2wr2_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 15.673469387755102,
+  "best_sublattice": 20.571428571428573,
+  "family_bound": 15.673469387755102
+ },
+ {
+  "name": "L3_8_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 1.9726027397260273,
+  "best_sublattice": 0,
+  "family_bound": 1.9726027397260273
+ },
+ {
+  "name": "PGL2_17_1",
+  "field_degree": 4,
+  "twists": 120,
+  "best_base": 10.752212389380531,
+  "best_sublattice": 22.0,
+  "family_bound": 60.36783217367183
+ },
+ {
+  "name": "PGL2_19_1",
+  "field_degree": 4,
+  "twists": 120,
+  "best_base": 25.263157894736842,
+  "best_sublattice": 22.736842105263158,
+  "family_bound": 68.20733224880466
+ },
+ {
+  "name": "S10xS3_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 3.2,
+  "best_sublattice": 0,
+  "family_bound": 3.2
+ },
+ {
+  "name": "S10xS3_2",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 3.2,
+  "best_sublattice": 0,
+  "family_bound": 3.2
+ },
+ {
+  "name": "Sp4_3_1",
+  "field_degree": 1,
+  "twists": 1,
+  "best_base": 3.6,
+  "best_sublattice": 0,
+  "family_bound": 3.6
+ }
+]
