@@ -1263,3 +1263,25 @@ genus of the fixed lattice, Hermite bounds on the fixed lattice, its perp and th
   5-modular target (36; 20, 20)**; the cheaper targets are not ideal lattices over any cyclotomic field.
   Needs class groups in degree 72 (not attempted in PARI).
 All exclusions are proofs (with published Hermite bounds); for q ≤ 7 the lists are necessary conditions only.
+
+### 8.30 Rank 72: sublattices of Γ72 at 5 and 7 (26 Dec 2026)
+
+`scripts/g72sub_*.py`, `gap/g72sub_*.g`; results/g72sub_generators.json (7 verified generators of
+Aut(Γ72) = (L₂(7) × SL₂(25)).2), g72sub_feasible.txt, g72sub_fixed.json, g72sub_summary.json, g72sub_refined.json.
+
+**Reformulation (proved).** For (p, k) = (5, 34), (5, 32), (7, 28) the discriminant form is forced hyperbolic, so a
+target L has index p^(k/2) in an even unimodular M with min ≥ 4: L = {x ∈ M : x·W ≡ 0 mod p}, W ⊂ M/pM totally
+isotropic of dimension k/2, L* = M + (1/p)W. The unique p = 5 theta series are compatible with M = Γ72.
+
+**Invariant W under subgroups of Aut(Γ72).** None for the full group or L₂(7) × SL₂(25) (M/pM = 36 + 36). An element
+of order 13 excludes k = 34 and (7, 28); order 7 excludes p = 5; A₄ ≤ L₂(7) excludes all. The fixed-lattice bound
+min·min* ≤ γ_r² det(F)^(2/r) excludes every product subgroup H₁ × H₂ with |H₁| even. Survivors: 40, 86, 96 pairs
+of subgroup classes; maximal ones C₃ × 5²:12, C₃ × 5²:24, 7:3 × 2.S₄ (orders 900–1800).
+
+**Search.** 2280 sublattices tested (random invariant W for every feasible pair, cyclic and module families, and
+unsymmetric W). BKZ-40 upper bound for min(L) never above 12; best refined pair (min L, min L*) ≤ (10, 3.2),
+product ≤ 32. Larger groups do worse.
+
+**Counting.** From θ_Γ72 a sublattice of index 5¹⁷ expects 20 / 1.2·10⁴ / 2.6·10⁶ / 2.8·10⁸ vectors of norm
+10 / 12 / 14 / 16. Min ≥ 14 is at the edge of brute force in the largest families; min 18 is not expected among
+sublattices of Γ72 at all. Not done: non-product subgroups, other overlattices M (min 4 or 6), exact minima.
