@@ -1172,3 +1172,21 @@ dual scaling of the glat pipeline. The Hermitian tensor statement (Barnes ⊗ B)
 product. Golden lattices give 51–54. Extremal lattices of levels 7, 11, 14, 15, 23 do not exist in rank 72
 (arXiv:2612.22402), which leaves level 7 with minimum 24 open. Generic upper bound: min·min* < 89.95.
 Nebe's 1998 paper on the SL₂(p)-lattices could not be reached.
+
+### 8.26 Rank 72: theta-series targets at prime level (25 Dec 2026)
+
+`scripts/theta_targets72.py p` (also `validate`, `report`); results/theta_targets72.md and .json. For an even lattice L
+of rank 72 and prime level p, det p^k, min L = m, min L*(p) = m', with m·m' ≥ 72p: which (k, m, m') admit theta series
+for L and L*(p) in M_36(Γ₀(p), χ^k), related by the Fricke involution, with non-negative coefficients (exact LP with
+certificates; coefficients to q^99). The full space is reached at every level (dimension checked against Cohen–Oesterlé).
+Validated on Leech, BW16, K12, P48, Γ72 and the extremal 5-modular series.
+
+- **p = 2 and p = 3: no triple survives. No even lattice of rank 72 and level 2 or 3 is a witness (proof).**
+  Level 1 is excluded by the extremal bound (min ≤ 8).
+- p = 5: three triples, each with a unique theta series: (k; m, m') = (34; 18, 20), (32; 18, 20), (36; 20, 20).
+- p = 7: 11 triples; p = 11: 22; p = 13: 77. Not excluded only; existence is not claimed.
+
+Smallest Hermite-invariant jump over Γ72 (γ = 8): about 6.5–7 %, at non-modular targets, for example
+p = 5, det 5³⁴, min 18, dual min 20/5 (γ(L) = 8.42, γ(L*) = 8.55; kissing numbers 25257310000 and 50631009480),
+or p = 7, det 7²⁸, min 18, dual min 28/7. The modular targets need 12–13 %.
+Composite levels are not treated.
