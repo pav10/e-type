@@ -474,6 +474,8 @@ informative, and so that a survivor is believable because the controls passed.
 - Γ72, `scripts/control_rank72.py`: Barnes (det 7³, min 4, kissing 42) ⊗ the 14 Leech structures from
   ℚ(ζ13, √−7): shortest found 8 in all 14. Passed on the positive side only: this family contains no bad
   sibling (the qfisom deduplication of Leech structures was too slow and is skipped here).
+  **Corrected in §8.23:** at least two of these structures have minimum 6; BKZ on the single LLL basis missed
+  the norm-6 vectors.
 - P48n: BKZ control as before (§3). Not redone with the section tools.
 - A bug found on the way: `bkz_shortest(target=…)` stops at the target, so a screen with kill target T
   reports T for anything ≤ T. All screens now run with no early stop when the *value* matters.
@@ -1055,3 +1057,47 @@ A witness needs min L · min L* ≥ n, so max(γ(L), γ(L*)) ≥ √n. With γ =
   surfaces.
 - **Conclusion.** No known lattice below rank 100 is within a factor 2⁶ in density of a witness. The smallest gap is
   rank 72, then rank 92 and rank 48.
+
+### 8.23 Rank 72: group-invariant twist families (24 Dec 2026)
+
+**Target.** min L · min L* ≥ 72 (Γ72 gives 64). For a Hermitian tensor A ⊗ B over an imaginary quadratic order with A
+unimodular of Hermitian minimum h, the split vectors alone require h² · min(B) min(B*) ≥ 72. With the Barnes lattice
+(h = 2) this needs min(B) min(B*) ≥ 18 in rank 24, above the Leech value 16; so no lattice Barnes ⊗ B is a witness, at any
+level.
+
+**Twist families.** If a group G acts on ℚ⁷² irreducibly and the centre of End_G contains a totally real field F ≠ ℚ,
+every G-lattice M carries the forms Tr(a·h), a ∈ F totally positive. The dual of (M, a) is (M#, 1/a), so the family is
+closed under duality, and it contains lattices of many levels. Scaling a by s ≥ 1 in one embedding and 1/s in the
+other changes min L · min L* by at most s², which turns a finite sample into a bound for the whole real family.
+
+1. **SL₂(37), rank 72 = 2(p − 1)** (Nebe's cyclo-quaternionic lattices). `scripts/sl2p_build.py` builds the lattice
+   from the Weil representation on odd functions on 𝔽₃₇ (W = ℚG·v, v fixed by the 4th-power torus; End_G = definite
+   quaternion algebra over F = ℚ(√37)). `scripts/sl2p_classes.py` finds all G-lattice classes by neighbours at 3 and
+   checks them against the Eichler mass: 2 classes, norm-1 unit groups of order 24 and 6, mass 1/12 + 1/3 = 5/12 =
+   |ζ_F(−1)|/2. `scripts/sl2p_family.py` scans a with N(a) ≤ 60 (BKZ-30 upper bounds).
+   - Class 1: unimodular member has min ≤ 6; best product found 45.8; bound for the whole real family 63.9.
+   - Class 2: 3-modular member has min ≤ 10; best product found 48.7; bound for the whole real family 62.6.
+   - **No witness in the SL₂(37) family.**
+   - Control at p = 13 (rank 24, exact minima): the family contains the Leech lattice (product 16) and the extremal
+     3-modular lattice of minimum 6; one class, mass 1/12.
+2. **Twists of Γ72 over ℤ[ζ₁₃ + ζ₁₃⁻¹]** (`scripts/gamma72_twist.py`). Γ72 = Barnes ⊗ Leech with the Leech lattice an
+   ideal lattice over ℚ(ζ₁₃, √−7) is a Hermitian ℤ[ζ₁₃]-lattice of rank 6; Gram(a) = Σ a_k G(Z^k + Z^−k).
+   - Units give Γ72 back (product 64). For the 185 non-unit twists with coefficients in [−3, 3] (N(a) = 13 … 4187) the
+     best product found is 48.3 (N(a) = 911); N(a) = 27 gives a 3-modular lattice with min ≤ 12 (product 48).
+   - **Side finding on the control.** Of the first three Leech structures over ℚ(ζ₁₃, √−7), two give tensor minimum 6
+     and one gives 8. BKZ-50 on the LLL basis of the min-6 lattices returns 8; the norm-6 vectors appear only after
+     passing to an isometric copy (dual basis, or a unit twist). The script now tests 14 isometric copies before
+     accepting a structure. Earlier screens that reported a kill are unaffected; a reported survivor would need this
+     re-randomisation.
+
+3. **SL₂(13), cuspidal character of degree 12** (θ of order 14; rational degree 72, End_G = quaternion algebra over
+   F = ℚ(ζ₇)⁺). `scripts/sl2_13_cusp_build.py` builds M = O_F·ℤG·v (v fixed by an element of order 7) from the Weil
+   representation on 𝔽₁₆₉; `scripts/sl2_13c_family.py` scans the two-parameter family on this one lattice: 88 twists
+   up to unit squares, best product found 32.0, bound for the whole real family 40.5. **No witness on this
+   G-lattice.**
+
+**Not done.** (i) The other SL₂(13)-lattice classes in case 3. The representation is reducible mod 7 and mod 13, so
+they are not all of the form M·I; I have not enumerated them. (ii) Other groups with a rational representation of
+degree 72 (needs character tables, i.e. GAP). (iii) Twists of Γ72 over the degree-12 real subfield of ℚ(ζ₁₃, √−7).
+
+**Reading.** In all three families every product found away from Γ72 itself is at most 49, against the 72 required.
