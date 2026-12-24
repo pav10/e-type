@@ -846,3 +846,56 @@ to D₄.
 **Outlook.** Depth 5 (heights 56–88, 12–28 poles) is out of reach of this kind of enumeration. A depth criterion
 on (p, D) is needed, for example from the Witt-vector (W₂/W₃) refinement of the de Rham criterion.
 A cheaper test for depth ≥ 3: if P′ is a height-32 c·t point (depth 3), then depth P ≥ 3 ⇔ sel(π⁻¹(P − P′)) ∈ D₂.
+
+### 8.17 A local depth criterion at infinity (23 Dec 2026)
+
+Model at ∞ (s = 1/t): x′ = s²²x, y′ = s³³y, so y′² + s³³y′ = x′³ + s + a₆s⁶⁶. Let W(P) = x′/y′ ∈ k[[s]]
+be the formal-group parameter.
+- Class-c·t points meet O at ∞ with order 5, so v_s(W) = 5.
+- Points φR (R ∈ L) have v_s(W) ≥ 11. This is checked on the 128 minimal points; it passes to all of L by
+  additivity and because the index is odd.
+
+**Formal group law.** Here a₁ = a₂ = a₄ = 0, a₃ = s³³ and a₆ = s + …. Write z₁ = W(P) and z₂ = W(φR), so
+v(z₁) ≥ 5 and v(z₂) ≥ 11.
+- The a₃ terms have degree 4 and valuation ≥ 59.
+- The a₆ terms have degree 7 and valuation ≥ 1 + 6·5 + 11 = 42.
+- Hence **F(z₁, z₂) ≡ z₁ + z₂ mod s⁴²**.
+
+Consequently:
+- Ω(R) := W(φR) mod s⁴² is an F₂-linear map L/2L → s¹¹k[s]/s⁴².
+- W(P) − W(P′) = Ω(π⁻¹(P − P′)) for class-c·t points with the same c. Checked numerically on 96 pairs.
+
+`scripts/mw128_localW.py` (argument: precision; results/mw128_localW_*.json) gives:
+- rank Ω = 92 at s⁴², with ker Ω ⊂ L₄ + 2L.
+- rank Ω = 128 at s⁶⁰ (not usable there, because the law is no longer additive).
+
+`scripts/mw128_localW_struct.py` (results/mw128_localW_struct.json) locates the depth information. All ranks are
+exact finite-field computations.
+- **On L (testing for L₂):** Ω(L₂) vanishes identically in the coefficients of s¹¹, s¹², s¹⁵, s¹⁶. On L these
+  coefficients have rank 16, which is the codimension of (L₂ + 2L)/2L.
+- **On L₂ (testing for L₃):** Ω(L₃) vanishes identically in the coefficients of s³³, s³⁵, s⁴¹. On L₂ these
+  coefficients have rank 16, which is the codimension of L₃ ⊇ 2L.
+
+For each c there is a "virtual" depth-4 point P* = P₁ + πR₀ ∈ L₄, where P₁ is a height-32 point. P* exists for all
+6 representatives of g₁₆. Its value W*_c := W(P₁) + Ω(R₀) is well defined at the test exponents. For all six
+representatives, **W*_c vanishes at every test exponent** (results/mw128_localW_refs.json). It is nonzero only at
+s⁵, s¹³, s¹⁷, s¹⁹, s²⁰, s²¹, s²⁹, s³⁶ and s³⁷. Scaling and Galois preserve zero coefficients, so this covers every c.
+
+**Criterion (proved modulo the finite computations above).** Let P be a class-c·t point, and expand x/y at ∞
+(the s^m coefficient of W is the t^{−m−11} coefficient of x/y). Then:
+- **depth P ≥ 3 ⇔ x/y has no terms in t⁻²², t⁻²³, t⁻²⁶, t⁻²⁷;**
+- **depth P ≥ 4 ⇔ in addition, it has no terms in t⁻⁴⁴, t⁻⁴⁶, t⁻⁵².**
+
+Validation against exact lattice depths (`scripts/mw128_localW_check.py`): 87 points (height-32 points of depth 3,
+height-40 points of depth 2), all consistent.
+
+**Use.**
+- Depth 4 is now a system of 7·12 F₂-equations on the Laurent tail of x/y. That tail is polynomial in p and in the
+  power sums of the poles, since g = p + c⁻¹Σ_k p_k t^{−k−1}. So it can be added to the AS system for any number
+  of poles n, not only n = 4.
+- Depth 5 is not determined by R mod 2L, because 2L ⊄ L₄. A test for it needs the first nonlinear term of the
+  formal group (the a₆ term s·z₁⁶z₂ at s⁴²) or a higher-level map. That step is open.
+
+Additional data (`scripts/mw128_ct_depthdata.py`, results/mw128_ct_depthdata*.json): for P₁ + φᵏ(Q) and
+P₁ + φ(Q − τ_bQ), depth(P) = 3 when depth(R) ≥ 2 and depth(P) = 2 when depth(R) ≤ 1 (70 cases). No pole-divisor
+invariant (e₁, additivity of D, factor degrees) tracks depth beyond what the criterion says.

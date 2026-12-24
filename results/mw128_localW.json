@@ -1,0 +1,19 @@
+{
+ "rank_Omega": 76,
+ "dim_ker": 52,
+ "L2": {
+  "dim (L_j+2L)/2L": 112,
+  "ker Omega inside": true,
+  "rank Omega(L_j)": 60
+ },
+ "L3": {
+  "dim (L_j+2L)/2L": 96,
+  "ker Omega inside": false,
+  "rank Omega(L_j)": 48
+ },
+ "L4": {
+  "dim (L_j+2L)/2L": 60,
+  "ker Omega inside": false,
+  "rank Omega(L_j)": 12
+ }
+}
