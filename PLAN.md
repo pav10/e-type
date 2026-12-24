@@ -930,3 +930,52 @@ invariant (e₁, additivity of D, factor degrees) tracks depth beyond what the c
   not safe; the fixed-sublattice searches are the cheap way to refute it.
 - The depth-5 criterion cannot be linear (§8.17). Even with a quadratic criterion, enumeration at 28 poles is out
   of reach, so a proof needs a structural argument, not a larger search.
+
+### 8.19 Structural attempt at depth 5 (24 Dec 2026): a bootstrap from the depth-4 bound gives height ≥ 56
+
+**Jordan type.** From the indices [L : L_j] = 2⁰, 2¹⁶, 2³², 2⁸⁴, 2¹³⁶: as a ℤ[π]-lattice, L = C₀ ⊕ C₂ ⊕ C₄ 2-adically,
+with C_i π^i-modular of ℤ[π]-rank 16, 36, 12. The 12 is the F₂-dimension of the classes c·t.
+
+**What is proved about depth 4** (§8.15, §8.16, §8.18 and φ-induction): every nonzero R ∈ L₄ has ĥ(R) ≥ 48, and all
+norms on L₄ lie in 8ℤ (`scripts/mw128_bootstrap_check.py`).
+
+**Bootstrap lemma.** Let W ∈ L₅ = 4L* be non-π-divisible, of height h.
+- Translations fix the class of W mod πL, and 2W ∈ πL₅. So for every translation lift τ_b and both signs,
+  (τ_b ∓ 1)W ∈ πL ∩ L₅ = πL₄ (checked on the 12 generators). Hence 2h ∓ 2⟨τ_bW, W⟩ is 0 or ≥ 96.
+- So for every b: τ_bW = ±W, or **|⟨τ_bW, W⟩| ≤ h − 48 and ⟨τ_bW, W⟩ ∈ 8ℤ**. The same holds with τ_b replaced by
+  τ_b·ε for ε ∈ Q₈ (the units ≡ 1 mod π).
+- The translations form an extraspecial group 2^(1+12)_− acting irreducibly (quaternionic type) on ℝ¹²⁸. Therefore
+  Σ_b ⟨τ_bW, W⟩² = 32h² over the 4096 lifts, and only the 2016 b with τ_b² = +1 contribute.
+- If W has no stabiliser: 2015·(h − 48)² ≥ 31h², so h ≥ 54.8, hence **h ≥ 56**.
+- If τ_bW = ±W for some b ≠ 0, W lies in a 64-dimensional eigenlattice; these are the cases of §8.18 (minimum 6 or 8
+  in every sublattice of dimension ≤ 32 tested; the dimension-64 exact search is still running).
+
+**Consequence.** A depth-5 vector of L* with trivial translation stabiliser has norm ≥ 3.5 (previously 1.5 from
+congruences). Together with the proven cases: min L* ≥ 3.5 on vectors without translation stabiliser.
+
+**Why this stops at 56.** In the same way, for a commuting set of r translations the 2^r eigen-projections of W
+have norm 0 or ≥ 24, 6, 3 for r = 1, 2, 3 (from min L₄ = 48, min L₃ = 24, min L₂ ≥ 24), and for a full frame
+(r = 5) the 32 projections are integers n_χ ≥ 0 with Σ n_χ = h. The uniform distribution n_χ = 2 (h = 64) satisfies
+all of these, so symmetric inequalities of this kind cannot reach 96. The set of translations b with
+π⁻¹(τ_b − 1)W again of depth 5 is trivial for random W ∈ L₅ (4 samples), so minimality of h gives nothing more.
+
+**Depth in terms of (p, D)** (reading §8.17 through g = t¹⁶/ζ(1/t) + …, where W = s⁵ζ(s)):
+- depth ≥ 3 ⇔ g₁₀ = g₉ = g₆ = g₅ = 0 (the s¹¹, s¹², s¹⁵, s¹⁶ coefficients of W). By the E₄₁ equation this forces
+  e₁ = Σ poles = 0. Consistent with all data: every depth-3 point in results/mw128_ct_depthdata*.json has e₁ = 0;
+  the height-40 solutions with e₁ = 0 have g₆ ≠ 0 and depth 2.
+- depth ≥ 4 ⇔ in addition three conditions on the power sums p₁₁, p₁₃, p₁₉ of the poles (the s³³, s³⁵, s⁴¹
+  coefficients).
+- A depth-5 point is P₅* + πR with R ∈ L₄, and W(πR) is additive mod s⁷⁷. So W(P) mod s⁷⁷ depends only on R mod 2L:
+  2⁶⁰ classes for each c. It determines about 55 power sums, hence D (Padé) when n ≤ 27. So **each class of R mod 2L
+  contains at most one depth-5 point of height ≤ 86**. This is a finite search (about 2⁴⁵ classes after symmetries),
+  too large to run here, but it shows the problem is finite and local at ∞.
+
+**Dead ends checked.**
+- Realising L inside Hom(Jac(Hermitian curve), E₀): the Hermitian curve U⁶⁴ + U = t⁶⁵ is not superspecial in
+  characteristic 2 (Ekedahl's bound g ≤ p(p−1)/2), so that lattice is not unimodular and gives no handle on L*.
+- Design-type inequalities (Venkov) give bounds near n/3 and cannot reach min L · min L* ≥ n.
+
+**Not yet tried.** A theta-series linear programme on the pair (θ_L, θ_{L*}) in M₆₄(Γ₀(4)) (dimension 33), with the
+17 known vanishing coefficients (10 for L, 6 for L* now that norms ≤ 3 are excluded without stabiliser — this needs
+the stabiliser case closed first) and positivity; it could show whether norm 3.5–5.5 is forced to be empty, but with
+16 free parameters that is unlikely without more exact counts.
