@@ -1285,3 +1285,10 @@ product ≤ 32. Larger groups do worse.
 **Counting.** From θ_Γ72 a sublattice of index 5¹⁷ expects 20 / 1.2·10⁴ / 2.6·10⁶ / 2.8·10⁸ vectors of norm
 10 / 12 / 14 / 16. Min ≥ 14 is at the edge of brute force in the largest families; min 18 is not expected among
 sublattices of Γ72 at all. Not done: non-product subgroups, other overlattices M (min 4 or 6), exact minima.
+
+### 8.31 Rank 72 closed (26 Dec 2026)
+
+The ideal-lattice enumeration of §8.29 was not run. It reaches only the 5-modular minimum-20 target (not the cheaper
+ones), so it cannot settle rank 72, and it needs class groups of degree-72 cyclotomic fields: `bnfinit(polcyclo(135))`
+in PARI did not finish in 280 s (4 GB stack) and no faster route to the class group was tried.
+Rank 72 stops here: no witness found; best known remains Γ72 with 64.
