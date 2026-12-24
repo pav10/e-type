@@ -1,0 +1,578 @@
+[
+{
+"lattice": "SL2_13c_p13_1",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 43.218934911242606,
+"best_base": 43.218934911242606
+},
+{
+"lattice": "SL2_13c_p13_10",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 42.74556213017752,
+"best_base": 42.74556213017752
+},
+{
+"lattice": "SL2_13c_p13_11",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 40.23668639053255,
+"best_base": 40.23668639053255
+},
+{
+"lattice": "SL2_13c_p13_12",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 47.6994633273703,
+"best_base": 47.6994633273703
+},
+{
+"lattice": "SL2_13c_p13_13",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 39.51648351648352,
+"best_base": 39.51648351648352
+},
+{
+"lattice": "SL2_13c_p13_14",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 40.3005366726297,
+"best_base": 40.3005366726297
+},
+{
+"lattice": "SL2_13c_p13_15",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 47.337278106508876,
+"best_base": 47.337278106508876
+},
+{
+"lattice": "SL2_13c_p13_16",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 41.934065934065934,
+"best_base": 41.934065934065934
+},
+{
+"lattice": "SL2_13c_p13_17",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 42.03550295857988,
+"best_base": 42.03550295857988
+},
+{
+"lattice": "SL2_13c_p13_18",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 46.093808630393994,
+"best_base": 46.093808630393994
+},
+{
+"lattice": "SL2_13c_p13_19",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 48.0,
+"best_base": 48.0
+},
+{
+"lattice": "SL2_13c_p13_2",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 44.30769230769231,
+"best_base": 43.30590339892665
+},
+{
+"lattice": "SL2_13c_p13_20",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 42.46153846153846,
+"best_base": 42.46153846153846
+},
+{
+"lattice": "SL2_13c_p13_21",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 48.33631484794275,
+"best_base": 48.33631484794275
+},
+{
+"lattice": "SL2_13c_p13_22",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 47.38461538461539,
+"best_base": 47.38461538461539
+},
+{
+"lattice": "SL2_13c_p13_23",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 38.76923076923077,
+"best_base": 38.76923076923077
+},
+{
+"lattice": "SL2_13c_p13_24",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 44.127579737335836,
+"best_base": 44.127579737335836
+},
+{
+"lattice": "SL2_13c_p13_25",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 41.040163376446564,
+"best_base": 41.040163376446564
+},
+{
+"lattice": "SL2_13c_p13_26",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 42.611632270168855,
+"best_base": 42.611632270168855
+},
+{
+"lattice": "SL2_13c_p13_27",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 47.38461538461539,
+"best_base": 44.73209549071618
+},
+{
+"lattice": "SL2_13c_p13_28",
+"p": 13,
+"index_exponent": 10,
+"twists": 12,
+"best": 42.97082228116711,
+"best_base": 42.97082228116711
+},
+{
+"lattice": "SL2_13c_p13_29",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 38.76923076923077,
+"best_base": 32.37869822485207
+},
+{
+"lattice": "SL2_13c_p13_3",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 46.22485207100592,
+"best_base": 46.22485207100592
+},
+{
+"lattice": "SL2_13c_p13_30",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 29.53846153846154,
+"best_base": 29.409660107334528
+},
+{
+"lattice": "SL2_13c_p13_31",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 35.07692307692308,
+"best_base": 28.42933810375671
+},
+{
+"lattice": "SL2_13c_p13_32",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 33.23076923076923,
+"best_base": 28.781065088757398
+},
+{
+"lattice": "SL2_13c_p13_33",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 29.53846153846154,
+"best_base": 29.46690518783542
+},
+{
+"lattice": "SL2_13c_p13_34",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 46.26641651031895,
+"best_base": 46.26641651031895
+},
+{
+"lattice": "SL2_13c_p13_35",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 38.76923076923077,
+"best_base": 29.53846153846154
+},
+{
+"lattice": "SL2_13c_p13_36",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 29.53846153846154,
+"best_base": 28.014311270125223
+},
+{
+"lattice": "SL2_13c_p13_37",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 35.07692307692308,
+"best_base": 30.130177514792898
+},
+{
+"lattice": "SL2_13c_p13_38",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 29.53846153846154,
+"best_base": 28.63685152057245
+},
+{
+"lattice": "SL2_13c_p13_39",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 33.23076923076923,
+"best_base": 31.12701252236136
+},
+{
+"lattice": "SL2_13c_p13_4",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 37.51123213070116,
+"best_base": 37.51123213070116
+},
+{
+"lattice": "SL2_13c_p13_40",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 33.23076923076923,
+"best_base": 30.29695885509839
+},
+{
+"lattice": "SL2_13c_p13_41",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 36.92307692307692,
+"best_base": 28.42933810375671
+},
+{
+"lattice": "SL2_13c_p13_42",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 36.92307692307692,
+"best_base": 28.29268292682927
+},
+{
+"lattice": "SL2_13c_p13_43",
+"p": 13,
+"index_exponent": 12,
+"twists": 12,
+"best": 34.34704830053667,
+"best_base": 28.876290078436767
+},
+{
+"lattice": "SL2_13c_p13_44",
+"p": 13,
+"index_exponent": 16,
+"twists": 12,
+"best": 33.57888673613657,
+"best_base": 33.57888673613657
+},
+{
+"lattice": "SL2_13c_p13_45",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 51.124260355029584,
+"best_base": 51.124260355029584
+},
+{
+"lattice": "SL2_13c_p13_46",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 48.422182468694096,
+"best_base": 48.422182468694096
+},
+{
+"lattice": "SL2_13c_p13_47",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 49.83554376657825,
+"best_base": 49.83554376657825
+},
+{
+"lattice": "SL2_13c_p13_48",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 53.07161803713528,
+"best_base": 53.07161803713528
+},
+{
+"lattice": "SL2_13c_p13_49",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 49.23076923076923,
+"best_base": 49.23076923076923
+},
+{
+"lattice": "SL2_13c_p13_5",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 46.940966010733455,
+"best_base": 46.940966010733455
+},
+{
+"lattice": "SL2_13c_p13_50",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 58.24686940966011,
+"best_base": 58.24686940966011
+},
+{
+"lattice": "SL2_13c_p13_51",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 52.043956043956044,
+"best_base": 52.043956043956044
+},
+{
+"lattice": "SL2_13c_p13_52",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 36.0,
+"best_base": 36.0
+},
+{
+"lattice": "SL2_13c_p13_53",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 45.26829268292683,
+"best_base": 45.26829268292683
+},
+{
+"lattice": "SL2_13c_p13_54",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 40.75739644970414,
+"best_base": 40.75739644970414
+},
+{
+"lattice": "SL2_13c_p13_55",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 48.0,
+"best_base": 48.0
+},
+{
+"lattice": "SL2_13c_p13_56",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 44.30769230769231,
+"best_base": 41.494505494505496
+},
+{
+"lattice": "SL2_13c_p13_57",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 48.946745562130175,
+"best_base": 48.946745562130175
+},
+{
+"lattice": "SL2_13c_p13_58",
+"p": 13,
+"index_exponent": 18,
+"twists": 12,
+"best": 53.58139534883721,
+"best_base": 53.58139534883721
+},
+{
+"lattice": "SL2_13c_p13_59",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 46.857142857142854,
+"best_base": 46.857142857142854
+},
+{
+"lattice": "SL2_13c_p13_6",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 39.38461538461539,
+"best_base": 39.38461538461539
+},
+{
+"lattice": "SL2_13c_p13_60",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 49.84615384615385,
+"best_base": 49.84615384615385
+},
+{
+"lattice": "SL2_13c_p13_61",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 45.6094674556213,
+"best_base": 45.6094674556213
+},
+{
+"lattice": "SL2_13c_p13_62",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 47.7567084078712,
+"best_base": 47.7567084078712
+},
+{
+"lattice": "SL2_13c_p13_63",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 45.53846153846154,
+"best_base": 45.53846153846154
+},
+{
+"lattice": "SL2_13c_p13_64",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 37.82363977485929,
+"best_base": 37.82363977485929
+},
+{
+"lattice": "SL2_13c_p13_65",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 43.49625595643295,
+"best_base": 43.49625595643295
+},
+{
+"lattice": "SL2_13c_p13_66",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 48.92307692307692,
+"best_base": 48.92307692307692
+},
+{
+"lattice": "SL2_13c_p13_67",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 46.857142857142854,
+"best_base": 46.857142857142854
+},
+{
+"lattice": "SL2_13c_p13_68",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 46.03403675970048,
+"best_base": 46.03403675970048
+},
+{
+"lattice": "SL2_13c_p13_69",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 41.10551395507148,
+"best_base": 41.10551395507148
+},
+{
+"lattice": "SL2_13c_p13_7",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 45.28795098706603,
+"best_base": 45.28795098706603
+},
+{
+"lattice": "SL2_13c_p13_70",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 38.687542545949626,
+"best_base": 38.687542545949626
+},
+{
+"lattice": "SL2_13c_p13_71",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 41.6283185840708,
+"best_base": 41.6283185840708
+},
+{
+"lattice": "SL2_13c_p13_72",
+"p": 13,
+"index_exponent": 20,
+"twists": 12,
+"best": 41.84615384615385,
+"best_base": 41.84615384615385
+},
+{
+"lattice": "SL2_13c_p13_8",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 36.63905325443787,
+"best_base": 36.63905325443787
+},
+{
+"lattice": "SL2_13c_p13_9",
+"p": 13,
+"index_exponent": 8,
+"twists": 12,
+"best": 47.38461538461539,
+"best_base": 47.38461538461539
+}
+]
