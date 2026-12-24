@@ -979,3 +979,31 @@ all of these, so symmetric inequalities of this kind cannot reach 96. The set of
 17 known vanishing coefficients (10 for L, 6 for L* now that norms ≤ 3 are excluded without stabiliser — this needs
 the stabiliser case closed first) and positivity; it could show whether norm 3.5–5.5 is forced to be empty, but with
 16 free parameters that is unlikely without more exact counts.
+
+### 8.20 Theta-series programme for (L, L*) (24 Dec 2026): set up exactly, and inconclusive
+
+`scripts/mw128_theta_lp.py` (+ `scripts/_exact_lp.py`, an exact rational simplex).
+
+**Setup.** θ_L = Σ_{a=0}^{32} c_a F^a E^{32−a} ∈ M₆₄(Γ₀(4)) (dimension 33), F = θ₃⁴, E = θ₂⁴/16. The three cusps give
+- θ_L itself (norm 2n ↔ qⁿ);
+- θ_{L*}(4τ) = (1/16) Σ c_a F^a (F/16 − E)^{32−a} (norm v ↔ q^{2v});
+- A = Σ c_a (16E)^a (F/16)^{32−a} = ε·2⁻¹² Σ_{δ ∈ (L+2L*)/L} ±θ_{δ+L}, with ε = ±1 the sign of the Gauss sum of
+  (−1)^{2|x|²} on L*/(L* ∩ ½L) ≅ F₂²⁴. Its constant term gives **c₀ = ε·2¹¹⁶**; the signs depend on the coset, not on
+  the norm, so A gives no positivity constraint.
+The formulas are validated by brute force on L = D₄(2)² (mode `toy`).
+A tempting fourth series (θ of L* ∩ ½L) is *not* a function of θ_L unless all norms of L are ≡ 0 mod 4; using it gave
+an inconsistent system, which is how the error was caught.
+
+**Constraints.** θ_L: constant 1, no norms 2…20. θ_{L*}: constant 1, no norms ≤ 3 (hypothesis H6: §8.19, i.e. modulo
+the translation-stabiliser cases) or no norms ≤ 5.5 (hypothesis H11 = the conjecture). All coefficients ≥ 0 up to
+q⁵⁰. Exact arithmetic throughout.
+
+**Result** (results/mw128_theta_lp_*.json):
+- Without hypotheses the system is feasible (as it must be).
+- Under H6 it has 14 free parameters and is feasible for both ε; the number of dual vectors of norm 3.5 can be
+  anything from 0 to about 3.2·10¹⁰ (norm 4: up to 8.6·10¹⁰, norm 4.5: up to 4.2·10¹¹).
+- Under H11 it is feasible for both ε, with 9 free parameters. Then the kissing number of L is at most 5.34·10¹³
+  and the number of norm-6 vectors of L* at most 5.50·10¹³ (consistent with Elkies' kissing number).
+- **So the theta programme cannot decide the question**: both "min L* = 6" and "short dual vectors exist" are
+  compatible with modularity and positivity. It would become sharp only with about 9 further exact coefficients
+  (point counts of height 24, 26, … on the surface).
