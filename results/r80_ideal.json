@@ -1,0 +1,51 @@
+{
+ "165": {
+  "m": 165,
+  "units": 40,
+  "unit_log_rank": 39,
+  "sign_rank": 35,
+  "imag_unit": 1,
+  "principal_totally_positive": false
+ },
+ "300": {
+  "m": 300,
+  "units": 40,
+  "unit_log_rank": 39,
+  "sign_rank": 37,
+  "imag_unit": null,
+  "principal_totally_positive": false
+ },
+ "200": {
+  "m": 200,
+  "units": 40,
+  "unit_log_rank": 39,
+  "sign_rank": 39,
+  "imag_unit": null,
+  "principal_totally_positive": true,
+  "kernel_dim": 1,
+  "candidates": 2,
+  "candidates_total": 2,
+  "lattices": [
+   {
+    "i": 0,
+    "lll_min_L": 4,
+    "lll_min_dual5": 4,
+    "killed": true
+   },
+   {
+    "i": 1,
+    "lll_min_L": 4,
+    "lll_min_dual5": 4,
+    "killed": true
+   }
+  ]
+ },
+ "220": {
+  "m": 220,
+  "units": 40,
+  "unit_log_rank": 39,
+  "sign_rank": 35,
+  "imag_unit": null,
+  "principal_totally_positive": false
+ }
+}

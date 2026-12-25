@@ -1,3 +1,4 @@
+# (r80g: copy of gap/r92_deg92.g with N = 80; START := name resumes after that table)
 # Screen of the GAP character table library for irreducible characters chi with chi(1)*[Q(chi):Q]*m = 80.
 # Schur index m is NOT guessed from the indicator alone:
 #   g  = gcd over cyclic subgroups C=<x> of <chi|_C, 1_C>  (m divides g, since 1_C^G is rational)
@@ -5,7 +6,10 @@
 # An entry is printed if d*e*m = 80 is possible for some m with (lower bound) | m | g.
 LoadPackage("ctbllib");
 N := 80;
+if not IsBound(START) then START := fail; fi;
+started := START = fail;
 for nm in AllCharacterTableNames() do
+  if not started then if nm = START then started := true; fi; continue; fi;
   t := CharacterTable(nm);
   if t = fail or Size(t) > 10^13 then continue; fi;
   irr := Irr(t); ind := fail;

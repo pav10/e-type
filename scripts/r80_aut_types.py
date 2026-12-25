@@ -237,13 +237,56 @@ def main():
         for t in ram:
             m1, e, f, g, sc = ramified_info(m, t.p)
             ramrows.append((t, m, rk, m1, e, f, g, sc))
+    ram_mass = {}
     if not ramrows:
         P("No target survives (a), (b) for any m divisible by its level p.")
     else:
-        P("| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | primes fixed by conjugation |"); P("|---|---|---|---|---|---|")
+        P("p = (𝔓₁⋯𝔓_g)^e in ℚ(ζ_m) (residue degree f).  K/K⁺ is unramified at every finite prime (m is not a prime power), so Lemma P "
+          "applies with right-hand side 0 at the primes over p fixed by conjugation.  **Rank 1:** L^#/L ≅ O/𝔞 with 𝔞 = 𝔞̄ ∣ (p) "
+          "(pL* ⊆ L), N𝔞 = p^k; 𝔞 = Π 𝔓_i^(c_i), 0 ≤ c_i ≤ e.  When 𝔞 = 𝔠𝔠̄ (always for conjugate pairs, and for fixed primes with "
+          "even c_i) the map L ↦ 𝔠⁻¹L is a bijection onto the even unimodular ideal lattices (b even because K/K⁺ is unramified at 2), so "
+          "the genus has mass std_mass(m, 1) and exactly std_mass(m, 1)·|μ_K| = (number of) Hermitian classes (the unitary group of a "
+          "rank-1 lattice is μ_K).  For the 5-modular target (k = 40, p = 5) the pattern c_i = e/2 is 𝔞 = (√5) and L = (J, b_(βa₀)) "
+          "with M = (J, b_(a₀)) even unimodular and β = 2 − ζ₅ − ζ₅⁻¹ totally positive (as at rank 72, results/aut_types72.md).  "
+          "**Rank 2:** only the √5-modular genus (L^# = (√5)⁻¹L, equivalent to the unimodular genus by scaling with β) is evaluated; "
+          "other local types at 𝔓 | 5 are not."); P("")
+        P("| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | 𝔓 fixed by conj. | patterns (c_i) (rank 1) | mass of each genus | Hermitian classes per genus |"); P("|---|---|---|---|---|---|---|---|---|")
         for t, m, rk, m1, e, f, g, sc in ramrows:
-            P("| %s | %d | %d | g = %d, e = %d | %d | %s |" % (t.short, m, rk, g, e, f, "yes" if sc else "no"))
+            sm = std_mass(m, rk); w = m * (2 if m % 2 else 1)
+            if rk == 1:
+                pats = []
+                if sc:
+                    for c in itertools.product(range(e + 1), repeat=g):
+                        if f * sum(c) == t.k and sum(c) % 2 == 0: pats.append(c)
+                    allcc = all(x % 2 == 0 for c in pats for x in c)
+                else:
+                    for c in itertools.product(range(e + 1), repeat=g // 2):
+                        if 2 * f * sum(c) == t.k: pats.append(c)
+                    allcc = True
+                pat_s = "; ".join(str(c) for c in pats) or "none"
+                forced = (len(pats) == 1 and all(2 * x == e for x in pats[0]))
+                ram_mass[(t.short, m)] = dict(rank=1, patterns=[list(c) for c in pats], mass=str(sm), classes=str(sm * w), sqrt5_forced=forced)
+                P("| %s | %d | 1 | g = %d, e = %d | %d | %s | %s%s | %s ≈ 10^%.2f%s | %s |" % (t.short, m, g, e, f, "yes" if sc else "no", pat_s,
+                  " (forced: 𝔞 = (√5))" if forced else "", sm, l10(sm), "" if allcc else " (𝔠𝔠̄ patterns only)", sm * w))
+            else:
+                ok5 = (t.p == 5 and 2 * t.k == rk * int(pari.eulerphi(m)))
+                ram_mass[(t.short, m)] = dict(rank=2, sqrt5_genus=ok5, mass=str(sm) if ok5 else None)
+                P("| %s | %d | 2 | g = %d, e = %d | %d | %s | – | %s | – |" % (t.short, m, g, e, f, "yes" if sc else "no",
+                  "√5-modular genus: 10^%.2f; other local types not computed" % l10(sm) if ok5 else "√5-modular genus impossible (k ≠ 40); not computed"))
     P("")
+    # principal family of the 5-modular ideal lattices (scripts/r80_ideal.py)
+    idp = os.path.join(HERE, "..", "results", "r80_ideal.json")
+    if os.path.exists(idp):
+        idr = json.load(open(idp))
+        P("**Principal classes (J = O) of the 5-modular ideal lattices** (`scripts/r80_ideal.py`, results/r80_ideal.json): a₀ ≫ 0 with "
+          "a₀O = 𝔇⁻¹ is sought among a₁·⟨−1, real cyclotomic units ξ_a⟩ (a₁ an explicit real generator of 𝔇⁻¹).  " + "; ".join(
+          "m = %s: %s" % (mm, ("sign map of the cyclotomic units has rank %d < 40 and misses the signs of a₁: no totally positive generator "
+                               "in this subgroup (inconclusive for the full unit group)" % r["sign_rank"]) if not r.get("principal_totally_positive") else
+                              ("%d lattice(s) (kernel of the sign map of dimension %d); LLL finds vectors of norm %s in L: **killed**" %
+                               (r["candidates"], r["kernel_dim"], ", ".join(str(x["lll_min_L"]) for x in r["lattices"]))
+                               if all(x["killed"] for x in r["lattices"]) else "%d lattice(s), not all killed: %s" % (r["candidates"], r["lattices"])))
+          for mm, r in sorted(idr.items(), key=lambda kv: int(kv[0]))) + ".  The non-principal classes need the class group of a field of "
+          "degree 80 (not attempted; bnfinit already failed in degree 72, PLAN 8.31)."); P("")
     # ------------------------------------------------------------ summary data for the cheapest target
     t5 = next(t for t in targets if (t.p, t.k, t.m, t.mp) == (5, 40, 20, 20))
     P("## 6. The cheapest target (5; 40; 20, 20)"); P("")
@@ -258,10 +301,15 @@ def main():
         for m in ms if any(t is t5 for t, _ in herm[m][3]) or any(t is t5 for t in herm[m][4])) or "none"))
     P("")
     P("## Data for the summary"); P("")
-    P("* enumerable genera (mass < 10^4) among the p ∤ m structures: %s." % ("; ".join("%s m = %d mass %s" % x for x in small) or "none"))
+    P("* genera of Hermitian rank ≤ 2 with mass < 10^4, p ∤ m: %s." % ("; ".join("%s m = %d: mass %s per pattern" % x for x in small) or "none"))
+    rsmall = [(k, v) for k, v in ram_mass.items() if v.get("mass") and l10(Fr(v["mass"])) < 4]
+    P("* the same, p ∣ m (rank 1, 𝔞 = 𝔠𝔠̄, if the genus is non-empty): %s." % ("; ".join("%s m = %d: mass %s, %s Hermitian classes per genus%s" % (
+        k[0], k[1], v["mass"], v["classes"], " (𝔞 = (√5) forced)" if v.get("sqrt5_forced") else "") for k, v in rsmall) or "none"))
+    P("* Rank 1 (ideal lattices): mass·|μ_K| is the exact number of Hermitian classes in the genus (= h⁻(m) here); up to ℤ-isometry roughly "
+      "a factor φ(m) = 80 fewer (Galois action).  Enumerating them needs the class group of ℚ(ζ_m) (degree 80), which was not attempted.")
     text = "\n".join(out)
     with open(OUT, "w") as fh: fh.write(text + "\n")
-    json.dump({"targets": len(targets), "surviving_q_ge_11": surv_q,
+    json.dump({"ramified_masses": {"%s|%d" % k: v for k, v in ram_mass.items()}, "targets": len(targets), "surviving_q_ge_11": surv_q,
                "herm": {str(m): dict(rank=v[0], passT=[t.short for t in v[1]], passF=[t.short for t in v[2]],
                                      unram=[t.short for t, _ in v[3]], ram=[t.short for t in v[4]]) for m, v in herm.items()},
                "masses": {"%s|%d" % k: dict(std=str(v[0]), patterns=[[list(a), str(b)] for a, b in v[1]], total=str(v[2])) for k, v in mass_rows.items()}},

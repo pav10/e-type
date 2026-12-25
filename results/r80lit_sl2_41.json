@@ -1,0 +1,145 @@
+{
+"order": {
+"End_dim": 4,
+"nrd_gram": "[1, 103/2, 43/2, -27/2; 103/2, 2666, 1112, -1395/2; 43/2, 1112, 464, -291; -27/2, -1395/2, -291, 183]",
+"nrd_det": "9/16",
+"nrd_signature": "[4, 0]",
+"dim_symmetric": 1,
+"omega_in_O": true,
+"similitudes": true,
+"ramified": [
+3,
+"inf"
+],
+"units_and_nrd2": 48,
+"units": 12
+},
+"lattices": [
+{
+"l": 2,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 16,
+"dualmin_ub_times_level": 196,
+"product_ub": 76.48780487804878
+},
+{
+"l": 2,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 180,
+"product_ub": 61.46341463414634
+},
+{
+"l": 3,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 196,
+"product_ub": 66.92682926829268
+},
+{
+"l": 5,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 184,
+"product_ub": 62.829268292682926
+},
+{
+"l": 5,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 196,
+"product_ub": 66.92682926829268
+},
+{
+"l": 7,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 192,
+"product_ub": 65.5609756097561
+},
+{
+"l": 7,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 174,
+"product_ub": 59.41463414634146
+},
+{
+"l": 41,
+"dim": 6,
+"det": "matrix(0,2)",
+"level": 1,
+"min_ub": 8,
+"dualmin_ub_times_level": 8,
+"product_ub": 64.0
+},
+{
+"l": 41,
+"dim": 6,
+"det": "matrix(0,2)",
+"level": 1,
+"min_ub": 8,
+"dualmin_ub_times_level": 8,
+"product_ub": 64.0
+},
+{
+"l": 41,
+"dim": 12,
+"det": "Mat([41, 68])",
+"level": 41,
+"min_ub": 162,
+"dualmin_ub_times_level": 14,
+"product_ub": 55.31707317073171
+},
+{
+"l": 41,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 182,
+"product_ub": 62.146341463414636
+},
+{
+"l": 41,
+"dim": 40,
+"det": "Mat([41, 12])",
+"level": 41,
+"min_ub": 14,
+"dualmin_ub_times_level": 184,
+"product_ub": 62.829268292682926
+},
+{
+"l": 41,
+"dim": 46,
+"det": "matrix(0,2)",
+"level": 1,
+"min_ub": 8,
+"dualmin_ub_times_level": 8,
+"product_ub": 64.0
+},
+{
+"l": 41,
+"dim": 46,
+"det": "matrix(0,2)",
+"level": 1,
+"min_ub": 8,
+"dualmin_ub_times_level": 8,
+"product_ub": 64.0
+}
+]
+}

@@ -386,41 +386,45 @@ Mass of the genus (one genus per pattern (a_𝔭)) = standard mass × local fact
 
 ### p ∣ m (p ramified in ℚ(ζ_m))
 
-| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | primes fixed by conjugation |
-|---|---|---|---|---|---|
-| (5; 40; 20, 20) | 55 | 2 | g = 2, e = 4 | 5 | no |
-| (5; 40; 22, 22) | 55 | 2 | g = 2, e = 4 | 5 | no |
-| (5; 28; 16, 26) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 32; 18, 24) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 36; 20, 20) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 36; 20, 22) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 40; 20, 20) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 40; 22, 22) | 75 | 2 | g = 1, e = 20 | 2 | yes |
-| (5; 28; 16, 26) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 32; 18, 24) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 34; 18, 24) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 36; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 36; 20, 22) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 38; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 38; 20, 22) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 40; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 40; 22, 22) | 100 | 2 | g = 2, e = 20 | 1 | no |
-| (5; 40; 20, 20) | 165 | 1 | g = 2, e = 4 | 10 | no |
-| (5; 40; 22, 22) | 165 | 1 | g = 2, e = 4 | 10 | no |
-| (5; 28; 16, 26) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 32; 18, 24) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 36; 20, 20) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 36; 20, 22) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 40; 20, 20) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 40; 22, 22) | 200 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 40; 20, 20) | 220 | 1 | g = 4, e = 4 | 5 | no |
-| (5; 40; 22, 22) | 220 | 1 | g = 4, e = 4 | 5 | no |
-| (5; 28; 16, 26) | 300 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 32; 18, 24) | 300 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 36; 20, 20) | 300 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 36; 20, 22) | 300 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 40; 20, 20) | 300 | 1 | g = 2, e = 20 | 2 | no |
-| (5; 40; 22, 22) | 300 | 1 | g = 2, e = 20 | 2 | no |
+p = (𝔓₁⋯𝔓_g)^e in ℚ(ζ_m) (residue degree f).  K/K⁺ is unramified at every finite prime (m is not a prime power), so Lemma P applies with right-hand side 0 at the primes over p fixed by conjugation.  **Rank 1:** L^#/L ≅ O/𝔞 with 𝔞 = 𝔞̄ ∣ (p) (pL* ⊆ L), N𝔞 = p^k; 𝔞 = Π 𝔓_i^(c_i), 0 ≤ c_i ≤ e.  When 𝔞 = 𝔠𝔠̄ (always for conjugate pairs, and for fixed primes with even c_i) the map L ↦ 𝔠⁻¹L is a bijection onto the even unimodular ideal lattices (b even because K/K⁺ is unramified at 2), so the genus has mass std_mass(m, 1) and exactly std_mass(m, 1)·|μ_K| = (number of) Hermitian classes (the unitary group of a rank-1 lattice is μ_K).  For the 5-modular target (k = 40, p = 5) the pattern c_i = e/2 is 𝔞 = (√5) and L = (J, b_(βa₀)) with M = (J, b_(a₀)) even unimodular and β = 2 − ζ₅ − ζ₅⁻¹ totally positive (as at rank 72, results/aut_types72.md).  **Rank 2:** only the √5-modular genus (L^# = (√5)⁻¹L, equivalent to the unimodular genus by scaling with β) is evaluated; other local types at 𝔓 | 5 are not.
+
+| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | 𝔓 fixed by conj. | patterns (c_i) (rank 1) | mass of each genus | Hermitian classes per genus |
+|---|---|---|---|---|---|---|---|---|
+| (5; 40; 20, 20) | 55 | 2 | g = 2, e = 4 | 5 | no | – | √5-modular genus: 10^10.88; other local types not computed | – |
+| (5; 40; 22, 22) | 55 | 2 | g = 2, e = 4 | 5 | no | – | √5-modular genus: 10^10.88; other local types not computed | – |
+| (5; 28; 16, 26) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 32; 18, 24) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 36; 20, 20) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 36; 20, 22) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 40; 20, 20) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus: 10^10.81; other local types not computed | – |
+| (5; 40; 22, 22) | 75 | 2 | g = 1, e = 20 | 2 | yes | – | √5-modular genus: 10^10.81; other local types not computed | – |
+| (5; 28; 16, 26) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 32; 18, 24) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 34; 18, 24) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 36; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 36; 20, 22) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 38; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 38; 20, 22) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus impossible (k ≠ 40); not computed | – |
+| (5; 40; 20, 20) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus: 10^13.56; other local types not computed | – |
+| (5; 40; 22, 22) | 100 | 2 | g = 2, e = 20 | 1 | no | – | √5-modular genus: 10^13.56; other local types not computed | – |
+| (5; 40; 20, 20) | 165 | 1 | g = 2, e = 4 | 10 | no | (2,) (forced: 𝔞 = (√5)) | 842/3 ≈ 10^2.45 | 92620 |
+| (5; 40; 22, 22) | 165 | 1 | g = 2, e = 4 | 10 | no | (2,) (forced: 𝔞 = (√5)) | 842/3 ≈ 10^2.45 | 92620 |
+| (5; 28; 16, 26) | 200 | 1 | g = 2, e = 20 | 2 | no | (7,) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 32; 18, 24) | 200 | 1 | g = 2, e = 20 | 2 | no | (8,) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 36; 20, 20) | 200 | 1 | g = 2, e = 20 | 2 | no | (9,) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 36; 20, 22) | 200 | 1 | g = 2, e = 20 | 2 | no | (9,) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 40; 20, 20) | 200 | 1 | g = 2, e = 20 | 2 | no | (10,) (forced: 𝔞 = (√5)) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 40; 22, 22) | 200 | 1 | g = 2, e = 20 | 2 | no | (10,) (forced: 𝔞 = (√5)) | 2981561/40 ≈ 10^4.87 | 14907805 |
+| (5; 40; 20, 20) | 220 | 1 | g = 4, e = 4 | 5 | no | (0, 4); (1, 3); (2, 2); (3, 1); (4, 0) | 42811/11 ≈ 10^3.59 | 856220 |
+| (5; 40; 22, 22) | 220 | 1 | g = 4, e = 4 | 5 | no | (0, 4); (1, 3); (2, 2); (3, 1); (4, 0) | 42811/11 ≈ 10^3.59 | 856220 |
+| (5; 28; 16, 26) | 300 | 1 | g = 2, e = 20 | 2 | no | (7,) | 261481/60 ≈ 10^3.64 | 1307405 |
+| (5; 32; 18, 24) | 300 | 1 | g = 2, e = 20 | 2 | no | (8,) | 261481/60 ≈ 10^3.64 | 1307405 |
+| (5; 36; 20, 20) | 300 | 1 | g = 2, e = 20 | 2 | no | (9,) | 261481/60 ≈ 10^3.64 | 1307405 |
+| (5; 36; 20, 22) | 300 | 1 | g = 2, e = 20 | 2 | no | (9,) | 261481/60 ≈ 10^3.64 | 1307405 |
+| (5; 40; 20, 20) | 300 | 1 | g = 2, e = 20 | 2 | no | (10,) (forced: 𝔞 = (√5)) | 261481/60 ≈ 10^3.64 | 1307405 |
+| (5; 40; 22, 22) | 300 | 1 | g = 2, e = 20 | 2 | no | (10,) (forced: 𝔞 = (√5)) | 261481/60 ≈ 10^3.64 | 1307405 |
+
+**Principal classes (J = O) of the 5-modular ideal lattices** (`scripts/r80_ideal.py`, results/r80_ideal.json): a₀ ≫ 0 with a₀O = 𝔇⁻¹ is sought among a₁·⟨−1, real cyclotomic units ξ_a⟩ (a₁ an explicit real generator of 𝔇⁻¹).  m = 165: sign map of the cyclotomic units has rank 35 < 40 and misses the signs of a₁: no totally positive generator in this subgroup (inconclusive for the full unit group); m = 200: 2 lattice(s) (kernel of the sign map of dimension 1); LLL finds vectors of norm 4, 4 in L: **killed**; m = 220: sign map of the cyclotomic units has rank 35 < 40 and misses the signs of a₁: no totally positive generator in this subgroup (inconclusive for the full unit group); m = 300: sign map of the cyclotomic units has rank 37 < 40 and misses the signs of a₁: no totally positive generator in this subgroup (inconclusive for the full unit group).  The non-principal classes need the class group of a field of degree 80 (not attempted; bnfinit already failed in degree 72, PLAN 8.31).
 
 ## 6. The cheapest target (5; 40; 20, 20)
 
