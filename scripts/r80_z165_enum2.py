@@ -142,7 +142,7 @@ if os.environ.get("DEEP"):   # second pass: only the listed survivors, stronger 
     DEEP = set()
     for fn in os.environ["DEEP"].split(","):
         for sv in json.load(open(fn))["survivors"]: DEEP.add((sv["class"], sv["unit"]))
-    OUT = OUT.replace(".json", "_deep.json")
+    OUT = OUT.replace(".json", "_deep%s.json" % os.environ.get("OUTTAG", ""))
 BLOCKS = tuple(int(b) for b in os.environ.get("BLOCKS", "20,30").split(","))
 SH = int(os.environ.get("SHARD", "0")); NS = int(os.environ.get("NSHARDS", "1"))
 if NS > 1: OUT = OUT.replace(".json", "_s%d.json" % SH)
