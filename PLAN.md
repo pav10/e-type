@@ -1376,3 +1376,30 @@ the untreated 2ψ / θ⊕ψ modules. Remaining rank-92 targets have no automorph
 
 **Rank 92 closed (26 Dec 2026), at the user's decision.** No witness. The 2ψ/θ⊕ψ modules and the
 symmetry-free target (7; 18; 14, 46) are left open.
+
+### 8.36 Rank 80: multi-agent attack (26 Dec 2026)
+
+Three agents: targets/automorphism types, Mordell–Weil/literature, group lattices. **No witness.**
+
+- **Targets** (results/r80_targets.md, r80_theta_n80_p{17,19}.json; fast mode, exact LP certificates):
+  p = 17: 284 targets (cheapest (17; 34; 30, 46), 1.0086·√80); p = 19: 169 ((19; 22; 20, 76), 1.0050·√80);
+  p = 23: k ≤ 8 no target (proof), k = 10–40 not run (hours). Cheapest overall stays (5; 40; 20, 20), γ = √80.
+- **Automorphism types** (results/aut_types80.md, scripts/r80_aut_types.py; aut_types.py unchanged, rank-72 output
+  re-checked byte for byte): over 743 targets the primes q ≥ 11 that can occur are only 11, 13, 17, 41.
+  q = 41 only as 41-(2,0)-0 for (5; 40; 20, 20) and (5; 40; 22, 22); genus masses ≥ 10^14.5 (not enumerable).
+  q = 17 only as 17-(5,0)-0 at level 17. Rank-2 Hermitian genera for the cheapest target: masses ≥ 10^10.8.
+  Ideal-lattice genera with mass < 10^4: m = 165 (mass 842/3, 92 620 Hermitian classes, 𝔞 = (√5), 5-modular),
+  220, 264, 300. Not enumerated: needs Cl(ℚ(ζ_m)) in degree 80 (bnfinit failed at degree 72, §8.31). Principal
+  classes from cyclotomic units: m = 200 two lattices, killed (norm 4); m = 165, 220, 300 inconclusive.
+- **MW80** (Shioda, y² = x³ + t⁴² + 1 over F_{41²}(t); results/r80_mw80_gram.json, scripts/r80lit_*.py): rank 80,
+  even, det 41¹² (re-checked), min 14, the full Mordell–Weil lattice (Norton). Exact dual vector of norm 162/41
+  (re-checked): min·min* ≤ 55.32; ≥ 23.9 (sketch). SL₂(41)-invariant forms are unique up to scale; the invariant
+  lattices are MW80, MW80* and an even unimodular U (product ≤ 64). q = 83, 125 members of the family: γ 7.22, 6.79.
+  Literature (results/lit_rank80.md): nothing in rank 80 beats γ = 8.02; four extremal unimodular lattices (64).
+- **Group lattices** (results/r80g_*, gap/r80g_*.g, scripts/r80g_*.py): 2118 rational degree-80 characters on 410
+  tables; L₂(79), SL₂(79) excluded by automorphism types. Rigorous bounds over all classes and forms:
+  SL₂(81) 2η ≤ 64 (types 0/1 ≤ 32/36); SL₂(41) over ℚ(√41) ≤ 73.95 (best found 64.0), det 5⁴⁰ members min ≤ 18;
+  SL₂(41) 2θ′₇ ≤ 64; PSL₂(41) 2θ₇ ≤ 48.8. Not done: 2.U₄(3).2², 2.L₄(3), S₄(5), 2ψ modules.
+
+Open at rank 80: the m = 165 ideal-lattice genus (decisive for the order-165 structure of the cheapest target, but
+needs a degree-80 class group); order-41 and order-11/13 structures (genera too large); level 23, k ≥ 10.

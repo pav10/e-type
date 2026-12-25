@@ -543,11 +543,11 @@ Finished: allowed k = 0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,
 
 ## p = 23
 
-Not run.
+**Not finished** (time budget).  Finished k: 0,2,4,6,8 (out of k ≤ 40 allowed).  Partial list of targets for these k (complete for each finished k):
 
 ## Summary
 
 * p = 17: 284 targets; cheapest (k; m, m') = (34; 30, 46), required γ = 9.0209 (1.0086 √80), 22 free parameters.
 * p = 19: 169 targets; cheapest (k; m, m') = (22; 20, 76), required γ = 8.9891 (1.0050 √80), 18 free parameters.
-* p = 23: not run.
+* p = 23: not finished; k ∈ {0,2,4,6,8} done, 0 targets among them.
 * For comparison (results/theta_targets_map.md): the cheapest rank-80 target over p ≤ 13 is (5; 40; 20, 20), required γ = √80 = 8.9443 exactly.
