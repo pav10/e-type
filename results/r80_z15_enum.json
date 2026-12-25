@@ -1,0 +1,22 @@
+{
+ "m": 15,
+ "h": 1,
+ "orbits": 1,
+ "target": 4,
+ "tested": 2,
+ "killed": 0,
+ "survivors": [
+  {
+   "class": [],
+   "unit": 0,
+   "lll_min": 4
+  },
+  {
+   "class": [],
+   "unit": 1,
+   "lll_min": 4
+  }
+ ],
+ "no_form": 0,
+ "notes": "GRH-conditional class group; Galois orbits on Cl(K); a0 over TP units mod squares"
+}

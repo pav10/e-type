@@ -1,0 +1,11 @@
+{
+ "m": 55,
+ "h": 10,
+ "orbits": 10,
+ "target": 12,
+ "tested": 20,
+ "killed": 20,
+ "survivors": [],
+ "no_form": 5,
+ "notes": "GRH-conditional class group; Galois orbits on Cl(K); a0 over TP units mod squares"
+}
