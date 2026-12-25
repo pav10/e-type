@@ -1,0 +1,35 @@
+{
+ "55": {
+  "m": 55,
+  "degree_Kplus": 20,
+  "h_minus": 10,
+  "h_plus": 1,
+  "h_plus_narrow": 4,
+  "sign_rank": 18,
+  "s": 4,
+  "Q": 2,
+  "J_classes_with_form": 5,
+  "forms_per_class": 2,
+  "forms_per_class_mod_squares": 4,
+  "classes": 10,
+  "predicted_2hminus_over_Q": 10,
+  "summary": "m = 55: h\u207b = 10, h\u207a = 1, h\u207a_nar = 4 = h\u207a\u00b7[U\u207a_(\u226b0) : U\u207a\u00b2] with [U\u207a_(\u226b0) : U\u207a\u00b2] = 4, Q = 2 (N(1 \u2212 \u03b6) is not a square in K\u207a); classes [J] with a form 2h/h\u207a_nar = 5, forms per class [U\u207a_(\u226b0) : N(U)] = 2 (modulo U\u207a\u00b2 instead: 4), Hermitian classes = 10 = 2h\u207b/Q (counting a\u2080 modulo U\u207a\u00b2 would give 20)."
+ },
+ "165": {
+  "m": 165,
+  "degree_Kplus": 40,
+  "h_minus": 92620,
+  "h_plus": 1,
+  "h_plus_narrow": 4,
+  "sign_rank": 38,
+  "s": 4,
+  "Q": 2,
+  "J_classes_with_form": 46310,
+  "forms_per_class": 2,
+  "forms_per_class_mod_squares": 4,
+  "classes": 92620,
+  "predicted_2hminus_over_Q": 92620,
+  "summary": "m = 165: h\u207b = 92620, h\u207a = 1, h\u207a_nar = 4 = h\u207a\u00b7[U\u207a_(\u226b0) : U\u207a\u00b2] with [U\u207a_(\u226b0) : U\u207a\u00b2] = 4, Q = 2 (N(1 \u2212 \u03b6) is not a square in K\u207a); classes [J] with a form 2h/h\u207a_nar = 46310, forms per class [U\u207a_(\u226b0) : N(U)] = 2 (modulo U\u207a\u00b2 instead: 4), Hermitian classes = 92620 = 2h\u207b/Q (counting a\u2080 modulo U\u207a\u00b2 would give 185240)."
+ },
+ "summary": "m = 55: h\u207b = 10, h\u207a = 1, h\u207a_nar = 4 = h\u207a\u00b7[U\u207a_(\u226b0) : U\u207a\u00b2] with [U\u207a_(\u226b0) : U\u207a\u00b2] = 4, Q = 2 (N(1 \u2212 \u03b6) is not a square in K\u207a); classes [J] with a form 2h/h\u207a_nar = 5, forms per class [U\u207a_(\u226b0) : N(U)] = 2 (modulo U\u207a\u00b2 instead: 4), Hermitian classes = 10 = 2h\u207b/Q (counting a\u2080 modulo U\u207a\u00b2 would give 20). m = 165: h\u207b = 92620, h\u207a = 1, h\u207a_nar = 4 = h\u207a\u00b7[U\u207a_(\u226b0) : U\u207a\u00b2] with [U\u207a_(\u226b0) : U\u207a\u00b2] = 4, Q = 2 (N(1 \u2212 \u03b6) is not a square in K\u207a); classes [J] with a form 2h/h\u207a_nar = 46310, forms per class [U\u207a_(\u226b0) : N(U)] = 2 (modulo U\u207a\u00b2 instead: 4), Hermitian classes = 92620 = 2h\u207b/Q (counting a\u2080 modulo U\u207a\u00b2 would give 185240)."
+}
