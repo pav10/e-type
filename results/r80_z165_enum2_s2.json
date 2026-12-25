@@ -5,9 +5,9 @@
  "orbits": 1356,
  "a0_per_class": 4,
  "target": 20,
- "tested": 60,
- "killed": 45,
- "no_form": 14,
+ "tested": 64,
+ "killed": 48,
+ "no_form": 15,
  "survivors": [
   {
    "class": 2,
@@ -171,12 +171,23 @@
    ],
    "unit": 2,
    "lll_min": 20
+  },
+  {
+   "class": 92,
+   "word": [
+    0,
+    0,
+    37,
+    76
+   ],
+   "unit": 3,
+   "lll_min": 20
   }
  ],
  "min_hist": {
-  "18": 19,
+  "18": 22,
   "16": 24,
-  "20": 15,
+  "20": 16,
   "14": 1,
   "12": 1
  },
