@@ -1403,3 +1403,6 @@ Three agents: targets/automorphism types, Mordell–Weil/literature, group latti
 
 Open at rank 80: the m = 165 ideal-lattice genus (decisive for the order-165 structure of the cheapest target, but
 needs a degree-80 class group); order-41 and order-11/13 structures (genera too large); level 23, k ≥ 10.
+
+**ζ₁₆₅ class-group test (26 Dec 2026, scripts/r80_z165_bnf.py).** K⁺ = ℚ(ζ₁₆₅)⁺ (degree 40): bnfinit in 12.8 s,
+class group trivial (GRH-conditional, PARI default). K = ℚ(ζ₁₆₅) (degree 80): bnfinit did not finish in 600 s.
