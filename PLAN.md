@@ -1331,3 +1331,18 @@ series, all at p = 5. Lemma D strengthened to odd residue degree (checked on ran
   A search on this route must impose a group such as PSL₂(47) or 47:23.
 - No target is an ideal lattice over ℚ(ζ_m), φ(m) = 92 (proved).
 For q ≤ 13 and 23-(4,4)-4 the lists are necessary conditions only.
+
+### 8.34 Rank 92: the Mordell–Weil lattice and the literature (26 Dec 2026)
+
+results/lit_rank92.md; `scripts/r92lit_mw92_build.py`, `r92lit_mw92_overlattice.py`, `r92lit_mw92_dual.py`,
+`r92lit_cyclo.py`; Gram matrix results/r92lit_mw92_gram.json.
+
+**MW92 built explicitly** (E: y² = x³ + t⁴⁸ + 1 over F_{47²}(t)): 200 sections of height 16 span a lattice of rank 92,
+even, det 47¹⁴ exactly, L*/L ≅ (ℤ/47)¹⁴; no invariant overlattice, so this is MW92 (min 16 by Shioda, γ = 8.906).
+PSL₂(47) acts faithfully; L is a ℤ[ω]-lattice of rank 46.
+**min L · min L* ∈ [27.2, 83.7]: MW92 is not a witness** (dual vector of norm 246/47 found and checked exactly;
+lower bound from √47·L* ≅ E′(K), E′: y² = x³ + (t⁴⁸+1)⁵).
+
+Literature: rank 88 has two extremal even unimodular lattices (Sakamoto, arXiv:2609.15633), product 64.
+Cyclotomic ideal lattices of degree 92 (ℚ(ζ₁₄₁), ℚ(ζ₁₈₈)): product < 92 near the balanced form, the rest of the
+principal family and non-principal classes open (and §8.33 shows no target is such a lattice).
