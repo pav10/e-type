@@ -1416,3 +1416,7 @@ BKZ-30 survivors): minima found 8–18. So no 5-modular min-20 lattice of the ta
 Hermitian lattice over ℚ(ζ₁₆₅) (conditional on GRH for the class group). Count check on ℚ(ζ₅₅): 20 lattices vs
 h⁻ = 10 from the agent's mass formula — the enumeration is a superset (complete), the factor 2 is unexplained.
 Not done: m = 220, 264, 300 ideal-lattice genera (larger), order-41/11/13 structures, level 23 with k ≥ 10.
+
+**Rank 80 closed (26 Dec 2026), at the user's decision.** No witness. Left open: ideal-lattice genera over
+ℚ(ζ₂₂₀), ℚ(ζ₂₆₄), ℚ(ζ₃₀₀); order-41/11/13 structures (genera too large); level 23 with k ≥ 10; the groups
+2.U₄(3).2², 2.L₄(3), S₄(5) and the 2ψ modules.
