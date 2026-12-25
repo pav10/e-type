@@ -5,13 +5,15 @@
  "orbits": 1356,
  "a0_per_class": 4,
  "target": 20,
- "tested": 30,
- "killed": 30,
+ "tested": 167,
+ "killed": 167,
  "no_form": 0,
  "survivors": [],
  "min_hist": {
-  "16": 24,
-  "18": 6
+  "16": 115,
+  "18": 49,
+  "12": 2,
+  "14": 1
  },
  "notes": "GRH-conditional Cl(K); one class per Galois orbit; all a0 (TP units mod N(U_K))"
 }

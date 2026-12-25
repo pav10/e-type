@@ -1406,3 +1406,13 @@ needs a degree-80 class group); order-41 and order-11/13 structures (genera too 
 
 **ζ₁₆₅ class-group test (26 Dec 2026, scripts/r80_z165_bnf.py).** K⁺ = ℚ(ζ₁₆₅)⁺ (degree 40): bnfinit in 12.8 s,
 class group trivial (GRH-conditional, PARI default). K = ℚ(ζ₁₆₅) (degree 80): bnfinit did not finish in 600 s.
+
+**ζ₁₆₅ ideal lattices: complete, no witness (26 Dec 2026; scripts/r80_z165_enum2.py, results/r80_z165_enum2_*.json).**
+Cl(ℚ(ζ₁₆₅)) ≅ ℤ/92620 (bnfinit, 4934 s; GRH-conditional). Every class reached by ≤ 6 primes over 331; Galois
+group acts by multipliers, 1356 orbits. 592 orbits carry no form (no totally positive real generator of J J̄ 𝔇);
+764 carry 4 forms each (totally positive units mod N(U_K), Q = 2) → 3056 lattices L = (J, Tr(β a₀ x ȳ)), each
+checked even with det 5⁴⁰. Every one has an exact vector of norm ≤ 18 (BKZ-20/30, then BKZ-40/50 for the 815
+BKZ-30 survivors): minima found 8–18. So no 5-modular min-20 lattice of the target (5; 40; 20, 20) is a rank-1
+Hermitian lattice over ℚ(ζ₁₆₅) (conditional on GRH for the class group). Count check on ℚ(ζ₅₅): 20 lattices vs
+h⁻ = 10 from the agent's mass formula — the enumeration is a superset (complete), the factor 2 is unexplained.
+Not done: m = 220, 264, 300 ideal-lattice genera (larger), order-41/11/13 structures, level 23 with k ≥ 10.
