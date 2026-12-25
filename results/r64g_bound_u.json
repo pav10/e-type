@@ -1,0 +1,470 @@
+[
+ {
+  "class": [
+   0,
+   0,
+   0
+  ],
+  "det": "[3,130;5,58]",
+  "even": true,
+  "min": 64,
+  "min_dual": "8/135",
+  "product": 3.7925925925925927,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   0,
+   1
+  ],
+  "det": "[3,130;5,6]",
+  "even": true,
+  "min": 32,
+  "min_dual": "40/135",
+  "product": 9.481481481481481,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   1,
+   0
+  ],
+  "det": "[3,94;5,58]",
+  "even": true,
+  "min": 64,
+  "min_dual": "8/45",
+  "product": 11.377777777777778,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   1,
+   1
+  ],
+  "det": "[3,94;5,6]",
+  "even": true,
+  "min": 24,
+  "min_dual": "28/45",
+  "product": 14.933333333333334,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   2,
+   0
+  ],
+  "det": "[3,40;5,58]",
+  "even": true,
+  "min": 36,
+  "min_dual": "6/15",
+  "product": 14.4,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   2,
+   1
+  ],
+  "det": "[3,40;5,6]",
+  "even": true,
+  "min": 8,
+  "min_dual": "24/15",
+  "product": 12.8,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   3,
+   0
+  ],
+  "det": "[3,114;5,58]",
+  "even": true,
+  "min": 64,
+  "min_dual": "12/135",
+  "product": 5.688888888888889,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   3,
+   1
+  ],
+  "det": "[3,114;5,6]",
+  "even": true,
+  "min": 36,
+  "min_dual": "60/135",
+  "product": 16.0,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   4,
+   0
+  ],
+  "det": "[3,60;5,58]",
+  "even": true,
+  "min": 40,
+  "min_dual": "12/45",
+  "product": 10.666666666666666,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   4,
+   1
+  ],
+  "det": "[3,60;5,6]",
+  "even": true,
+  "min": 12,
+  "min_dual": "48/45",
+  "product": 12.8,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   5,
+   0
+  ],
+  "det": "[3,68;5,58]",
+  "even": true,
+  "min": 48,
+  "min_dual": "12/45",
+  "product": 12.8,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   5,
+   1
+  ],
+  "det": "[3,68;5,6]",
+  "even": true,
+  "min": 12,
+  "min_dual": "40/45",
+  "product": 10.666666666666666,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   6,
+   0
+  ],
+  "det": "[3,80;5,58]",
+  "even": true,
+  "min": 40,
+  "min_dual": "24/135",
+  "product": 7.111111111111111,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   6,
+   1
+  ],
+  "det": "[3,80;5,6]",
+  "even": true,
+  "min": 16,
+  "min_dual": "96/135",
+  "product": 11.377777777777778,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   7,
+   0
+  ],
+  "det": "[3,24;5,58]",
+  "even": true,
+  "min": 24,
+  "min_dual": "8/15",
+  "product": 12.8,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   7,
+   1
+  ],
+  "det": "[3,24;5,6]",
+  "even": true,
+  "min": 6,
+  "min_dual": "36/15",
+  "product": 14.4,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   8,
+   0
+  ],
+  "det": "[3,110;5,58]",
+  "even": true,
+  "min": 64,
+  "min_dual": "16/135",
+  "product": 7.5851851851851855,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   8,
+   1
+  ],
+  "det": "[3,110;5,6]",
+  "even": true,
+  "min": 24,
+  "min_dual": "48/135",
+  "product": 8.533333333333333,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   9,
+   0
+  ],
+  "det": "[3,78;5,58]",
+  "even": true,
+  "min": 60,
+  "min_dual": "36/135",
+  "product": 16.0,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   9,
+   1
+  ],
+  "det": "[3,78;5,6]",
+  "even": true,
+  "min": 12,
+  "min_dual": "64/135",
+  "product": 5.688888888888889,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   10,
+   0
+  ],
+  "det": "[3,44;5,58]",
+  "even": true,
+  "min": 24,
+  "min_dual": "16/45",
+  "product": 8.533333333333333,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   10,
+   1
+  ],
+  "det": "[3,44;5,6]",
+  "even": true,
+  "min": 12,
+  "min_dual": "80/45",
+  "product": 21.333333333333332,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   11,
+   0
+  ],
+  "det": "[3,34;5,58]",
+  "even": true,
+  "min": 28,
+  "min_dual": "24/45",
+  "product": 14.933333333333334,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   11,
+   1
+  ],
+  "det": "[3,34;5,6]",
+  "even": true,
+  "min": 8,
+  "min_dual": "64/45",
+  "product": 11.377777777777778,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   12,
+   0
+  ],
+  "det": "[3,74;5,58]",
+  "even": true,
+  "min": 56,
+  "min_dual": "12/45",
+  "product": 14.933333333333334,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   12,
+   1
+  ],
+  "det": "[3,74;5,6]",
+  "even": true,
+  "min": 16,
+  "min_dual": "48/45",
+  "product": 17.066666666666666,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   13,
+   0
+  ],
+  "det": "[3,54;5,58]",
+  "even": true,
+  "min": 48,
+  "min_dual": "16/45",
+  "product": 17.066666666666666,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   13,
+   1
+  ],
+  "det": "[3,54;5,6]",
+  "even": true,
+  "min": 12,
+  "min_dual": "56/45",
+  "product": 14.933333333333334,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   14,
+   0
+  ],
+  "det": "[3,62;5,58]",
+  "even": true,
+  "min": 40,
+  "min_dual": "32/135",
+  "product": 9.481481481481481,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   14,
+   1
+  ],
+  "det": "[3,62;5,6]",
+  "even": true,
+  "min": 8,
+  "min_dual": "64/135",
+  "product": 3.7925925925925927,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   15,
+   0
+  ],
+  "det": "[3,84;5,58]",
+  "even": true,
+  "min": 80,
+  "min_dual": "12/45",
+  "product": 21.333333333333332,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   15,
+   1
+  ],
+  "det": "[3,84;5,6]",
+  "even": true,
+  "min": 16,
+  "min_dual": "24/45",
+  "product": 8.533333333333333,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   16,
+   0
+  ],
+  "det": "[3,82;5,58]",
+  "even": true,
+  "min": 48,
+  "min_dual": "24/135",
+  "product": 8.533333333333333,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   16,
+   1
+  ],
+  "det": "[3,82;5,6]",
+  "even": true,
+  "min": 16,
+  "min_dual": "64/135",
+  "product": 7.5851851851851855,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   17,
+   0
+  ],
+  "det": "[3,112;5,58]",
+  "even": true,
+  "min": 96,
+  "min_dual": "16/135",
+  "product": 11.377777777777778,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   17,
+   1
+  ],
+  "det": "[3,112;5,6]",
+  "even": true,
+  "min": 24,
+  "min_dual": "40/135",
+  "product": 7.111111111111111,
+  "exact": false
+ }
+]

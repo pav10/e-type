@@ -1,0 +1,86 @@
+[
+ {
+  "class": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "det_trace_form": "[3,32;5,32;17,8]",
+  "pooled_max_on_grid": 29.6311512667707,
+  "cell_factor": 1.0024089560084466,
+  "bound": 29.70253140665198,
+  "argmax": [
+   0.00125
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ },
+ {
+  "class": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "det_trace_form": "[3,32;5,32;17,120]",
+  "pooled_max_on_grid": 29.63115126676478,
+  "cell_factor": 1.0024089560084466,
+  "bound": 29.70253140664604,
+  "argmax": [
+   0.00125
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ },
+ {
+  "class": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "det_trace_form": "[3,96;5,32;17,8]",
+  "pooled_max_on_grid": 29.631151266770626,
+  "cell_factor": 1.0024089560084466,
+  "bound": 29.702531406651904,
+  "argmax": [
+   0.00125
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ },
+ {
+  "class": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "det_trace_form": "[3,96;5,32;17,120]",
+  "pooled_max_on_grid": 29.63115126675993,
+  "cell_factor": 1.0024089560084466,
+  "bound": 29.70253140664118,
+  "argmax": [
+   0.00125
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ }
+]

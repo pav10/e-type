@@ -1,0 +1,58 @@
+[
+ {
+  "class": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "det": "[5,48;17,44]",
+  "even": true,
+  "min": 64,
+  "min_dual": "12/85",
+  "product": 9.035294117647059,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "det": "[5,48;17,20]",
+  "even": true,
+  "min": 24,
+  "min_dual": "32/85",
+  "product": 9.035294117647059,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "det": "[5,16;17,44]",
+  "even": true,
+  "min": 32,
+  "min_dual": "24/85",
+  "product": 9.035294117647059,
+  "exact": false
+ },
+ {
+  "class": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "det": "[5,16;17,20]",
+  "even": true,
+  "min": 12,
+  "min_dual": "64/85",
+  "product": 9.035294117647059,
+  "exact": false
+ }
+]

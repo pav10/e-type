@@ -28,6 +28,7 @@ def P(block):
 m = int(sys.argv[1]); bnffile = sys.argv[2]; TARGET = int(sys.argv[3])
 OUT0 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "r64_ideal_z%d_enum.json" % m)
 OUT = OUT0.replace(".json", "_A%s.json" % os.environ["AEXP"].replace(",", "")) if os.environ.get("AEXP") else OUT0
+if os.environ.get("CEXP"): OUT = OUT0.replace(".json", "_C%s.json" % os.environ["CEXP"].replace(",", "").replace("-", "m"))
 t0 = time.time()
 pari("m = %d; f = polcyclo(m); n = poldegree(f)" % m)
 pari("K = read(\"%s\")" % bnffile) if bnffile != "-" else pari("K = bnfinit(f, 1)")
@@ -71,17 +72,26 @@ gens_mod = [int(g) for g in pari("znstar(%d, 1).gen" % m)]
 # Dual-quotient ideal A = L^#/L-annihilator: default (beta) = P5^2-part; AEXP = exponents over idealprimedec(K, 5)
 # (other conjugation-stable A with 5 O in A and norm 5^(n/2), possible when 5 has several conjugate pairs of primes).
 # Galois reduction then uses the stabiliser of A.
-AEXP = os.environ.get("AEXP")
-pari("PR5 = idealprimedec(K, 5); AEXP_SET = %d" % (1 if AEXP else 0))
-if AEXP:
-    aexp = [int(t) for t in AEXP.split(",")]; assert len(aexp) == int(pari("#PR5"))
-    pari("AI = idealfactorback(K, PR5, %s)" % aexp)
+# CEXP = exponents of C over idealprimedec(K, 5): A = C conj(C), J = C J' with J' over all classes, form a0 with
+# a0 J' conj(J') D = O (the bijection L -> C^-1 L onto the even unimodular ideal lattices); Galois reduction by Stab(C).
+AEXP = os.environ.get("AEXP"); CEXP = os.environ.get("CEXP")
+assert not (AEXP and CEXP)
+pari("PR5 = idealprimedec(K, 5); AEXP_SET = %d; CI = 1" % (1 if (AEXP or CEXP) else 0))
+if AEXP or CEXP:
+    if CEXP:
+        cexp = [int(t) for t in CEXP.split(",")]; assert len(cexp) == int(pari("#PR5"))
+        pari("CI = idealfactorback(K, PR5, %s); CIb = idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, subst(lift(nfbasistoalg(K, idealhnf(K, CI)[, j])), x, Mod(x, f)^(m-1)))))); AI = idealmul(K, CI, CIb)" % cexp)
+        aexp = [int(pari("idealval(K, AI, PR5[%d])" % (k + 1))) for k in range(len(cexp))]
+    else:
+        aexp = [int(t) for t in AEXP.split(",")]; assert len(aexp) == int(pari("#PR5"))
+        pari("AI = idealfactorback(K, PR5, %s)" % aexp)
     assert pari("idealnorm(K, AI)") == pari("5^(n/2)"), "norm of A"
     assert int(pari("idealhnf(K, AI) == idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, subst(nfbasistoalg(K, idealhnf(K, AI)[, j]), x, Mod(x, f)^(m-1))))))")), "A not conjugation-stable"
     allunits = [a for a in range(1, m) if math.gcd(a, m) == 1]
     def sig_ideal(a):
         return pari("idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, subst(lift(nfbasistoalg(K, idealhnf(K, AI)[, j])), x, Mod(x, f)^%d)))))" % a)
-    AH = pari("idealhnf(K, AI)")
+    AH = pari("idealhnf(K, CI)") if CEXP else pari("idealhnf(K, AI)")
+    if CEXP: sig_ideal = lambda a: pari("idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, subst(lift(nfbasistoalg(K, idealhnf(K, CI)[, j])), x, Mod(x, f)^%d)))))" % a)
     Hst = [a for a in allunits if sig_ideal(a) == AH]
     gens_mod = []; gen_set = {1}
     for a in Hst:
@@ -94,7 +104,7 @@ if AEXP:
                 z = y * g_ % m
                 if z not in gen_set: gen_set.add(z); st.append(z)
     assert len(gen_set) == len(Hst)
-    print("A exponents %s over the primes above 5; stabiliser of order %d, generators %s" % (aexp, len(Hst), gens_mod), flush=True)
+    print("C = %s, " % (cexp if CEXP else "-") + "A exponents %s over the primes above 5; stabiliser of order %d, generators %s" % (aexp, len(Hst), gens_mod), flush=True)
 perm = {a: [sigma_index(i, a) for i in range(npr)] for a in gens_mod}
 # BFS: word for every class; Galois images along the BFS tree (sigma_a is a group automorphism of Cl(K))
 word = {0: []}; img = {a: {0: 0} for a in gens_mod}; dq = deque([0])
@@ -121,6 +131,7 @@ for c in sorted(word):
         for a in gens_mod:
             z = img[a][y]
             if z not in orb: orb.add(z); st.append(z)
+    if os.environ.get("NOGAL"): orb = {c}
     seen |= orb; reps.append((c, len(orb)))
 print("%d Galois orbits on Cl(K)" % len(reps), flush=True)
 
@@ -165,7 +176,9 @@ TRZ = vector(m, i, trace(zz^(i-1))); RT = matrix(n, m, j, k, TRZ[((j-1)+(k-1)) %
 gram(J, c) = my(H = idealhnf(K, J), B = matconcat(vector(n, j, Colrev(lift(nfbasistoalg(K, H[, j])), n))), t = Vec(Colrev(lift(c), n)~ * RT), T = matrix(n, n, i, j, t[((i-1)-(j-1)) % m + 1])); B~ * T * B;
 """)
 pari("if(idealhnf(K, lift(delta)) != idealhnf(K, K.diff), error(\"delta does not generate the different\"))")
-if AEXP:   # real generator qa of A (bm = 1): g = delta * prod pi_i / qa generates J conj(J) D A^-1
+if CEXP:
+    pari("qa = 1; bm = 1")
+elif AEXP:   # real generator qa of A (bm = 1): g = delta * prod pi_i / qa generates J conj(J) D A^-1
     pr_ = pari("bnfisprincipal(K, AI, 1)")
     assert pari("(v) -> v[1] == 0")(pr_), "A is not principal: needs J conj(J) in a non-trivial class (not implemented)"
     pari("qa0 = Mod(nfbasistoalg(K, bnfisprincipal(K, AI, 1)[2]), f)")
@@ -196,10 +209,10 @@ for idx, (c, osz) in enumerate(reps):
     if idx % NS != SH: continue
     if DEEP is not None and not any(c == dc for dc, _ in DEEP): continue
     w = word[c]
-    pari("J = 1; g = delta / qa")
+    pari("J = CI; g = delta / qa")
     for i in w:
         pari("J = idealmul(K, J, PR[%d]); g = g * PI[%d]" % (i + 1, i + 1))
-    if idx < 3: pari("if(idealhnf(K, lift(g * qa)) != idealmul(K, idealmul(K, J, idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, J)[, j]), f))))))), K.diff), error(\"generator check failed\"))")
+    if idx < 3: pari("Jb = idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, J)[, j]), f)))))); if(idealhnf(K, idealmul(K, lift(g), if(AEXP_SET, AI, 1))) != idealmul(K, idealmul(K, J, Jb), K.diff), error(\"generator check failed\"))")
     ok = pari("my(w = 0, cand = [1, b1]); for(k = 1, #cand, for(j = 0, 2*m-1, my(t = zz^j * cand[k] * g); if(cj(t) == t, w = t; break(2)))); w")
     if ok == 0:
         results["no_form"] += 1; continue

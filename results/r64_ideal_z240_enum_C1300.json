@@ -1,0 +1,20 @@
+{
+ "m": 240,
+ "h": 6400,
+ "p0": 241,
+ "orbits": 434,
+ "a0_per_class": 8,
+ "target": 18,
+ "tested": 344,
+ "killed": 344,
+ "no_form": 266,
+ "survivors": [],
+ "min_hist": {
+  "10": 19,
+  "8": 7,
+  "14": 147,
+  "16": 47,
+  "12": 124
+ },
+ "notes": "GRH-conditional Cl(K); one class per Galois orbit; all a0 (TP units mod N(U_K))"
+}

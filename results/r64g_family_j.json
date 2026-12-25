@@ -1,0 +1,44 @@
+[
+ {
+  "class": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "det_trace_form": "[2,32;3,32;17,32]",
+  "pooled_max_on_grid": 47.77117572175965,
+  "cell_factor": 1.0105286024807447,
+  "bound": 48.27413944097186,
+  "argmax": [
+   0.77875
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ },
+ {
+  "class": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "det_trace_form": "[2,32;3,96;17,32]",
+  "pooled_max_on_grid": 47.771175723801534,
+  "cell_factor": 1.0105286024807447,
+  "bound": 48.274139443035246,
+  "argmax": [
+   0.77875
+  ],
+  "pool": [
+   768,
+   768
+  ],
+  "samples_per_dim": 12,
+  "grid_per_dim": 400
+ }
+]
