@@ -1373,3 +1373,6 @@ Conclusion: no PSL₂(47)-invariant lattice in the treated modules comes within 
 Together with §8.33 (order 47 forces det p⁴⁶), order-47 symmetry is essentially excluded at rank 92 except for
 the untreated 2ψ / θ⊕ψ modules. Remaining rank-92 targets have no automorphism of order 47; the cheapest is
 (7; 18; 14, 46).
+
+**Rank 92 closed (26 Dec 2026), at the user's decision.** No witness. The 2ψ/θ⊕ψ modules and the
+symmetry-free target (7; 18; 14, 46) are left open.
