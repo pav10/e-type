@@ -1,0 +1,249 @@
+{
+ "subgroups": [
+  {
+   "H": "C3",
+   "size": 3,
+   "rank_L": 32,
+   "min_L": 16,
+   "rank_D": 32,
+   "min_D": 182
+  },
+  {
+   "H": "C4",
+   "size": 4,
+   "rank_L": 44,
+   "min_L": 16,
+   "rank_D": 44,
+   "min_D": 192
+  },
+  {
+   "H": "C6",
+   "size": 6,
+   "rank_L": 32,
+   "min_L": 16,
+   "rank_D": 32,
+   "min_D": 182
+  },
+  {
+   "H": "C8",
+   "size": 8,
+   "rank_L": 20,
+   "min_L": 16,
+   "rank_D": 20,
+   "min_D": 192
+  },
+  {
+   "H": "Q8",
+   "size": 8,
+   "rank_L": 20,
+   "min_L": 16,
+   "rank_D": 20,
+   "min_D": 224
+  },
+  {
+   "H": "Q8",
+   "size": 8,
+   "rank_L": 20,
+   "min_L": 16,
+   "rank_D": 20,
+   "min_D": 224
+  },
+  {
+   "H": "C12",
+   "size": 12,
+   "rank_L": 16,
+   "min_L": 16,
+   "rank_D": 16,
+   "min_D": 192
+  },
+  {
+   "H": "C3 : C4",
+   "size": 12,
+   "rank_L": 14,
+   "min_L": 16,
+   "rank_D": 14,
+   "min_D": 228
+  },
+  {
+   "H": "C3 : C4",
+   "size": 12,
+   "rank_L": 14,
+   "min_L": 16,
+   "rank_D": 14,
+   "min_D": 228
+  },
+  {
+   "H": "C16",
+   "size": 16,
+   "rank_L": 12,
+   "min_L": 16,
+   "rank_D": 12,
+   "min_D": 192
+  },
+  {
+   "H": "Q16",
+   "size": 16,
+   "rank_L": 8,
+   "min_L": 16,
+   "rank_D": 8,
+   "min_D": 752
+  },
+  {
+   "H": "Q16",
+   "size": 16,
+   "rank_L": 8,
+   "min_L": 16,
+   "rank_D": 8,
+   "min_D": 752
+  },
+  {
+   "H": "C23",
+   "size": 23,
+   "rank_L": 4,
+   "min_L": 184,
+   "rank_D": 4,
+   "min_D": 184
+  },
+  {
+   "H": "C24",
+   "size": 24,
+   "rank_L": 8,
+   "min_L": 16,
+   "rank_D": 8,
+   "min_D": 192
+  },
+  {
+   "H": "SL(2,3)",
+   "size": 24,
+   "rank_L": 8,
+   "min_L": 16,
+   "rank_D": 8,
+   "min_D": 224
+  },
+  {
+   "H": "SL(2,3)",
+   "size": 24,
+   "rank_L": 8,
+   "min_L": 16,
+   "rank_D": 8,
+   "min_D": 224
+  },
+  {
+   "H": "C3 : Q8",
+   "size": 24,
+   "rank_L": 6,
+   "min_L": 16,
+   "rank_D": 6,
+   "min_D": 752
+  },
+  {
+   "H": "C3 : Q8",
+   "size": 24,
+   "rank_L": 6,
+   "min_L": 16,
+   "rank_D": 6,
+   "min_D": 752
+  },
+  {
+   "H": "Q32",
+   "size": 32,
+   "rank_L": 4,
+   "min_L": 16,
+   "rank_D": 4,
+   "min_D": 752
+  },
+  {
+   "H": "C46",
+   "size": 46,
+   "rank_L": 4,
+   "min_L": 184,
+   "rank_D": 4,
+   "min_D": 184
+  },
+  {
+   "H": "C47",
+   "size": 47,
+   "rank_L": 0,
+   "rank_D": 0
+  },
+  {
+   "H": "C48",
+   "size": 48,
+   "rank_L": 4,
+   "min_L": 192,
+   "rank_D": 4,
+   "min_D": 192
+  },
+  {
+   "H": "C3 : Q16",
+   "size": 48,
+   "rank_L": 2,
+   "min_L": 16,
+   "rank_D": 2,
+   "min_D": 752
+  },
+  {
+   "H": "C3 : Q16",
+   "size": 48,
+   "rank_L": 2,
+   "min_L": 16,
+   "rank_D": 2,
+   "min_D": 752
+  },
+  {
+   "H": "C2 . S4 = SL(2,3) . C2",
+   "size": 48,
+   "rank_L": 2,
+   "min_L": 16,
+   "rank_D": 2,
+   "min_D": 752
+  },
+  {
+   "H": "C2 . S4 = SL(2,3) . C2",
+   "size": 48,
+   "rank_L": 2,
+   "min_L": 16,
+   "rank_D": 2,
+   "min_D": 752
+  },
+  {
+   "H": "C23 : C4",
+   "size": 92,
+   "rank_L": 0,
+   "rank_D": 0
+  },
+  {
+   "H": "C94",
+   "size": 94,
+   "rank_L": 0,
+   "rank_D": 0
+  },
+  {
+   "H": "C3 : Q32",
+   "size": 96,
+   "rank_L": 0,
+   "rank_D": 0
+  },
+  {
+   "H": "C47 : C23",
+   "size": 1081,
+   "rank_L": 0,
+   "rank_D": 0
+  },
+  {
+   "H": "C2 x (C47 : C23)",
+   "size": 2162,
+   "rank_L": 0,
+   "rank_D": 0
+  }
+ ],
+ "best_L": [
+  16,
+  "C3"
+ ],
+ "best_dual_numerator": [
+  182,
+  "C3"
+ ],
+ "dual_denominator": 47
+}

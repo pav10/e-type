@@ -1,0 +1,20 @@
+Syntax warning: Unbound global variable in gap/r92_deg92.g:21
+      s := Sum([1..ords[c]], k -> chi[PowerMap(t, k, c)]) / ords[c];
+                                  ^^^
+Syntax warning: Unbound global variable in gap/r92_deg92.g:21
+      s := Sum([1..ords[c]], k -> chi[PowerMap(t, k, c)]) / ords[c];
+                                               ^
+@@L2(47) | size 51888 | chi_3 deg 46 | field deg 2 cond 12 | ind 1 | m needed 
+1 gcd 2 POSSIBLE(unproved) | twist params 1 | kernel 1;;
+@@L2(47) | size 51888 | chi_4 deg 46 | field deg 2 cond 8 | ind 1 | m needed 
+1 gcd 2 POSSIBLE(unproved) | twist params 1 | kernel 1;;
+@@L2(47) | size 51888 | chi_5 deg 46 | field deg 1 cond 1 | ind 1 | m needed 
+2 gcd 2 POSSIBLE(unproved) | twist params 0 | kernel 1;;
+@@L2(47) | size 51888 | chi_7 deg 46 | field deg 1 cond 1 | ind 1 | m needed 
+2 gcd 2 POSSIBLE(unproved) | twist params 0 | kernel 1;;
+@@L2(47) | size 51888 | chi_9 deg 46 | field deg 1 cond 1 | ind 1 | m needed 
+2 gcd 2 POSSIBLE(unproved) | twist params 0 | kernel 1;;
+@@L2(47) | size 51888 | chi_10 deg 46 | field deg 2 cond 8 | ind 1 | m needed 
+1 gcd 2 POSSIBLE(unproved) | twist params 1 | kernel 1;;
+@@L2(47) | size 51888 | chi_11 deg 46 | field deg 2 cond 12 | ind 
+1 | m needed 1 gcd 2 POSSIBLE(unproved) | twist params 1 | kernel 1;;

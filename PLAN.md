@@ -1346,3 +1346,30 @@ lower bound from √47·L* ≅ E′(K), E′: y² = x³ + (t⁴⁸+1)⁵).
 Literature: rank 88 has two extremal even unimodular lattices (Sakamoto, arXiv:2609.15633), product 64.
 Cyclotomic ideal lattices of degree 92 (ℚ(ζ₁₄₁), ℚ(ζ₁₈₈)): product < 92 near the balanced form, the rest of the
 principal family and non-principal classes open (and §8.33 shows no target is such a lattice).
+
+### 8.35 Rank 92: PSL₂(47)-lattices (26 Dec 2026)
+
+Summary: results/r92_psl2_47.md; code gap/r92_*.g, scripts/r92_*.py; data results/r92_poolF.json,
+r92_iso_{pool,th4,th6,th8}.json, r92_mw92_fixed.json; character screen results/r92_deg92_screen.txt.
+
+- Representations (exact GAP character tables): the order-47 element has no fixed vector, so only the degree-46
+  θ_k and ψ = 23 + 23′ occur. All θ_k have Frobenius–Schur indicator +1 and Schur index 1 (multiplicity 1 in
+  Ind_{D48}(±1)). Rational 92-dim modules: V_√2 = θ₃+θ₉, V_√3 = θ₂+θ₁₀, 2θ₄, 2θ₆, 2θ₈ (End M₂(ℚ)), 2ψ
+  (End M₂(ℚ(√−47))), mixed sums. SL₂(47) has no faithful 92-dim rational representation; the PGL₂(47) ones restrict
+  to 2θ₄, 2θ₆. No quaternion endomorphism algebra.
+- Classification (MeatAxe at 2, 3, 23, 47; class number 1): V_√3 4 classes, V_√2 8, 2θ₄ 9, 2θ₆ 9, 2θ₈ 3.
+  On V_√d, 47 always divides det (duality swaps the local types at 𝔭 | 47), so det p⁴⁶ needs 2θ_k with type E at 47.
+  It occurs: class 2θ₄ (P0, E) with S = [[47,18],[18,7]]/47, [[47,6],[6,1]]/47, [[47,9],[9,2]]/47 gives even
+  lattices of det 5⁴⁶, 11⁴⁶, 13⁴⁶, discriminant (ℤ/p)⁴⁶ (re-run and confirmed: `r92_det_check.py th4 P0,E`).
+- MW92 is the class (E, P1) of 2θ₄ (explicit U₂(47) action, `r92_mw92_action.py`). Its C₃-fixed sublattice gives an
+  exact dual vector of norm 182/47, so min·min* ≤ 16·182/47 = 61.96 (improves 83.7; re-run and confirmed).
+- Rigorous upper bounds on min·min* over every invariant form (exact vectors, pooled over the twist family /
+  a Γ₀(N) fundamental domain with cell factors; sandwich bounds from exact rank-46 minima):
+  V_√3 ≤ 32.7; V_√2 ≤ 40.9; 2θ₄ ≤ 70.03 (worst class (E, E)), det-p⁴⁶ class (P0, E) ≤ 52.8, MW92's class ≤ 62.6;
+  2θ₆ ≤ 58.0; 2θ₈ ≤ 55.4; θ_a⊕θ_b ≤ 62.6 (glue argument only, not computed).
+- Not done: 2ψ (Hermitian over ℚ(√−47), class number 5) and θ_a⊕ψ.
+
+Conclusion: no PSL₂(47)-invariant lattice in the treated modules comes within 20% of a witness (needs 92, max 70).
+Together with §8.33 (order 47 forces det p⁴⁶), order-47 symmetry is essentially excluded at rank 92 except for
+the untreated 2ψ / θ⊕ψ modules. Remaining rank-92 targets have no automorphism of order 47; the cheapest is
+(7; 18; 14, 46).
