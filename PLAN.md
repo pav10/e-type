@@ -1292,3 +1292,28 @@ The ideal-lattice enumeration of §8.29 was not run. It reaches only the 5-modul
 ones), so it cannot settle rank 72, and it needs class groups of degree-72 cyclotomic fields: `bnfinit(polcyclo(135))`
 in PARI did not finish in 280 s (4 GB stack) and no faster route to the class group was tried.
 Rank 72 stops here: no witness found; best known remains Γ72 with 64.
+
+### 8.32 Map of theta-series targets, even ranks 44–98 (25–26 Dec 2026)
+
+`scripts/theta_targets.py` (`one n p`, `map`, `validate`, `report`); results/theta_targets_map.md and .json.
+Same analysis as §8.26 for every even rank 44–98 and p ∈ {2, 3, 5, 7, 11, 13} (p = 17, 19, 23 in part). Reproduces
+theta_targets72.json exactly; validated on 22 explicit small lattices and the known modular lattices.
+
+**Proved (prime levels only, even lattices):** no witness of prime level ≤ 23 in ranks 44–54 (p = 23 only to 54).
+p = 2: none in 44–92; rank 96 keeps unimodular min 10 and 2-modular min 14. p = 3: none except rank 84
+(3-modular min 16), 96, 98. p = 5: none in 44–60 and 68. p = 7: none in 44–64. p = 11: none in 44–58.
+
+**Ranking by required γ over best known γ:**
+
+| n | cheapest target (p; k; m, m′) | required γ | best known | ratio | free parameters |
+|---|---|---|---|---|---|
+| 72 | (13; 21; 18, 52) | 8.519 | 8.000 (Γ72) | 1.065 | 7 |
+| 92 | (7; 18; 14, 46) | 9.616 | 8.906 (MW92) | 1.080 | 1 |
+| 80 | (5; 40; 20, 20) | 8.944 | 8.021 (MW80) | 1.115 | 1 |
+| 64 | (5; 32; 18, 18) | 8.050 | 6.928 (Ne64) | 1.162 | 0 |
+| 56 | (23; 28; 36, 36) | 7.507 | 6.181 (MW56) | 1.214 | 19 |
+| 84 | (13; 14; 14, 78) | 9.200 | 7.367 | 1.249 | 3 |
+
+Every rank from 56 up has targets within 2 % of √n, so the map does not open a cheaper rank; the order is that of
+√n / (best known γ). Rank 72 was first and is closed (§8.31); **rank 92 is next**. No best-known γ on file for
+ranks 46, 50, 52, 58–62, 66–70, 74–78, 82, 88, 90, 94–98. Odd ranks, composite levels, odd lattices not treated.
