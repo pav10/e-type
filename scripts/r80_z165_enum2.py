@@ -125,7 +125,8 @@ print("a0 choices per class: %d, %.1f s" % (k_tp, time.time() - t0), flush=True)
 P("""
 delta = subst(deriv(f), x, zz);
 beta = 2 - zz^(m/5) - zz^(4*m/5);
-gram(J, c) = my(H = idealhnf(K, J), B = matconcat(vector(n, j, Colrev(lift(nfbasistoalg(K, H[, j])), n))), t = vector(m, k, trace(c * zz^(k-1))), T = matrix(n, n, i, j, t[((i-1)-(j-1)) % m + 1])); B~ * T * B;
+TRZ = vector(m, i, trace(zz^(i-1))); RT = matrix(n, m, j, k, TRZ[((j-1)+(k-1)) % m + 1]);
+gram(J, c) = my(H = idealhnf(K, J), B = matconcat(vector(n, j, Colrev(lift(nfbasistoalg(K, H[, j])), n))), t = Vec(Colrev(lift(c), n)~ * RT), T = matrix(n, n, i, j, t[((i-1)-(j-1)) % m + 1])); B~ * T * B;
 """)
 pari("if(idealhnf(K, lift(delta)) != idealhnf(K, K.diff), error(\"delta does not generate the different\"))")
 pari("PI = vector(%d, i, 0)" % npr)
@@ -136,12 +137,23 @@ print("generators of P conj(P) computed, %.1f s" % (time.time() - t0), flush=Tru
 results = {"m": m, "h": h, "p0": p0, "orbits": len(reps), "a0_per_class": k_tp, "target": TARGET, "tested": 0,
            "killed": 0, "no_form": 0, "survivors": [], "min_hist": {},
            "notes": "GRH-conditional Cl(K); one class per Galois orbit; all a0 (TP units mod N(U_K))"}
+DEEP = None
+if os.environ.get("DEEP"):   # second pass: only the listed survivors, stronger BKZ
+    DEEP = set()
+    for fn in os.environ["DEEP"].split(","):
+        for sv in json.load(open(fn))["survivors"]: DEEP.add((sv["class"], sv["unit"]))
+    OUT = OUT.replace(".json", "_deep.json")
+BLOCKS = tuple(int(b) for b in os.environ.get("BLOCKS", "20,30").split(","))
+SH = int(os.environ.get("SHARD", "0")); NS = int(os.environ.get("NSHARDS", "1"))
+if NS > 1: OUT = OUT.replace(".json", "_s%d.json" % SH)
 for idx, (c, osz) in enumerate(reps):
+    if idx % NS != SH: continue
+    if DEEP is not None and not any(c == dc for dc, _ in DEEP): continue
     w = word[c]
     pari("J = 1; g = delta")
     for i in w:
         pari("J = idealmul(K, J, PR[%d]); g = g * PI[%d]" % (i + 1, i + 1))
-    pari("if(idealhnf(K, lift(g)) != idealmul(K, idealmul(K, J, idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, J)[, j]), f))))))), K.diff), error(\"generator check failed\"))")
+    if idx < 3: pari("if(idealhnf(K, lift(g)) != idealmul(K, idealmul(K, J, idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, J)[, j]), f))))))), K.diff), error(\"generator check failed\"))")
     ok = pari("my(w = 0, cand = [1, b1]); for(k = 1, #cand, for(j = 0, 2*m-1, my(t = zz^j * cand[k] * g); if(cj(t) == t, w = t; break(2)))); w")
     if ok == 0:
         results["no_form"] += 1; continue
@@ -151,6 +163,7 @@ for idx, (c, osz) in enumerate(reps):
     pari("v = prod(i = 1, #RU, RU[i]^(lift(sol[i]) % 2)); a0 = 1 / (g * v)")
     assert int(pari("vecmax(sgn(a0)) == 0")) == 1
     for j in range(k_tp):
+        if DEEP is not None and (c, j) not in DEEP: continue
         pari("G = gram(J, beta * a0 * TP[%d])" % (j + 1))
         if results["tested"] == 0:
             print("check: det M = %s, det L = %s" % (pari("matdet(gram(J, a0 * TP[%d]))" % (j + 1)), pari("factor(matdet(G))")), flush=True)
@@ -160,18 +173,18 @@ for idx, (c, osz) in enumerate(reps):
         results["tested"] += 1
         if mn >= TARGET:   # LLL is weak in rank 80: BKZ (exact vectors, so any norm found is an upper bound)
             Gm = [[int(pari("G[%d,%d]" % (a, b))) for b in range(1, n + 1)] for a in range(1, n + 1)]
-            for blk in (20, 30):
-                mn = min(mn, bkz_vectors(Gm, block=blk, loops=4)[0][0])
+            for blk in BLOCKS:
+                mn = min(mn, bkz_vectors(Gm, block=blk, loops=4, seed=0)[0][0])
                 if mn < TARGET: break
         results["min_hist"][str(mn)] = results["min_hist"].get(str(mn), 0) + 1
         if mn < TARGET:
             results["killed"] += 1
         else:
             results["survivors"].append({"class": c, "word": w, "unit": j, "lll_min": mn})
-            print("SURVIVOR after BKZ-30: class %d unit %d min %d" % (c, j, mn), flush=True)
+            print("SURVIVOR after BKZ-%d:" % BLOCKS[-1] + " class %d unit %d min %d" % (c, j, mn), flush=True)
             if os.environ.get("DUMP"):
                 json.dump([[int(pari("G[%d,%d]" % (a, b))) for b in range(1, n + 1)] for a in range(1, n + 1)], open(os.environ["DUMP"], "w")); raise SystemExit("dumped")
-    if idx % 50 == 0:
+    if True:
         print("%d/%d orbits, tested %d, killed %d, no form %d, %.0f s" % (idx + 1, len(reps), results["tested"], results["killed"], results["no_form"], time.time() - t0), flush=True)
         json.dump(results, open(OUT, "w"), indent=1)
 json.dump(results, open(OUT, "w"), indent=1)

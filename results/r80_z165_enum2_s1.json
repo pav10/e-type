@@ -1,0 +1,229 @@
+{
+ "m": 165,
+ "h": 92620,
+ "p0": 331,
+ "orbits": 1356,
+ "a0_per_class": 4,
+ "target": 20,
+ "tested": 64,
+ "killed": 45,
+ "no_form": 17,
+ "survivors": [
+  {
+   "class": 4,
+   "word": [
+    0,
+    1,
+    2,
+    52
+   ],
+   "unit": 1,
+   "lll_min": 20
+  },
+  {
+   "class": 10,
+   "word": [
+    0,
+    1,
+    51,
+    74
+   ],
+   "unit": 1,
+   "lll_min": 20
+  },
+  {
+   "class": 10,
+   "word": [
+    0,
+    1,
+    51,
+    74
+   ],
+   "unit": 3,
+   "lll_min": 20
+  },
+  {
+   "class": 22,
+   "word": [
+    0,
+    12,
+    20,
+    55
+   ],
+   "unit": 0,
+   "lll_min": 20
+  },
+  {
+   "class": 22,
+   "word": [
+    0,
+    12,
+    20,
+    55
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 22,
+   "word": [
+    0,
+    12,
+    20,
+    55
+   ],
+   "unit": 3,
+   "lll_min": 20
+  },
+  {
+   "class": 28,
+   "word": [
+    0,
+    20,
+    20,
+    61
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 40,
+   "word": [
+    0,
+    8,
+    34,
+    77
+   ],
+   "unit": 1,
+   "lll_min": 20
+  },
+  {
+   "class": 40,
+   "word": [
+    0,
+    8,
+    34,
+    77
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 46,
+   "word": [
+    0,
+    5,
+    59,
+    73
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 52,
+   "word": [
+    1,
+    21,
+    28,
+    64
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 58,
+   "word": [
+    1,
+    9,
+    36,
+    38
+   ],
+   "unit": 1,
+   "lll_min": 20
+  },
+  {
+   "class": 58,
+   "word": [
+    1,
+    9,
+    36,
+    38
+   ],
+   "unit": 3,
+   "lll_min": 20
+  },
+  {
+   "class": 64,
+   "word": [
+    1,
+    15,
+    15,
+    48
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 70,
+   "word": [
+    3,
+    29,
+    38,
+    60
+   ],
+   "unit": 3,
+   "lll_min": 20
+  },
+  {
+   "class": 82,
+   "word": [
+    0,
+    19,
+    31,
+    56
+   ],
+   "unit": 1,
+   "lll_min": 20
+  },
+  {
+   "class": 88,
+   "word": [
+    2,
+    11,
+    22,
+    74
+   ],
+   "unit": 2,
+   "lll_min": 20
+  },
+  {
+   "class": 88,
+   "word": [
+    2,
+    11,
+    22,
+    74
+   ],
+   "unit": 3,
+   "lll_min": 20
+  },
+  {
+   "class": 98,
+   "word": [
+    0,
+    12,
+    20,
+    57
+   ],
+   "unit": 3,
+   "lll_min": 20
+  }
+ ],
+ "min_hist": {
+  "18": 29,
+  "20": 19,
+  "16": 15,
+  "14": 1
+ },
+ "notes": "GRH-conditional Cl(K); one class per Galois orbit; all a0 (TP units mod N(U_K))"
+}
