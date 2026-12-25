@@ -1317,3 +1317,17 @@ p = 2: none in 44–92; rank 96 keeps unimodular min 10 and 2-modular min 14. p 
 Every rank from 56 up has targets within 2 % of √n, so the map does not open a cheaper rank; the order is that of
 √n / (best known γ). Rank 72 was first and is closed (§8.31); **rank 92 is next**. No best-known γ on file for
 ranks 46, 50, 52, 58–62, 66–70, 74–78, 82, 88, 90, 94–98. Odd ranks, composite levels, odd lattices not treated.
+
+### 8.33 Rank 92: targets and automorphism types (26 Dec 2026)
+
+`scripts/aut_types.py n` (generalises aut_types72.py; reproduces results/aut_types72.md byte for byte at n = 72);
+results/aut_types92.md. 865 rank-92 targets at p = 5, 7, 11, 13 (56, 77, 213, 519; none at p = 2, 3); 15 unique theta
+series, all at p = 5. Lemma D strengthened to odd residue degree (checked on rank-2 ℤ[ζ₃]-lattices).
+
+- No prime 17, 19, 29–43 or 53–89 is possible for any target. q = 11, 13, 23 only with Hermitian rank ≥ 4.
+- **q = 47 survives only as 47-(2,0)-0 and only for the targets with det p⁴⁶, p ∈ {5, 11, 13}** (47 targets; excluded
+  at p = 7). The cheapest target (7; 18; 14, 46) admits no automorphism of order 47.
+  The rank-2 ℤ[ζ₄₇] genera have masses 10^35.7 (p = 5), 10^43.6 (11), 10^45.3 (13): not enumerable.
+  A search on this route must impose a group such as PSL₂(47) or 47:23.
+- No target is an ideal lattice over ℚ(ζ_m), φ(m) = 92 (proved).
+For q ≤ 13 and 23-(4,4)-4 the lists are necessary conditions only.
