@@ -346,47 +346,44 @@ For each prime q ≥ 11 and each n_q: the targets admitting the type and the tes
 
 A target L is a Hermitian ℤ[ζ_m]-lattice of rank r = 80/φ(m) iff it has an automorphism σ of order m (or 2m, m odd) with minimal polynomial Φ_m.  Fields (conductor m): φ(m) = 40: 41, 55, 75, 88, 100, 132 (rank 2); φ(m) = 80: 123, 164, 165, 176, 200, 220, 264, 300 (rank 1, ideal lattices).  Necessary: (a) some integral theta series of the family is ≡ 0 mod lcm(2, m) (T0); (b) every odd prime q | m has a surviving fixed-point-free type q-(80/(q−1), 0)-0 (σ^(m/q) acts without fixed points); (c) for p ∤ m the pattern condition (Lemmas C, D, P) on L^#/L ≅ ⊕ (O/𝔭)^(a_𝔭) of order p^k.
 
-| m | φ(m) | rank | pass T0 | + (b) | p ∤ m: pattern survivors | p ∣ m: survivors of (a), (b) |
-|---|---|---|---|---|---|---|
-| 41 | 40 | 2 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 55 | 40 | 2 | 2 | 2 | – | (5; 40; 20, 20), (5; 40; 22, 22) |
-| 75 | 40 | 2 | 6 | 6 | – | (5; 28; 16, 26), (5; 32; 18, 24), (5; 36; 20, 20), (5; 36; 20, 22), (5; 40; 20, 20), (5; 40; 22, 22) |
-| 88 | 40 | 2 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 100 | 40 | 2 | 9 | 9 | – | (5; 28; 16, 26), (5; 32; 18, 24), (5; 34; 18, 24), (5; 36; 20, 20), (5; 36; 20, 22), (5; 38; 20, 20), (5; 38; 20, 22), (5; 40; 20, 20), (5; 40; 22, 22) |
-| 123 | 80 | 1 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 132 | 40 | 2 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 164 | 80 | 1 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 165 | 80 | 1 | 2 | 2 | – | (5; 40; 20, 20), (5; 40; 22, 22) |
-| 176 | 80 | 1 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 200 | 80 | 1 | 6 | 6 | – | (5; 28; 16, 26), (5; 32; 18, 24), (5; 36; 20, 20), (5; 36; 20, 22), (5; 40; 20, 20), (5; 40; 22, 22) |
-| 220 | 80 | 1 | 2 | 2 | – | (5; 40; 20, 20), (5; 40; 22, 22) |
-| 264 | 80 | 1 | 2 | 2 | (5; 40; 20, 20), (5; 40; 22, 22) | – |
-| 300 | 80 | 1 | 6 | 6 | – | (5; 28; 16, 26), (5; 32; 18, 24), (5; 36; 20, 20), (5; 36; 20, 22), (5; 40; 20, 20), (5; 40; 22, 22) |
+| m | φ(m) | rank | std_mass(m, r) | pass T0 | + (b) | p ∤ m: pattern survivors (by level) | p ∣ m: survivors of (a), (b) (by level) | (5; 40; 20, 20)? |
+|---|---|---|---|---|---|---|---|---|
+| 41 | 40 | 2 | 10^14.51 | 2 | 2 | p = 5: 2 | – | unramified |
+| 55 | 40 | 2 | 10^10.88 | 2 | 2 | – | p = 5: 2 | 5 ramified |
+| 75 | 40 | 2 | 10^10.81 | 6 | 6 | – | p = 5: 6 | 5 ramified |
+| 88 | 40 | 2 | 10^14.05 | 2 | 2 | p = 5: 2 | – | unramified |
+| 100 | 40 | 2 | 10^13.56 | 9 | 9 | – | p = 5: 9 | 5 ramified |
+| 123 | 80 | 1 | 10^4.53 | 2 | 2 | p = 5: 2 | – | unramified |
+| 132 | 40 | 2 | 10^11.31 | 2 | 2 | p = 5: 2 | – | unramified |
+| 164 | 80 | 1 | 10^5.70 | 2 | 2 | p = 5: 2 | – | unramified |
+| 165 | 80 | 1 | 10^2.45 | 2 | 2 | – | p = 5: 2 | 5 ramified |
+| 176 | 80 | 1 | 10^5.22 | 2 | 2 | p = 5: 2 | – | unramified |
+| 200 | 80 | 1 | 10^4.87 | 6 | 6 | – | p = 5: 6 | 5 ramified |
+| 220 | 80 | 1 | 10^3.59 | 2 | 2 | – | p = 5: 2 | 5 ramified |
+| 264 | 80 | 1 | 10^3.85 | 2 | 2 | p = 5: 2 | – | unramified |
+| 300 | 80 | 1 | 10^3.64 | 6 | 6 | – | p = 5: 6 | 5 ramified |
 
 ### Masses, p ∤ m
 
 Mass of the genus (one genus per pattern (a_𝔭)) = standard mass × local factor at p (Gaussian binomials for split pairs, unitary analogues for primes inert over K⁺); the standard mass 2^(1 − r φ(m)/2) Π_(j ≤ r) |L_(K⁺)(1 − j, χ^j)| uses exact L-values (scripts/aut_types.py; checked on complete genera).  For m = q prime the genus is the one of symplectic type at 𝔓 (s = 0).  Number of classes ≥ mass·lcm(2, m) (Aut ⊇ μ_lcm(2,m)): an estimate, marked ≈.
 
+Rows for (5; 40; 20, 20) and the cheapest target of each level only (all rows: results/r80_aut_types.json).
+
 | target | m | rank | p in ℚ(ζ_m) | patterns | standard mass | mass (smallest pattern) | mass (all patterns) | classes ≳ |
 |---|---|---|---|---|---|---|---|---|
 | (5; 40; 20, 20) | 41 | 2 | f = 20, 2 inert over K⁺ (norm 5^10) | (0, 2); (1, 1); (2, 0) | 10^14.51 | 10^14.51 | 10^28.49 | 10^16.4 |
-| (5; 40; 22, 22) | 41 | 2 | f = 20, 2 inert over K⁺ (norm 5^10) | (0, 2); (1, 1); (2, 0) | 10^14.51 | 10^14.51 | 10^28.49 | 10^16.4 |
 | (5; 40; 20, 20) | 88 | 2 | f = 10, 2 conjugate pair(s) | (0, 2); (1, 1); (2, 0) | 10^14.05 | 10^14.05 | 10^28.03 | 10^16.0 |
-| (5; 40; 22, 22) | 88 | 2 | f = 10, 2 conjugate pair(s) | (0, 2); (1, 1); (2, 0) | 10^14.05 | 10^14.05 | 10^28.03 | 10^16.0 |
 | (5; 40; 20, 20) | 123 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^4.53 | 10^4.53 | 10^4.84 | 10^6.9 |
-| (5; 40; 22, 22) | 123 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^4.53 | 10^4.53 | 10^4.84 | 10^6.9 |
 | (5; 40; 20, 20) | 132 | 2 | f = 10, 2 conjugate pair(s) | (0, 2); (1, 1); (2, 0) | 10^11.31 | 10^11.31 | 10^25.29 | 10^13.4 |
-| (5; 40; 22, 22) | 132 | 2 | f = 10, 2 conjugate pair(s) | (0, 2); (1, 1); (2, 0) | 10^11.31 | 10^11.31 | 10^25.29 | 10^13.4 |
 | (5; 40; 20, 20) | 164 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^5.70 | 10^5.70 | 10^6.00 | 10^7.9 |
-| (5; 40; 22, 22) | 164 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^5.70 | 10^5.70 | 10^6.00 | 10^7.9 |
 | (5; 40; 20, 20) | 176 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^5.22 | 10^5.22 | 10^5.52 | 10^7.5 |
-| (5; 40; 22, 22) | 176 | 1 | f = 20, 2 conjugate pair(s) | (0, 1); (1, 0) | 10^5.22 | 10^5.22 | 10^5.52 | 10^7.5 |
 | (5; 40; 20, 20) | 264 | 1 | f = 10, 4 conjugate pair(s) | (0, 0, 1, 1); (0, 1, 0, 1); (0, 1, 1, 0); (1, 0, 0, 1); (1, 0, 1, 0); (1, 1, 0, 0) | 10^3.85 | 10^3.85 | 10^4.63 | 10^6.3 |
-| (5; 40; 22, 22) | 264 | 1 | f = 10, 4 conjugate pair(s) | (0, 0, 1, 1); (0, 1, 0, 1); (0, 1, 1, 0); (1, 0, 0, 1); (1, 0, 1, 0); (1, 1, 0, 0) | 10^3.85 | 10^3.85 | 10^4.63 | 10^6.3 |
 
 ### p ∣ m (p ramified in ℚ(ζ_m))
 
 p = (𝔓₁⋯𝔓_g)^e in ℚ(ζ_m) (residue degree f).  K/K⁺ is unramified at every finite prime (m is not a prime power), so Lemma P applies with right-hand side 0 at the primes over p fixed by conjugation.  **Rank 1:** L^#/L ≅ O/𝔞 with 𝔞 = 𝔞̄ ∣ (p) (pL* ⊆ L), N𝔞 = p^k; 𝔞 = Π 𝔓_i^(c_i), 0 ≤ c_i ≤ e.  When 𝔞 = 𝔠𝔠̄ (always for conjugate pairs, and for fixed primes with even c_i) the map L ↦ 𝔠⁻¹L is a bijection onto the even unimodular ideal lattices (b even because K/K⁺ is unramified at 2), so the genus has mass std_mass(m, 1) and exactly std_mass(m, 1)·|μ_K| = (number of) Hermitian classes (the unitary group of a rank-1 lattice is μ_K).  For the 5-modular target (k = 40, p = 5) the pattern c_i = e/2 is 𝔞 = (√5) and L = (J, b_(βa₀)) with M = (J, b_(a₀)) even unimodular and β = 2 − ζ₅ − ζ₅⁻¹ totally positive (as at rank 72, results/aut_types72.md).  **Rank 2:** only the √5-modular genus (L^# = (√5)⁻¹L, equivalent to the unimodular genus by scaling with β) is evaluated; other local types at 𝔓 | 5 are not.
+
+Rows for the p = 5 targets, (5; 40; 20, 20) and the cheapest target of each level (p ∣ m occurs only for p = 5, 11); all rows in results/r80_aut_types.json.
 
 | target | m | rank | p = (𝔓₁…𝔓_g)^e | f | 𝔓 fixed by conj. | patterns (c_i) (rank 1) | mass of each genus | Hermitian classes per genus |
 |---|---|---|---|---|---|---|---|---|
@@ -432,6 +429,38 @@ Surviving prime orders: 2, 3, 5, 7, 11, 13, 41.  Types with q ≥ 7: 7-(10,20)-1
 
 Hermitian structures of rank ≤ 2 for this target: m = 41 (rank 2, unramified); m = 55 (rank 2, 5 ramified); m = 75 (rank 2, 5 ramified); m = 88 (rank 2, unramified); m = 100 (rank 2, 5 ramified); m = 123 (rank 1, unramified); m = 132 (rank 2, unramified); m = 164 (rank 1, unramified); m = 165 (rank 1, 5 ramified); m = 176 (rank 1, unramified); m = 200 (rank 1, 5 ramified); m = 220 (rank 1, 5 ramified); m = 264 (rank 1, unramified); m = 300 (rank 1, 5 ramified).
 
+| m | rank | 5 in ℚ(ζ_m) | genera (patterns) | mass of each genus | status |
+|---|---|---|---|---|---|
+| 41 | 2 | unramified | 3 | 10^14.51, 10^28.49, 10^14.51 | not enumerable |
+| 55 | 2 | ramified | √5-modular genus (other local types not computed) | 10^10.88 | not enumerable |
+| 75 | 2 | ramified | √5-modular genus (other local types not computed) | 10^10.81 | not enumerable |
+| 88 | 2 | unramified | 3 | 10^14.05, 10^28.03, 10^14.05 | not enumerable |
+| 100 | 2 | ramified | √5-modular genus (other local types not computed) | 10^13.56 | not enumerable |
+| 123 | 1 | unramified | 2 | 10^4.53, 10^4.53 | not enumerable |
+| 132 | 2 | unramified | 3 | 10^11.31, 10^25.29, 10^11.31 | not enumerable |
+| 164 | 1 | unramified | 2 | 10^5.70, 10^5.70 | not enumerable |
+| 165 | 1 | ramified | 1 (𝔞 = (√5) forced) | 842/3 ≈ 281 | mass < 10^4: 92620 Hermitian classes per genus if non-empty; needs Cl(ℚ(ζ_m)) |
+| 176 | 1 | unramified | 2 | 10^5.22, 10^5.22 | not enumerable |
+| 200 | 1 | ramified | 1 (𝔞 = (√5) forced) | 2981561/40 ≈ 74539 | mass ≥ 10^4 |
+| 220 | 1 | ramified | 5 (c = [[0, 4], [1, 3], [2, 2], [3, 1], [4, 0]]) | 42811/11 ≈ 3892 | mass < 10^4: 856220 Hermitian classes per genus if non-empty; needs Cl(ℚ(ζ_m)) |
+| 264 | 1 | unramified | 6 | 10^3.85, 10^3.85, 10^3.85, 10^3.85, 10^3.85, 10^3.85 | enumerable by mass (< 10^4), needs Cl(ℚ(ζ_m)) |
+| 300 | 1 | ramified | 1 (𝔞 = (√5) forced) | 261481/60 ≈ 4358 | mass < 10^4: 1307405 Hermitian classes per genus if non-empty; needs Cl(ℚ(ζ_m)) |
+
+## Summary
+
+* 10 targets (p = 5: 10; k ≤ 40).
+* **Primes q ≥ 11 that can divide |Aut L| for some target: 11, 13, 41.  No prime 19 ≤ q ≤ 79 other than 41 is possible for any target (proof).**
+* **q = 41 survives only as 41-(2,0)-0 and only for the two targets (5; 40; 20, 20) and (5; 40; 22, 22)** (rank 2 over ℤ[ζ₄₁], f = ord₄₁(5) = 20, two primes of K⁺ over 5, both inert in K/K⁺; Lemma C gives k = 20(a₁ + a₂), Lemma D a₁ + a₂ even; T0 passes, and 41 | gcd of the theta coefficients of (5; 40; 22, 22)).  41-(1,40) is excluded by Hermite for every target.  Excluded at p ≠ 5 by C/D.  Genus masses (three patterns (2,0), (1,1), (0,2)): standard mass 10^14.51, total 10^28.49 — not enumerable.
+* **q = 17 survives only as 17-(5,0)-0 (fixed-point-free, Hermitian rank 5 over ℤ[ζ₁₇]) and only at level p = 17 = q (0 of the p = 17 targets); every 17-(n_q, n₁) with n₁ > 0 is excluded by Hermite, and 17-(5,0)-0 at p ≠ 17 by parity (B).**  q = 11: 11-(7,10)-s (3 targets) and 11-(8,0)-0 (2 targets, Hermitian rank 8).  q = 13: only 13-(6,8)-s (10 targets).
+* (5; 40; 20, 20): prime orders 2, 3, 5, 7, 11, 13, 41; types with q ≥ 7: 7-(10,20), 7-(11,14), 7-(12,8), 11-(8,0), 13-(6,8), 41-(2,0).  Hermitian structures of rank ≤ 2: rank 2 over ℚ(ζ_m), m = 41, 55, 75, 88, 100, 132 (masses ≥ 10^10.8, not enumerable) and ideal lattices over ℚ(ζ_m), m = 123, 164, 165, 176, 200, 220, 264, 300.  Among the ideal-lattice genera, m = 165 (𝔞 = (√5) forced; mass 842/3, 92620 Hermitian classes), 220, 264 and 300 have mass < 10^4; they are not enumerated here (class group of a degree-80 field needed).
+* Ideal lattices are not special to the cheapest target: every rank-1 genus has mass h⁻(m)/|μ_K| (281 to 5.1·10^5), so any target passing T0 mod lcm(2, m), (b) and the pattern condition has such a genus (counts in the table of §5).
+
 ## Data for the summary
 
-* enumerable genera (mass < 10^4) among the p ∤ m structures: (5; 40; 20, 20) m = 264 mass 42625/6; (5; 40; 22, 22) m = 264 mass 42625/6.
+* Genera of Hermitian rank ≤ 2 with mass < 10^4 (all of rank 1, i.e. ideal lattices; the mass of a rank-1 genus is std_mass(m, 1) = h⁻(m)/|μ_K| whatever the target, for every admissible pattern; * = p ramified, 𝔞 = 𝔠𝔠̄ patterns, genus assumed non-empty):
+  * m = 165: mass 842/3 ≈ 281 per genus, 92620 Hermitian classes per genus; 2 targets: (5; 40; 20, 20)*, (5; 40; 22, 22)*
+  * m = 220: mass 42811/11 ≈ 3892 per genus, 856220 Hermitian classes per genus; 2 targets: (5; 40; 20, 20)*, (5; 40; 22, 22)*
+  * m = 264: mass 42625/6 ≈ 7104 per genus, 1875500 Hermitian classes per genus; 2 targets: (5; 40; 20, 20), (5; 40; 22, 22)
+  * m = 300: mass 261481/60 ≈ 4358 per genus, 1307405 Hermitian classes per genus; 6 targets: (5; 28; 16, 26)*, (5; 32; 18, 24)*, (5; 36; 20, 20)*, (5; 36; 20, 22)*, (5; 40; 20, 20)*, (5; 40; 22, 22)*
+* Rank 2 (φ(m) = 40): smallest mass of any genus over all targets: 10^11.31.
+* Rank 1 (ideal lattices): mass·|μ_K| is the exact number of Hermitian classes in the genus (= h⁻(m) here); up to ℤ-isometry roughly a factor φ(m) = 80 fewer (Galois action).  Enumerating them needs the class group of ℚ(ζ_m) (degree 80), which was not attempted.

@@ -188,8 +188,10 @@ def main():
       "fixed-point-free type q-(80/(q−1), 0)-0 (σ^(m/q) acts without fixed points); (c) for p ∤ m the pattern condition (Lemmas C, D, P) "
       "on L^#/L ≅ ⊕ (O/𝔭)^(a_𝔭) of order p^k." % (", ".join(str(m) for m in ms if int(pari.eulerphi(m)) == 40),
                                                        ", ".join(str(m) for m in ms if int(pari.eulerphi(m)) == 80))); P("")
-    P("| m | φ(m) | rank | pass T0 | + (b) | p ∤ m: pattern survivors | p ∣ m: survivors of (a), (b) |"); P("|---|---|---|---|---|---|---|")
+    P("| m | φ(m) | rank | std_mass(m, r) | pass T0 | + (b) | p ∤ m: pattern survivors (by level) | p ∣ m: survivors of (a), (b) (by level) | (5; 40; 20, 20)? |"); P("|---|---|---|---|---|---|---|---|---|")
     herm = {}
+    bylev = lambda ts: ", ".join("p = %d: %d" % (p, sum(1 for t in ts if t.p == p)) for p in sorted(set(t.p for t in ts))) or "–"
+    focus = set(t.short for t in short[:len([p for p in levels if nper[p]])]) | {"(5; 40; 20, 20)"}
     for m in ms:
         rk = N // int(pari.eulerphi(m)); M = m * (2 if m % 2 else 1)
         passT = [t for t in targets if fam_solvable(t.fam, M)]
@@ -204,8 +206,9 @@ def main():
             else:
                 ram.append(t)
         herm[m] = (rk, passT, passF, unram, ram)
-        P("| %d | %d | %d | %d | %d | %s | %s |" % (m, int(pari.eulerphi(m)), rk, len(passT), len(passF),
-          ", ".join(t.short for t, _ in unram) or "–", ", ".join(t.short for t in ram) or "–"))
+        in5 = "unramified" if any(t.short == "(5; 40; 20, 20)" for t, _ in unram) else "5 ramified" if any(t.short == "(5; 40; 20, 20)" for t in ram) else "no"
+        P("| %d | %d | %d | 10^%.2f | %d | %d | %s | %s | %s |" % (m, int(pari.eulerphi(m)), rk, l10(std_mass(m, rk)), len(passT), len(passF),
+          bylev([t for t, _ in unram]), bylev(ram), in5))
     P("")
     # masses for the unramified survivors
     P("### Masses, p ∤ m"); P("")
@@ -213,6 +216,7 @@ def main():
       "analogues for primes inert over K⁺); the standard mass 2^(1 − r φ(m)/2) Π_(j ≤ r) |L_(K⁺)(1 − j, χ^j)| uses exact L-values "
       "(scripts/aut_types.py; checked on complete genera).  For m = q prime the genus is the one of symplectic type at 𝔓 (s = 0).  "
       "Number of classes ≥ mass·lcm(2, m) (Aut ⊇ μ_lcm(2,m)): an estimate, marked ≈."); P("")
+    P("Rows for (5; 40; 20, 20) and the cheapest target of each level only (all rows: results/r80_aut_types.json)."); P("")
     P("| target | m | rank | p in ℚ(ζ_m) | patterns | standard mass | mass (smallest pattern) | mass (all patterns) | classes ≳ |"); P("|---|---|---|---|---|---|---|---|---|")
     small = []
     mass_rows = {}
@@ -225,7 +229,7 @@ def main():
             mass_rows[(t.short, m)] = (sm, pats, tot)
             est = l10(mn) + math.log10(m * (2 if m % 2 else 1))
             if l10(mn) < 4: small.append((t.short, m, mn))
-            P("| %s | %d | %d | f = %d, %s | %s | 10^%.2f | 10^%.2f | 10^%.2f | 10^%.1f |" % (t.short, m, rk, f,
+            if t.short in focus: P("| %s | %d | %d | f = %d, %s | %s | 10^%.2f | 10^%.2f | 10^%.2f | 10^%.1f |" % (t.short, m, rk, f,
               "%d inert over K⁺ (norm %d^%d)" % (g, t.p, f // 2) if sc else "%d conjugate pair(s)" % g,
               "; ".join(str(x[0]) for x in pats[:6]) + (" …(%d)" % len(pats) if len(pats) > 6 else ""), l10(sm), l10(mn), l10(tot), est))
     P("")
@@ -250,6 +254,7 @@ def main():
           "with M = (J, b_(a₀)) even unimodular and β = 2 − ζ₅ − ζ₅⁻¹ totally positive (as at rank 72, results/aut_types72.md).  "
           "**Rank 2:** only the √5-modular genus (L^# = (√5)⁻¹L, equivalent to the unimodular genus by scaling with β) is evaluated; "
           "other local types at 𝔓 | 5 are not."); P("")
+        P("Rows for the p = 5 targets, (5; 40; 20, 20) and the cheapest target of each level (p ∣ m occurs only for p = 5, 11); all rows in results/r80_aut_types.json."); P("")
         P("| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | 𝔓 fixed by conj. | patterns (c_i) (rank 1) | mass of each genus | Hermitian classes per genus |"); P("|---|---|---|---|---|---|---|---|---|")
         for t, m, rk, m1, e, f, g, sc in ramrows:
             sm = std_mass(m, rk); w = m * (2 if m % 2 else 1)
@@ -266,13 +271,13 @@ def main():
                 pat_s = "; ".join(str(c) for c in pats) or "none"
                 forced = (len(pats) == 1 and all(2 * x == e for x in pats[0]))
                 ram_mass[(t.short, m)] = dict(rank=1, patterns=[list(c) for c in pats], mass=str(sm), classes=str(sm * w), sqrt5_forced=forced)
-                P("| %s | %d | 1 | g = %d, e = %d | %d | %s | %s%s | %s ≈ 10^%.2f%s | %s |" % (t.short, m, g, e, f, "yes" if sc else "no", pat_s,
+                if t.short in focus or t.p == 5: P("| %s | %d | 1 | g = %d, e = %d | %d | %s | %s%s | %s ≈ 10^%.2f%s | %s |" % (t.short, m, g, e, f, "yes" if sc else "no", pat_s,
                   " (forced: 𝔞 = (√5))" if forced else "", sm, l10(sm), "" if allcc else " (𝔠𝔠̄ patterns only)", sm * w))
             else:
                 ok5 = (t.p == 5 and 2 * t.k == rk * int(pari.eulerphi(m)))
                 ram_mass[(t.short, m)] = dict(rank=2, sqrt5_genus=ok5, mass=str(sm) if ok5 else None)
-                P("| %s | %d | 2 | g = %d, e = %d | %d | %s | – | %s | – |" % (t.short, m, g, e, f, "yes" if sc else "no",
-                  "√5-modular genus: 10^%.2f; other local types not computed" % l10(sm) if ok5 else "√5-modular genus impossible (k ≠ 40); not computed"))
+                if t.short in focus or t.p == 5: P("| %s | %d | 2 | g = %d, e = %d | %d | %s | – | %s | – |" % (t.short, m, g, e, f, "yes" if sc else "no",
+                  "√5-modular genus: 10^%.2f; other local types not computed" % l10(sm) if ok5 else ("√5-modular genus impossible (k ≠ 40); not computed" if t.p == 5 else "local factor at the ramified prime not computed")))
     P("")
     # principal family of the 5-modular ideal lattices (scripts/r80_ideal.py)
     idp = os.path.join(HERE, "..", "results", "r80_ideal.json")
@@ -300,11 +305,57 @@ def main():
         "m = %d (rank %d, %s)" % (m, herm[m][0], "unramified" if any(t is t5 for t, _ in herm[m][3]) else "5 ramified")
         for m in ms if any(t is t5 for t, _ in herm[m][3]) or any(t is t5 for t in herm[m][4])) or "none"))
     P("")
+    P("| m | rank | 5 in ℚ(ζ_m) | genera (patterns) | mass of each genus | status |"); P("|---|---|---|---|---|---|")
+    for m in ms:
+        key = ("(5; 40; 20, 20)", m)
+        if key in mass_rows:
+            sm, pats, tot = mass_rows[key]
+            P("| %d | %d | unramified | %d | %s | %s |" % (m, herm[m][0], len(pats), ", ".join("10^%.2f" % l10(sm * Fr(l)) for _, l in pats),
+              "enumerable by mass (< 10^4), needs Cl(ℚ(ζ_m))" if l10(sm * min(Fr(l) for _, l in pats)) < 4 else "not enumerable"))
+        elif key in ram_mass:
+            v = ram_mass[key]
+            if v["rank"] == 1:
+                P("| %d | 1 | ramified | %d %s | %s ≈ %.0f | %s |" % (m, len(v["patterns"]), "(𝔞 = (√5) forced)" if v["sqrt5_forced"] else "(c = %s)" % v["patterns"],
+                  v["mass"], float(Fr(v["mass"])), "mass < 10^4: %s Hermitian classes per genus if non-empty; needs Cl(ℚ(ζ_m))" % v["classes"] if l10(Fr(v["mass"])) < 4 else "mass ≥ 10^4"))
+            else:
+                P("| %d | 2 | ramified | √5-modular genus (other local types not computed) | 10^%.2f | not enumerable |" % (m, l10(Fr(v["mass"]))))
+    P("")
+    # ------------------------------------------------------------ summary
+    P("## Summary"); P("")
+    q17 = big[(17, 5)]; q41 = big[(41, 2)]
+    assert all(t.p == 17 for t, _ in q17) and all((t.p, t.k) == (5, 40) for t, _ in q41)
+    assert not any(big[(17, nq)] for nq in range(1, 5)) and not big[(41, 1)]
+    assert set(surv_q) <= {11, 13, 17, 41}
+    P("* %d targets (%s; k ≤ 40)." % (len(targets), ", ".join("p = %d: %d" % kv for kv in sorted(nper.items()))))
+    P("* **Primes q ≥ 11 that can divide |Aut L| for some target: %s.  No prime 19 ≤ q ≤ 79 other than 41 is possible for any target (proof).**" % ", ".join(map(str, surv_q)))
+    P("* **q = 41 survives only as 41-(2,0)-0 and only for the two targets (5; 40; 20, 20) and (5; 40; 22, 22)** (rank 2 over ℤ[ζ₄₁], "
+      "f = ord₄₁(5) = 20, two primes of K⁺ over 5, both inert in K/K⁺; Lemma C gives k = 20(a₁ + a₂), Lemma D a₁ + a₂ even; T0 passes, "
+      "and 41 | gcd of the theta coefficients of (5; 40; 22, 22)).  41-(1,40) is excluded by Hermite for every target.  Excluded at p ≠ 5 by C/D.  "
+      "Genus masses (three patterns (2,0), (1,1), (0,2)): standard mass 10^%.2f, total 10^%.2f — not enumerable." % (
+          l10(std_mass(41, 2)), l10(mass_rows[("(5; 40; 20, 20)", 41)][2])))
+    P("* **q = 17 survives only as 17-(5,0)-0 (fixed-point-free, Hermitian rank 5 over ℤ[ζ₁₇]) and only at level p = 17 = q (%d of the "
+      "p = 17 targets); every 17-(n_q, n₁) with n₁ > 0 is excluded by Hermite, and 17-(5,0)-0 at p ≠ 17 by parity (B).**  "
+      "q = 11: 11-(7,10)-s (%d targets) and 11-(8,0)-0 (%d targets, Hermitian rank 8).  q = 13: only 13-(6,8)-s (%d targets)." % (
+          len(q17), len(big[(11, 7)]), len(big[(11, 8)]), len(big[(13, 6)])))
+    t5sv = sorted(set((q, nq, n1) for (q, nq, n1, s) in t5.sv if q >= 7))
+    P("* (5; 40; 20, 20): prime orders 2, 3, 5, 7, 11, 13, 41; types with q ≥ 7: %s.  Hermitian structures of rank ≤ 2: rank 2 over "
+      "ℚ(ζ_m), m = 41, 55, 75, 88, 100, 132 (masses ≥ 10^10.8, not enumerable) and ideal lattices over ℚ(ζ_m), m = 123, 164, 165, 176, "
+      "200, 220, 264, 300.  Among the ideal-lattice genera, m = 165 (𝔞 = (√5) forced; mass 842/3, 92620 Hermitian classes), 220, 264 "
+      "and 300 have mass < 10^4; they are not enumerated here (class group of a degree-80 field needed)." % ", ".join("%d-(%d,%d)" % x for x in t5sv))
+    P("* Ideal lattices are not special to the cheapest target: every rank-1 genus has mass h⁻(m)/|μ_K| (281 to 5.1·10^5), so any target "
+      "passing T0 mod lcm(2, m), (b) and the pattern condition has such a genus (counts in the table of §5).")
+    P("")
     P("## Data for the summary"); P("")
-    P("* genera of Hermitian rank ≤ 2 with mass < 10^4, p ∤ m: %s." % ("; ".join("%s m = %d: mass %s per pattern" % x for x in small) or "none"))
-    rsmall = [(k, v) for k, v in ram_mass.items() if v.get("mass") and l10(Fr(v["mass"])) < 4]
-    P("* the same, p ∣ m (rank 1, 𝔞 = 𝔠𝔠̄, if the genus is non-empty): %s." % ("; ".join("%s m = %d: mass %s, %s Hermitian classes per genus%s" % (
-        k[0], k[1], v["mass"], v["classes"], " (𝔞 = (√5) forced)" if v.get("sqrt5_forced") else "") for k, v in rsmall) or "none"))
+    sm_by_m = {}
+    for (ts, m, mn) in small: sm_by_m.setdefault(m, [str(mn), []])[1].append(ts)
+    for (ts, m), v in ram_mass.items():
+        if v.get("mass") and l10(Fr(v["mass"])) < 4: sm_by_m.setdefault(m, [v["mass"], []])[1].append(ts + "*")
+    P("* Genera of Hermitian rank ≤ 2 with mass < 10^4 (all of rank 1, i.e. ideal lattices; the mass of a rank-1 genus is std_mass(m, 1) "
+      "= h⁻(m)/|μ_K| whatever the target, for every admissible pattern; * = p ramified, 𝔞 = 𝔠𝔠̄ patterns, genus assumed non-empty):")
+    for m, (mv, ts) in sorted(sm_by_m.items()):
+        P("  * m = %d: mass %s ≈ %.0f per genus, %s Hermitian classes per genus; %d targets: %s%s" % (m, mv, float(Fr(mv)), Fr(mv) * m * (2 if m % 2 else 1),
+          len(ts), ", ".join(ts[:12]), " …" if len(ts) > 12 else ""))
+    P("* Rank 2 (φ(m) = 40): smallest mass of any genus with p ∤ m over all targets: 10^%.2f (√5-modular genera with 5 | m: ≥ 10^10.81)." % min(l10(v[0] * min(Fr(l) for _, l in v[1])) for (ts, m), v in mass_rows.items() if int(pari.eulerphi(m)) == 40))
     P("* Rank 1 (ideal lattices): mass·|μ_K| is the exact number of Hermitian classes in the genus (= h⁻(m) here); up to ℤ-isometry roughly "
       "a factor φ(m) = 80 fewer (Galois action).  Enumerating them needs the class group of ℚ(ζ_m) (degree 80), which was not attempted.")
     text = "\n".join(out)
