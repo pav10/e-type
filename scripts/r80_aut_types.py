@@ -1,0 +1,274 @@
+#!/usr/bin/env python3
+"""Automorphism types of prime order of the rank-80 prime-level theta-series targets; writes results/aut_types80.md.
+
+Uses the tests of scripts/aut_types.py (imported, not modified; its n = 72 / 92 outputs are therefore unchanged) with
+Lemma D for odd f switched on, exactly as for n = 92.  Targets: results/theta_targets_map.json, rank 80, p = 5, 7, 11, 13,
+plus the levels p = 17, 19 (and 23 if present) computed for this file by `scripts/theta_targets.py one 80 P fast` and
+stored as results/r80_theta_n80_p{P}.json (fast mode: no kissing ranges; the target list can only be longer).
+
+Questions answered: which primes q can be orders of automorphisms of each target; in particular q = 41 (rank 2 over
+Z[zeta_41]), q = 11, 17; Hermitian structures of rank <= 2 over cyclotomic fields (phi(m) = 40 or 80) and the exact masses
+of their genera (p not dividing m; for p | m the structure is described and the mass is reduced where possible).
+
+Usage: python3 scripts/r80_aut_types.py        (one process; several minutes)
+"""
+import sys, os, math, json, itertools
+from fractions import Fraction as Fr
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import aut_types as at
+from aut_types import (pari, Target, analyse, survivors, primes_for, order, fmt_list, target_family, fam_solvable, fam_row,
+                       std_mass, hminus, Lval, p_patterns, l10, ubin, qbin, compact_types, nq_ranges, table92, why_class,
+                       self_checks, eis_genus_check, MARGIN, TIES, D_ODD)
+
+N = 80
+OUT = os.path.join(HERE, "..", "results", "aut_types80.md")
+MAP_JSON = os.path.join(HERE, "..", "results", "theta_targets_map.json")
+EXTRA = {p: os.path.join(HERE, "..", "results", "r80_theta_n80_p%d.json" % p) for p in (17, 19, 23)}
+FPF_PRIMES = [q for q in primes_for(N) if N % (q - 1) == 0]          # q - 1 | 80
+
+
+def load_targets():
+    d = json.load(open(MAP_JSON))
+    levels = {}
+    only = [int(x) for x in os.environ.get("R80_LEVELS", "5,7,11,13,17,19,23").split(",")]     # testing only
+    for p in (5, 7, 11, 13):
+        if p in only: levels[p] = d["levels"]["%d,%d" % (N, p)]
+    for p, path in EXTRA.items():
+        if os.path.exists(path) and p in only: levels[p] = json.load(open(path))
+    targets = []
+    for p, lev in sorted(levels.items()):
+        assert lev["spaces"] and all(v["full"] for v in lev["spaces"].values()), (p, "space not full")
+        for rec in lev["targets"]:
+            k, m, mp = rec["k"], rec["m"], rec["mp"]
+            fam = target_family(p, N, k, m, mp); T = fam["T"]
+            assert fam["free"] == rec["free"] and T == lev["T"]
+            if fam["A"] is not None:
+                if rec["kiss"] is not None:
+                    assert [fam["A"][m // 2]] * 2 == rec["kiss"] and [fam["B"][mp // 2]] * 2 == rec["kiss_dual"]
+            elif rec.get("cong") is not None:
+                assert [list(fam_row(fam, m // 2)), list(fam_row(fam, T + mp // 2))] == rec["cong"]
+            t = Target("(p; k; m, m') = (%d; %d; %d, %d)" % (p, k, m, mp), N, p, k, m, mp, fam["A"], fam["B"])
+            t.fam = fam; t.rec = rec; t.short = "(%d; %d; %d, %d)" % (p, k, m, mp)
+            t.sv = survivors(t)
+            targets.append(t)
+    return d, levels, targets
+
+
+def reqg(t): return max(t.rec["gamma"], t.rec["gamma_dual"])
+
+
+def ramified_info(mf, p):
+    """p | mf: m1 = prime-to-p part; e, f, g of p in Q(zeta_mf); whether the primes over p are fixed by conjugation"""
+    a = 0; m1 = mf
+    while m1 % p == 0: m1 //= p; a += 1
+    e = (p - 1) * p ** (a - 1)
+    f = order(p, m1) if m1 > 2 else 1
+    g = int(pari.eulerphi(m1)) // f
+    selfconj = m1 <= 2 or any(pow(p, j, m1) == m1 - 1 for j in range(1, f + 1))
+    return m1, e, f, g, selfconj
+
+
+def main():
+    D_ODD[0] = True
+    out = []; P = out.append
+    P("# Types of automorphisms of prime order of the rank-80 prime-level targets"); P("")
+    P("Generated entirely by `python3 scripts/r80_aut_types.py` (one process); do not edit by hand.  The tests are those of "
+      "`scripts/aut_types.py` (imported unchanged), with Lemma D for odd f switched on as for rank 92.  Method: G. Nebe, "
+      "*Automorphisms of extremal unimodular lattices in dimension 72* (arXiv:1409.8473), §3, adapted to p-elementary lattices; lemmas "
+      "and proofs in results/aut_types72.md (A, B, C, E, H, T) and results/aut_types92.md (0, D for odd f, T0 for families, P); nothing "
+      "in them depends on n except the remark m m'/p ≥ n (here 80).  **All exclusions are proofs**; surviving types are only not excluded. "
+      "Estimates of numbers of lattices from masses are marked as such.")
+    P("")
+    # ------------------------------------------------------------ checks
+    P("## Checks"); P("")
+    junk = []
+    self_checks(junk)
+    P("* Lemmas on known lattices (asserted; Lemma D for odd f switched on):"); P("")
+    for line in junk[:3]: P("  " + line)
+    P("")
+    rows = eis_genus_check()
+    P("* Masses (asserted): std_mass(ℤ[ζ₃], rank 2) × local factor at p against the enumerated genus of even quaternary lattices of "
+      "determinant p² with pL* ⊆ L: " + "; ".join("p = %d (%s): %d class(es), mass %s" % r for r in rows) + ".")
+    assert hminus(41) == 121 and std_mass(13, 2) == Fr(1, 312) + Fr(1, 676) and std_mass(7, 4) == Fr(1, 35280) + Fr(1, 57624)
+    assert std_mass(5, 2) == Fr(1, 600) and std_mass(3, 4) == Fr(1, 155520)
+    P("  Also asserted: h⁻(41) = 121 = h(ℚ(ζ₄₁)) (Washington's table), mass(ℤ[ζ₁₃], 2) = 1/312 + 1/676, mass(ℤ[ζ₇], 4) = 1/35280 + 1/57624, "
+      "mass(ℤ[ζ₅], 2) = 1/600, mass(ℤ[ζ₃], 4) = 1/155520 (complete genera, as in the rank-72 script).")
+    P("")
+    MARGIN[0] = 9.0; del TIES[:]
+    d, levels, targets = load_targets()
+    nper = {p: sum(1 for t in targets if t.p == p) for p in sorted(levels)}
+    uniq = [t for t in targets if t.A is not None]
+    for t in uniq:
+        g = 0
+        for x in t.A[1:] + t.B[1:]: g = math.gcd(g, x)
+        t.gcd = g
+        assert all(fam_solvable(t.fam, q) == (g % q == 0) for q in primes_for(N) if q > 2)
+    P("* Theta families: for all %d targets the number of free parameters, the kissing numbers (unique series) and the congruence "
+      "classes of the kissing numbers (families) recomputed here agree with the stored target lists (asserted); for the %d unique "
+      "series the family test T0 agrees with the gcd test for every odd q ≤ 79 (asserted)." % (len(targets), len(uniq)))
+    P("")
+    P("* Hermite tests are floating-point comparisons of logarithms; smallest margin of a failed inequality: %.1e; %d distinct "
+      "comparisons are equalities up to rounding (ranks %s), treated as allowed." % (MARGIN[0], len(set(TIES)),
+      ", ".join(map(str, sorted(set(x[1] for x in TIES)))) or "–"))
+    P("")
+    # ------------------------------------------------------------ 1. targets
+    P("## 1. The rank-80 targets"); P("")
+    P("p = 2, 3: no target (proved in results/theta_targets_map.md).  " +
+      ", ".join("p = %d: %d" % kv for kv in sorted(nper.items())) +
+      " targets with k ≤ 40 (the rescaled duals (80 − k; m', m) have the same automorphism types, Lemma 0).  Levels 17, 19 (23): "
+      "results/r80_theta_n80_p*.json, see results/r80_targets.md.  Required γ ≥ √80 = 8.9443; best known γ in rank 80: 8.0207 "
+      "(Mordell–Weil, Shioda j = 0, p = 41: min 14, det 41^12)."); P("")
+    P("Columns 'q = 5', 'q = 7': the n_q of the surviving types; 'q ≥ 11': all surviving types q-(n_q, n_1)-s; 'fpf': odd primes with a "
+      "surviving fixed-point-free type (q − 1 | 80 forces q ∈ {3, 5, 11, 17, 41}).  q = 2, 3 survive with fixed points for every target."); P("")
+    P("| p | k | m | m' | free | γ(L) | γ(L*) | q = 5: n_q | q = 7: n_q | q ≥ 11: surviving types | fpf |")
+    P("|---|---|---|---|---|---|---|---|---|---|---|")
+    for t in sorted(targets, key=lambda t: (t.p, reqg(t))):
+        r = t.rec
+        fpf = sorted(set(q for (q, nq, n1, s) in t.sv if n1 == 0 and q > 2))
+        P("| %d | %d | %d | %d | %d | %.4f | %.4f | %s | %s | %s | %s |" % (t.p, t.k, t.m, t.mp, r["free"], r["gamma"], r["gamma_dual"],
+          nq_ranges(t.sv, 5) or "–", nq_ranges(t.sv, 7) or "–", compact_types(t.sv, [q for q in primes_for(N) if q >= 11]) or "–",
+          ", ".join(map(str, fpf)) or "–"))
+    P("")
+    # ------------------------------------------------------------ 2. unique theta series
+    P("## 2. Targets with a unique theta series"); P("")
+    P("| target | a_(m/2), a_(m/2+1) | b_(m'/2), b_(m'/2+1) | gcd of all a_j, b_j (j ≥ 1) |"); P("|---|---|---|---|")
+    for t in uniq:
+        P("| %s | %s | %s | %d = %s |" % (t.short, ", ".join(str(x) for x in t.A[t.m // 2:t.m // 2 + 2]), ", ".join(str(x) for x in t.B[t.mp // 2:t.mp // 2 + 2]),
+          t.gcd, str(pari.factor(t.gcd)).replace("Mat", "")))
+    P("")
+    # ------------------------------------------------------------ 3. tables
+    P("## 3. Full tables for a shortlist"); P("")
+    P("The cheapest target of each level, all targets with a unique theta series, and the 5-modular target (5; 40; 20, 20).  For q = 2, 3 "
+      "only the surviving n_q are listed."); P("")
+    short = [min((t for t in targets if t.p == p), key=reqg) for p in sorted(levels) if nper[p]] + uniq
+    seen = set()
+    for t in short:
+        if t.short in seen: continue
+        seen.add(t.short); table92(t, out)
+    # ------------------------------------------------------------ 4. large primes
+    P("## 4. Primes q ≥ 11"); P("")
+    P("For each prime q ≥ 11 and each n_q: the targets admitting the type and the tests excluding it for the others (first failing test "
+      "group)."); P("")
+    P("| q | n_q | n_1 | targets admitting (s) | (p, k)×count | excluded by (number of targets) |"); P("|---|---|---|---|---|---|")
+    big = {}; bigwhy = {}
+    for q in [q for q in primes_for(N) if q >= 11]:
+        ans = [analyse(t, q) for t in targets]
+        for nq in range(1, N // (q - 1) + 1):
+            n1 = N - (q - 1) * nq; adm = []; why = {}
+            for t, an in zip(targets, ans):
+                dd = an[(nq, n1)]
+                if dd["ok"]: adm.append((t, sorted(dd["ok"])))
+                else:
+                    w = why_class(dd["why"]); why[w] = why.get(w, 0) + 1
+            big[(q, nq)] = adm; bigwhy[(q, nq)] = why
+            pk = {}
+            for t, ss in adm: pk[(t.p, t.k)] = pk.get((t.p, t.k), 0) + 1
+            P("| %d | %d | %d | %s | %s | %s |" % (q, nq, n1, "%d (s ∈ {%s})" % (len(adm), ",".join(map(str, sorted(set(x for _, ss in adm for x in ss))))) if adm else "**0**",
+              ", ".join("(%d, %d)×%d" % (a, b, c) for (a, b), c in sorted(pk.items())) or "–", ", ".join("%s: %d" % kv for kv in sorted(why.items())) or "–"))
+    P("")
+    surv_q = sorted(set(q for (q, nq), adm in big.items() if adm))
+    P("**Primes q ≥ 11 surviving for some target:** %s." % (", ".join(map(str, surv_q)) or "none")); P("")
+    for q in (41, 17, 11):
+        lines = []
+        for nq in range(1, N // (q - 1) + 1):
+            adm = big[(q, nq)]
+            if adm:
+                lines.append("%d-(%d,%d): %d targets: %s" % (q, nq, N - (q - 1) * nq, len(adm), ", ".join(t.short + " s∈{%s}" % ",".join(map(str, ss)) for t, ss in adm[:40]) + (" …" if len(adm) > 40 else "")))
+            else:
+                lines.append("%d-(%d,%d): none (%s)" % (q, nq, N - (q - 1) * nq, ", ".join("%s: %d" % kv for kv in sorted(bigwhy[(q, nq)].items()))))
+        P("**q = %d (φ = %d).**  " % (q, q - 1) + "; ".join(lines) + "."); P("")
+    # ------------------------------------------------------------ 5. Hermitian rank <= 2
+    P("## 5. Hermitian structures of rank ≤ 2 over cyclotomic fields"); P("")
+    ms = [m for m in range(3, 3000) if m % 4 != 2 and int(pari.eulerphi(m)) in (40, 80)]
+    assert ms == [41, 55, 75, 88, 100, 123, 132, 164, 165, 176, 200, 220, 264, 300]
+    P("A target L is a Hermitian ℤ[ζ_m]-lattice of rank r = 80/φ(m) iff it has an automorphism σ of order m (or 2m, m odd) with "
+      "minimal polynomial Φ_m.  Fields (conductor m): φ(m) = 40: %s (rank 2); φ(m) = 80: %s (rank 1, ideal lattices).  "
+      "Necessary: (a) some integral theta series of the family is ≡ 0 mod lcm(2, m) (T0); (b) every odd prime q | m has a surviving "
+      "fixed-point-free type q-(80/(q−1), 0)-0 (σ^(m/q) acts without fixed points); (c) for p ∤ m the pattern condition (Lemmas C, D, P) "
+      "on L^#/L ≅ ⊕ (O/𝔭)^(a_𝔭) of order p^k." % (", ".join(str(m) for m in ms if int(pari.eulerphi(m)) == 40),
+                                                       ", ".join(str(m) for m in ms if int(pari.eulerphi(m)) == 80))); P("")
+    P("| m | φ(m) | rank | pass T0 | + (b) | p ∤ m: pattern survivors | p ∣ m: survivors of (a), (b) |"); P("|---|---|---|---|---|---|---|")
+    herm = {}
+    for m in ms:
+        rk = N // int(pari.eulerphi(m)); M = m * (2 if m % 2 else 1)
+        passT = [t for t in targets if fam_solvable(t.fam, M)]
+        oddq = [q for q in primes_for(m) if q > 2 and m % q == 0]
+        passF = [t for t in passT if all(any(x[0] == q and x[1] == N // (q - 1) and x[2] == 0 for x in t.sv) for q in oddq)]
+        unram, ram = [], []
+        for t in passF:
+            if m % t.p:
+                par = ((rk // 2) * ((m - 1) // 2)) % 2 if pari.isprime(m) else 0
+                pats = p_patterns(m, rk, t.p, t.k, par=par)
+                if pats[3]: unram.append((t, pats))
+            else:
+                ram.append(t)
+        herm[m] = (rk, passT, passF, unram, ram)
+        P("| %d | %d | %d | %d | %d | %s | %s |" % (m, int(pari.eulerphi(m)), rk, len(passT), len(passF),
+          ", ".join(t.short for t, _ in unram) or "–", ", ".join(t.short for t in ram) or "–"))
+    P("")
+    # masses for the unramified survivors
+    P("### Masses, p ∤ m"); P("")
+    P("Mass of the genus (one genus per pattern (a_𝔭)) = standard mass × local factor at p (Gaussian binomials for split pairs, unitary "
+      "analogues for primes inert over K⁺); the standard mass 2^(1 − r φ(m)/2) Π_(j ≤ r) |L_(K⁺)(1 − j, χ^j)| uses exact L-values "
+      "(scripts/aut_types.py; checked on complete genera).  For m = q prime the genus is the one of symplectic type at 𝔓 (s = 0).  "
+      "Number of classes ≥ mass·lcm(2, m) (Aut ⊇ μ_lcm(2,m)): an estimate, marked ≈."); P("")
+    P("| target | m | rank | p in ℚ(ζ_m) | patterns | standard mass | mass (smallest pattern) | mass (all patterns) | classes ≳ |"); P("|---|---|---|---|---|---|---|---|---|")
+    small = []
+    mass_rows = {}
+    for m in ms:
+        rk, passT, passF, unram, ram = herm[m]
+        for t, (f, g, sc, pats) in unram:
+            sm = std_mass(m, rk)
+            lams = sorted(l for _, l in pats)
+            tot = sm * sum(lams); mn = sm * lams[0]
+            mass_rows[(t.short, m)] = (sm, pats, tot)
+            est = l10(mn) + math.log10(m * (2 if m % 2 else 1))
+            if l10(mn) < 4: small.append((t.short, m, mn))
+            P("| %s | %d | %d | f = %d, %s | %s | 10^%.2f | 10^%.2f | 10^%.2f | 10^%.1f |" % (t.short, m, rk, f,
+              "%d inert over K⁺ (norm %d^%d)" % (g, t.p, f // 2) if sc else "%d conjugate pair(s)" % g,
+              "; ".join(str(x[0]) for x in pats[:6]) + (" …(%d)" % len(pats) if len(pats) > 6 else ""), l10(sm), l10(mn), l10(tot), est))
+    P("")
+    # ramified case
+    P("### p ∣ m (p ramified in ℚ(ζ_m))"); P("")
+    ramrows = []
+    for m in ms:
+        rk, passT, passF, unram, ram = herm[m]
+        for t in ram:
+            m1, e, f, g, sc = ramified_info(m, t.p)
+            ramrows.append((t, m, rk, m1, e, f, g, sc))
+    if not ramrows:
+        P("No target survives (a), (b) for any m divisible by its level p.")
+    else:
+        P("| target | m | rank | p = (𝔓₁…𝔓_g)^e | f | primes fixed by conjugation |"); P("|---|---|---|---|---|---|")
+        for t, m, rk, m1, e, f, g, sc in ramrows:
+            P("| %s | %d | %d | g = %d, e = %d | %d | %s |" % (t.short, m, rk, g, e, f, "yes" if sc else "no"))
+    P("")
+    # ------------------------------------------------------------ summary data for the cheapest target
+    t5 = next(t for t in targets if (t.p, t.k, t.m, t.mp) == (5, 40, 20, 20))
+    P("## 6. The cheapest target (5; 40; 20, 20)"); P("")
+    sv5 = t5.sv
+    P("Surviving prime orders: %s.  Types with q ≥ 7: %s.  Fixed-point-free types: %s." % (
+        ", ".join(str(q) for q in primes_for(N) if any(x[0] == q for x in sv5)),
+        compact_types(sv5, [q for q in primes_for(N) if q >= 7]) or "none",
+        ", ".join("%d-(%d,0)-0" % (q, nq) for (q, nq, n1, s) in sorted(set(sv5)) if n1 == 0) or "none"))
+    P("")
+    P("Hermitian structures of rank ≤ 2 for this target: %s." % ("; ".join(
+        "m = %d (rank %d, %s)" % (m, herm[m][0], "unramified" if any(t is t5 for t, _ in herm[m][3]) else "5 ramified")
+        for m in ms if any(t is t5 for t, _ in herm[m][3]) or any(t is t5 for t in herm[m][4])) or "none"))
+    P("")
+    P("## Data for the summary"); P("")
+    P("* enumerable genera (mass < 10^4) among the p ∤ m structures: %s." % ("; ".join("%s m = %d mass %s" % x for x in small) or "none"))
+    text = "\n".join(out)
+    with open(OUT, "w") as fh: fh.write(text + "\n")
+    json.dump({"targets": len(targets), "surviving_q_ge_11": surv_q,
+               "herm": {str(m): dict(rank=v[0], passT=[t.short for t in v[1]], passF=[t.short for t in v[2]],
+                                     unram=[t.short for t, _ in v[3]], ram=[t.short for t in v[4]]) for m, v in herm.items()},
+               "masses": {"%s|%d" % k: dict(std=str(v[0]), patterns=[[list(a), str(b)] for a, b in v[1]], total=str(v[2])) for k, v in mass_rows.items()}},
+              open(os.path.join(HERE, "..", "results", "r80_aut_types.json"), "w"), indent=1)
+    print("wrote %s (%d lines)" % (OUT, len(out)))
+    return targets, herm
+
+
+if __name__ == "__main__":
+    main()
