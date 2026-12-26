@@ -1568,3 +1568,25 @@ Checked here:
 * Read both reductions (Hilbert 90 normalisation, determinant ideal, unit-norm index, kernel generator, Galois orbits):
   no gap found; the 7-part shift by a Gauss sum (conductor 129) changes the lift of sigma, which the proof notes and which
   is harmless for a minimum test.  Not re-derived independently beyond the class numbers above.
+
+### 8.42 Rank 84: mixed (non-isotypic) group actions, PSL2(8) closed (26 Dec 2026)
+
+User-supplied, added under `research/rank84-rank96/`:
+* `r84-mixed/`: screen of sums of >= 2 distinct rational Galois orbits for nine tables (L3(2), L3(2).2, 2.L3(2),
+  2.L3(2).2, Isoclinic(2.L3(2).2), L2(8), L2(8).3, U3(3), U3(3).2) by prime-order fixed ranks and the 42-dimensional
+  Brauer split at 3; proof that every faithful action of 2.L3(2).2 (order 672) is excluded (`cover672.md`), any sum of
+  irreducibles; `scope.md` on the order-43 searches (the quaternion reduction covers every faithful split C43:C3 action
+  whose centraliser has no extra central element of order 3 or 4; completeness of q43graph needs a mass argument) and a
+  short proof that no element of order 77 exists.  Survivor counts (characters, not lattices) after both tests:
+  L3(2) 293, L3(2).2 5449, 2.L3(2) 362, 2.L3(2).2 0, Isoclinic 2790, L2(8) 11, L2(8).3 30, U3(3) 118, U3(3).2 3190.
+* `r84-psl8-mixed/`: the five mixed PSL2(8) characters left by further tests ((0,3,3,0,0), (0,6,2,0,0), (0,2,0,2,2),
+  (2,1,1,0,2), (2,4,0,0,2) in degrees (1,7,21,8,27)) are excluded (`mixed-k0.md`, `k2.md`); all twelve PSL2(8).3
+  characters restrict to three of them.
+* `r84-psl8-isotypic/`: the isotypic PSL2(8) character (0,0,4,0,0) is excluded (seven Coxeter-Todd blocks, exhaustive
+  glue test over 2 x 5 713 920 choices, plus an independent root-graph check).
+So **PSL2(8) and PSL2(8).3 cannot act faithfully** on the target, in any representation.
+
+Checked here: `screen.py` reproduces `results.json` byte for byte; `core-tables.log` regenerated with GAP (CTblLib 1.3.7
+here vs 1.3.9 there) is identical; `cover672.py`, `mixed8/verify8.py`, `verify_all.sh` (PSL2(8) mixed), `verify.sh`
+(isotypic, incl. C++ glue search and root-graph check) and the GAP scripts `table8.g`, `check_k2.g` all reproduce the
+supplied logs.  The proofs were read for structure, not re-derived line by line.

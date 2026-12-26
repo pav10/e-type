@@ -1,0 +1,9 @@
+L2(7) L3(2) order 168 Brauer table True {'ordinary': 293, 'survives': 293}
+L2(7).2 L3(2).2 order 336 Brauer table True {'ordinary': 6572, 'survives': 5449, 'fails_brauer_fixed_ranks': 1123}
+2.L2(7) 2.L3(2) order 336 Brauer table True {'ordinary': 402, 'survives': 362, 'fails_brauer_fixed_ranks': 36, 'fails_brauer_dimension': 4}
+2.L2(7).2 2.L3(2).2 order 672 Brauer table True {'ordinary': 758, 'fails_brauer_dimension': 758}
+Isoclinic(2.L3(2).2) Isoclinic(2.L3(2).2) order 672 Brauer table True {'ordinary': 3181, 'survives': 2790, 'fails_brauer_dimension': 67, 'fails_brauer_fixed_ranks': 324}
+L2(8) L2(8) order 504 Brauer table True {'ordinary': 12, 'survives': 11, 'fails_brauer_dimension': 1}
+L2(8).3 L2(8).3 order 1512 Brauer table True {'ordinary': 32, 'survives': 30, 'fails_brauer_dimension': 2}
+U3(3) U3(3) order 6048 Brauer table True {'ordinary': 153, 'survives': 118, 'fails_brauer_fixed_ranks': 34, 'fails_brauer_dimension': 1}
+U3(3).2 U3(3).2 order 12096 Brauer table True {'ordinary': 3739, 'survives': 3190, 'fails_brauer_fixed_ranks': 535, 'fails_brauer_dimension': 14}
