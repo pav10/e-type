@@ -1484,3 +1484,18 @@ safeguards after the screen and the type filter (gap/r84g_*.g, results/r84g_*; n
 
 Open at rank 84: the rest of the group screen; full ideal-lattice genera (≥ 5.9·10⁶ classes); types with fixed
 points for q = 5, 7, 11; order 43 outside PSL₂(43); char-2 and char-3 Mordell–Weil lattices; level 23.
+
+**Rank 84 closed (27 Dec 2026), at the user's decision.** No witness. The separate snapshot
+research/rank84-rank96/ (commit 606add8; its certificate index is lattice-certificates/README.md) goes further than
+§8.38 on three points, each under the hypotheses of its own proof:
+- order 5 is excluded for (3; 42; 16, 16) (proofs/prime-orders84.md; §8.38 had the 5-types only as "not excluded"),
+  so the prime orders are 2, 3, 7, 11, 43, and an order-7 element is free or has fixed rank 12;
+- the group screen left unfinished in §8.38 is covered: all 1 442 rows of results/r84g_filter84.txt are excluded
+  (proofs/screen84.md), for isotypic rational modules only;
+- C₄₃:C₂₁ and C₄₃:C₇ with faithful action are excluded (proofs/frobenius-groups.md, sextic43.md).
+The standard-library suite verify_proofs.sh was run by the coordinator: no assertion failed (14 s). verify_all.sh
+and the proofs themselves were not re-checked here.
+Left open at rank 84: the order-43 search with an order-three normaliser (307 488 of 1 057 496 labels processed,
+no survivor; resumable, cache stored outside the repository); the order-three dilation reduction (write-up pending);
+order 7 and 11 structures in general; full ideal-lattice genera; modules that are sums of different rational
+irreducibles; level-23 targets; char-2/3 Mordell–Weil lattices.
