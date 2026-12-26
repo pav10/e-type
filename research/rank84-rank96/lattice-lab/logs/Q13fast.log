@@ -1917,3 +1917,67 @@ at 27,0 310 tested 7206 t 7118.51
 at 27,0 320 tested 7236 t 7143.23
 at 27,0 330 tested 7266 t 7163.19
 at 27,0 340 tested 7296 t 7192.5
+visiting 27,0 order 24 from 341
+at 27,0 350 tested 30 t 161.39
+done 27,0 354 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 38,0 order 24 from 0
+at 38,0 0 tested 42 t 164.37
+at 38,0 10 tested 72 t 196.85
+at 38,0 20 tested 102 t 230.48
+at 38,0 30 tested 132 t 265.37
+at 38,0 40 tested 162 t 300.86
+at 38,0 50 tested 192 t 337.24
+at 38,0 60 tested 222 t 370.76
+at 38,0 70 tested 252 t 408.73
+at 38,0 80 tested 282 t 443.95
+at 38,0 90 tested 312 t 480.86
+at 38,0 100 tested 342 t 515.19
+at 38,0 110 tested 372 t 546.01
+at 38,0 120 tested 402 t 582.99
+at 38,0 130 tested 432 t 624.58
+at 38,0 140 tested 462 t 663.51
+at 38,0 150 tested 492 t 703.84
+at 38,0 160 tested 522 t 734.24
+at 38,0 170 tested 552 t 769.49
+at 38,0 180 tested 582 t 805.7
+at 38,0 190 tested 612 t 841.85
+at 38,0 200 tested 642 t 881.71
+at 38,0 210 tested 672 t 917.77
+at 38,0 220 tested 702 t 953.66
+at 38,0 230 tested 732 t 988.84
+at 38,0 240 tested 762 t 1026.11
+at 38,0 250 tested 792 t 1061.21
+at 38,0 260 tested 822 t 1099.27
+at 38,0 270 tested 852 t 1129.8
+at 38,0 280 tested 882 t 1149.25
+done 38,0 282 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 43,0 order 24 from 0
+at 43,0 0 tested 888 t 1155.82
+at 43,0 10 tested 918 t 1194.83
+at 43,0 20 tested 948 t 1234.35
+at 43,0 30 tested 978 t 1268.65
+at 43,0 40 tested 1008 t 1308.45
+at 43,0 50 tested 1038 t 1351.23
+at 43,0 60 tested 1068 t 1386.19
+at 43,0 70 tested 1098 t 1425.19
+at 43,0 80 tested 1128 t 1461.55
+at 43,0 90 tested 1158 t 1503.48
+at 43,0 100 tested 1188 t 1542.66
+at 43,0 110 tested 1218 t 1580.59
+at 43,0 120 tested 1248 t 1617.08
+at 43,0 130 tested 1278 t 1657.59
+at 43,0 140 tested 1308 t 1694.86
+at 43,0 150 tested 1338 t 1734.27
+at 43,0 160 tested 1368 t 1778.14
+at 43,0 170 tested 1398 t 1816.41
+at 43,0 180 tested 1428 t 1861.8
+at 43,0 190 tested 1458 t 1901.68
+at 43,0 200 tested 1488 t 1942.09
+at 43,0 210 tested 1518 t 1978.0
+at 43,0 220 tested 1548 t 2012.47
+at 43,0 230 tested 1578 t 2052.75
+at 43,0 240 tested 1608 t 2087.31
+at 43,0 250 tested 1638 t 2128.61
+at 43,0 260 tested 1668 t 2164.18
+at 43,0 270 tested 1698 t 2199.4
+at 43,0 280 tested 1728 t 2237.79
