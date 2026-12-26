@@ -1048,3 +1048,36 @@ at 84,1 0 tested 15 t 152.61
 done 84,1 7 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
 visiting 146,0 order 6912 from 0
 at 146,0 0 tested 36 t 165.54
+at 146,0 10 tested 66 t 192.67
+done 146,0 11 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 92,0 order 4608 from 0
+at 92,0 0 tested 69 t 192.92
+at 92,0 10 tested 99 t 207.4
+done 92,0 16 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 146,1 order 6912 from 0
+at 146,1 0 tested 117 t 214.92
+at 146,1 10 tested 147 t 232.94
+done 146,1 11 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 92,1 order 4608 from 0
+at 92,1 0 tested 150 t 233.13
+at 92,1 10 tested 180 t 249.62
+done 92,1 16 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 94,0 order 1536 from 0
+at 94,0 0 tested 198 t 255.64
+at 94,0 10 tested 228 t 277.2
+done 94,0 18 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 90,0 order 1296 from 0
+at 90,0 0 tested 252 t 285.28
+at 90,0 10 tested 282 t 303.71
+done 90,0 19 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 94,1 order 1536 from 0
+at 94,1 0 tested 309 t 319.88
+at 94,1 10 tested 339 t 344.27
+done 94,1 18 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 90,1 order 1296 from 0
+at 90,1 0 tested 363 t 350.0
+at 90,1 10 tested 393 t 370.32
+done 90,1 19 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 77,0 order 384 from 0
+at 77,0 0 tested 420 t 386.11
+at 77,0 10 tested 450 t 419.88
