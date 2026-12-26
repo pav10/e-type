@@ -57,4 +57,7 @@ cmp commuting-primes/eleven-three.log "$temporary/eleven-three.log"
 "$python_command" -B commuting-primes/eleven_three_theta.py reference > "$temporary/eleven-three-theta.log"
 cmp commuting-primes/eleven-three-theta.log "$temporary/eleven-three-theta.log"
 
+"$python_command" -B commuting-primes/c11-c3-square/verify_c11e2.py > "$temporary/c11-c3-square.log"
+cmp commuting-primes/c11-c3-square/verification.log "$temporary/c11-c3-square.log"
+
 printf '%s\n' 'All candidate lists and verification logs reproduced.'
