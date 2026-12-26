@@ -1499,3 +1499,35 @@ Left open at rank 84: the order-43 search with an order-three normaliser (307 48
 no survivor; resumable, cache stored outside the repository); the order-three dilation reduction (write-up pending);
 order 7 and 11 structures in general; full ideal-lattice genera; modules that are sums of different rational
 irreducibles; level-23 targets; char-2/3 Mordell–Weil lattices.
+
+### 8.39 Non-modular lattices: scope and a first sample (26 Dec 2026)
+
+**What dropping modularity changes.** The witness condition min(L) min(L*) >= n is scale-invariant and equals
+gamma(L) gamma(L*) >= n, so max(gamma(L), gamma(L*)) >= sqrt(n): a witness of rank n is itself, or has a dual that is,
+a lattice of Hermite invariant >= sqrt(n) in rank n.  For every n < 100 this exceeds the best known gamma_n, so no
+lattice in the literature and no dual of one can be a witness, modular or not.  Modular lattices are the balanced
+case (gamma(L) = gamma(L*)); a non-modular witness needs one of the two to be denser still.
+
+**Sample.** `scripts/nonmod_ideal_sample.py M COUNT [BLOCK] [SEED]`: ideal lattices (J, Tr(a x conj y)) over Q(zeta_m),
+a = a sum of 1-3 norms |b|^2 of random sparse b (totally positive, no determinant condition), J = O or a product of at
+most two split primes.  Both G and D G^-1 are reduced (BKZ-20); the vectors found give the exact upper bound
+rho >= min(L) min(L*) / n.  Results (`results/nonmod_ideal_sample.json`, 12 lattices per field):
+
+| m | n | max rho |
+|---|---|---|
+| 65 | 48 | 0.330 |
+| 85 | 64 | 0.292 |
+| 136 | 64 | 0.194 |
+| 91 | 72 | 0.244 |
+| 123 | 80 | 0.262 |
+| 129 | 84 | 0.196 |
+| 119 | 96 | 0.297 |
+| 153 | 96 | 0.325 |
+
+All 96 lattices are excluded (rho < 1), by a wide margin: the modular ideal lattices of 8.37 reach rho = 0.8 in rank 64.
+The best values come from a = a norm (plain trace form on an ideal); generic twists a are much worse (rho ~ 0.1),
+because unbalanced embeddings of a skew the lattice.  This is a sample, not an enumeration.
+
+**Not done.** A structured version: all (J, a) with a J conj(J) D_K = A for every ideal A of K+ of small norm (not only
+the Galois-stable, modular ones), using the saved class groups of 8.37; `r64_ideal_enum.py` already does this for A
+supported on the primes above 5 (`AEXP`).
