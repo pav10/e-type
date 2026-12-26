@@ -488,3 +488,11 @@ new signature 121 12 5088 [24, 1, 1, 2] 327.1
 class 121 order 4 shell 8 bound 12 vectors 5088 roots 0 mass 11.49058 goal 25.05324 t 327.11 cpu 327.28
 new signature 122 12 5112 [24, 1, 1, 2] 334.5
 class 122 order 12 shell 8 bound 12 vectors 5112 roots 0 mass 11.57392 goal 25.05324 t 334.59 cpu 334.75
+new signature 123 12 4752 [24, 1, 1, 2] 340.2
+class 123 order 12 shell 8 bound 12 vectors 4752 roots 0 mass 11.65725 goal 25.05324 t 340.25 cpu 340.39
+at 2,1 40 tested 1248 t 751.18
+at 26,0 20 tested 696 t 345.76
+done 2,1 45 orbits new 0 total 127 mass 205323710743/18114969600 open 1422361/103680
+visiting 26,0 order 768 from 0
+new signature 127 12 5232 [24, 1, 1, 2] 759.5
+class 127 order 4 shell 8 bound 12 vectors 5232 roots 0 mass 11.58448 goal 25.05324 t 759.5 cpu 759.6
