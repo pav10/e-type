@@ -1738,3 +1738,12 @@ factor screen trims the choices on the 31 rows from 581 to 269 but removes no ro
 regenerates `tables.log` (GAP with autoloaded packages), `verify.py` reproduces `verification.log` and
 `restriction-results.json` byte for byte.  These are character candidates, not lattices.  If this branch is reopened,
 the mod-3 factors on the 31 rows are the first thing to examine (user's suggestion).
+
+### 8.49 U3(3).2: mod-3 factors on the 31 rows (26 Dec 2026)
+
+`research/rank84-rank96/r84-nonisotypic/u3-3/extension-cyclic/` (README there).  Three further necessary tests on the
+269 radical vectors of the 31 mixed rows: (1) level-12 theta test for the outer involution 2b, (2) determinant and
+gluing test for the cyclotomic parts of the 2-elements 2a, 4a, 4b, 8a, 2b, 4c, 8b, (3) Frobenius-Schur parity (all
+indicators are +).  **Nothing is excluded: 269 -> 269, 31 rows remain** (plus the 5 isotypic-over-base rows).  Closest
+miss: a rank-16 part that would need Hermite invariant 3.039.  Conclusion: character-and-factor conditions are
+exhausted for U3(3).2 as well; further progress needs lattices (or theta series of the rank 16-20 parts, level 48).

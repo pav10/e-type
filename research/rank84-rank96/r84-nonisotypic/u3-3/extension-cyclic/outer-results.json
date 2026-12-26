@@ -1,0 +1,6843 @@
+[
+ {
+  "index": 21,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    3
+   ],
+   [
+    [
+     6
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 46,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 22,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    4
+   ]
+  ],
+  "outer_negative_rank": 46,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     5,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 24,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ],
+   [
+    [
+     6
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 44,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 25,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    3
+   ]
+  ],
+  "outer_negative_rank": 44,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     4,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 28,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 40,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 29,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     4,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     3,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     2,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 30,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    3
+   ],
+   [
+    [
+     5
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 38,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 31,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    3
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 40,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     2,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 32,
+  "components": [
+   [
+    [
+     7
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    4
+   ]
+  ],
+  "outer_negative_rank": 38,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     5,
+     1,
+     4,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 55,
+  "components": [
+   [
+    [
+     11
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    3
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 46,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     5,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 58,
+  "components": [
+   [
+    [
+     11
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 44,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 60,
+  "components": [
+   [
+    [
+     11
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 61,
+  "components": [
+   [
+    [
+     11
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    3
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 40,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 69,
+  "components": [
+   [
+    [
+     11
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    3
+   ]
+  ],
+  "outer_negative_rank": 48,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 48,
+    "outer_3_exponent": 24,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 48,
+    "outer_3_exponent": 24,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 48,
+    "outer_3_exponent": 24,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     0,
+     5,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 48,
+    "outer_3_exponent": 24,
+    "outer_gluing": [
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "index": 74,
+  "components": [
+   [
+    [
+     11
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 46,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     0,
+     5,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 46,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 77,
+  "components": [
+   [
+    [
+     11
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 44,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     0,
+     4,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 99,
+  "components": [
+   [
+    [
+     10
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    3
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 44,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     4,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     0,
+     4,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 44,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 103,
+  "components": [
+   [
+    [
+     10
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     2,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     3,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 23,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     3,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 22,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     3,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     0,
+     3,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 105,
+  "components": [
+   [
+    [
+     10
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 40,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 106,
+  "components": [
+   [
+    [
+     10
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    3
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 38,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     5,
+     0,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 124,
+  "components": [
+   [
+    [
+     10
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 40,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     3,
+     2,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 40,
+    "outer_3_exponent": 20,
+    "outer_gluing": [
+     34,
+     36,
+     38,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "index": 127,
+  "components": [
+   [
+    [
+     10
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    2
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 38,
+  "quotients": [
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     3,
+     1,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     4,
+     1,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   },
+   {
+    "extension": [
+     5,
+     0,
+     3,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 38,
+    "outer_3_exponent": 19,
+    "outer_gluing": [
+     36,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "index": 128,
+  "components": [
+   [
+    [
+     10
+    ],
+    2
+   ],
+   [
+    [
+     8
+    ],
+    3
+   ]
+  ],
+  "outer_negative_rank": 36,
+  "quotients": [
+   {
+    "extension": [
+     2,
+     0,
+     0,
+     1,
+     4,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 36,
+    "outer_3_exponent": 18,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     3,
+     0,
+     1,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 36,
+    "outer_3_exponent": 18,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     4,
+     0,
+     2,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 36,
+    "outer_3_exponent": 18,
+    "outer_gluing": [
+     36
+    ]
+   },
+   {
+    "extension": [
+     5,
+     0,
+     3,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 36,
+    "outer_3_exponent": 18,
+    "outer_gluing": [
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "index": 223,
+  "components": [
+   [
+    [
+     12
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 224,
+  "components": [
+   [
+    [
+     12
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    2
+   ],
+   [
+    [
+     6
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 225,
+  "components": [
+   [
+    [
+     12
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 226,
+  "components": [
+   [
+    [
+     12
+    ],
+    1
+   ],
+   [
+    [
+     11
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     2,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 227,
+  "components": [
+   [
+    [
+     12
+    ],
+    1
+   ],
+   [
+    [
+     10
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 228,
+  "components": [
+   [
+    [
+     15
+    ],
+    1
+   ],
+   [
+    [
+     8
+    ],
+    1
+   ],
+   [
+    [
+     9
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 229,
+  "components": [
+   [
+    [
+     15
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    1
+   ],
+   [
+    [
+     5
+    ],
+    1
+   ],
+   [
+    [
+     6
+    ],
+    1
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     0,
+     1,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ },
+ {
+  "index": 230,
+  "components": [
+   [
+    [
+     15
+    ],
+    1
+   ],
+   [
+    [
+     7
+    ],
+    2
+   ]
+  ],
+  "outer_negative_rank": 42,
+  "quotients": [
+   {
+    "extension": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   },
+   {
+    "extension": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "outer_rank": 42,
+    "outer_3_exponent": 21,
+    "outer_gluing": [
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36,
+     38,
+     40,
+     42
+    ]
+   }
+  ]
+ }
+]

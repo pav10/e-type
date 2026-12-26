@@ -2380,3 +2380,20 @@ at 45,0 420 tested 450 t 663.95
 at 45,0 430 tested 480 t 698.3
 at 45,0 440 tested 510 t 732.07
 at 45,0 450 tested 540 t 767.83
+at 45,0 460 tested 570 t 800.18
+at 45,0 470 tested 600 t 837.14
+at 45,0 480 tested 630 t 869.26
+at 45,0 490 tested 660 t 905.19
+at 45,0 500 tested 690 t 932.36
+at 45,0 510 tested 720 t 964.97
+at 45,0 520 tested 750 t 998.74
+at 45,0 530 tested 780 t 1029.32
+done 45,0 534 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 47,0 order 16 from 0
+at 47,0 0 tested 792 t 1038.97
+at 47,0 10 tested 822 t 1071.89
+at 47,0 20 tested 852 t 1111.16
+at 47,0 30 tested 882 t 1143.74
+at 47,0 40 tested 912 t 1177.94
+at 47,0 50 tested 942 t 1211.66
+at 47,0 60 tested 972 t 1246.54
