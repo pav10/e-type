@@ -1420,3 +1420,38 @@ Not done: m = 220, 264, 300 ideal-lattice genera (larger), order-41/11/13 struct
 **Rank 80 closed (26 Dec 2026), at the user's decision.** No witness. Left open: ideal-lattice genera over
 ℚ(ζ₂₂₀), ℚ(ζ₂₆₄), ℚ(ζ₃₀₀); order-41/11/13 structures (genera too large); level 23 with k ≥ 10; the groups
 2.U₄(3).2², 2.L₄(3), S₄(5) and the 2ψ modules.
+
+### 8.37 Rank 64: multi-agent attack (26 Dec 2026)
+
+Three agents: targets/automorphism types, group lattices, ideal lattices. **No witness.**
+
+- **Targets and types** (results/r64_targets.md, aut_types64.md, r64_theta_n64_p23.json; scripts/r64_aut_types.py):
+  level 23: no target for k ≤ 18 (proved), 19 targets for k ≥ 20. Over 75 targets the primes q ≥ 11 that can occur
+  are 11, 13, 17. For (5; 32; 18, 18): theta gcd 16320; allowed types with q ≥ 7 are 7-(10,4)-4, 11-(6,4)-4,
+  17-(4,0)-0 (mass 9.6·10³⁹). No rank-2 Hermitian genus has mass < 10⁵. Rank-1 genera: m = 85, 160, 240 (5 | m)
+  and m = 136, 192, 204 (5 unramified), all non-empty.
+- **Group lattices** (results/r64g_report.md, gap/r64g_*.g, scripts/r64g_*.py): 3781 rational degree-64 characters,
+  844 after the type filter. Rigorous bounds on min·min*: SL₂(5)∘SL₂(17) 2⊗8 ≤ 51.89, 4⊗8 ≤ 48.3, others ≤ 29.7;
+  2.A₆∘SL₂(17), L₂(17)×A₅, U₄(2) ≤ 48.3. The one det-5³² lattice of 2⊗8 has min ≤ 12 (agent's value; Gram matrix
+  not stored, not re-checked). Not done: isotypic order-17 modules of L₂(16), L₂(17), SL₂(17) (up to ~11 form
+  parameters); 2.M₁₂ (80 lattices computed, all ≤ 36, not a complete bound).
+- **Ideal lattices: complete, no lattice of minimum 18** (scripts/r64_ideal_enum.py, r64_ideal_bnf.py;
+  results/r64_ideal_z*_enum*.json). Class groups by bnfinit (GRH-conditional). All Galois orbits of classes either
+  tested or shown to carry no form; each lattice checked even with det 5³²; every kill is an exact vector
+  (LLL, BKZ-20/30). Largest minimum found: 16.
+
+  | m | genus | Cl(K) | lattices (all killed) | minima |
+  |---|---|---|---|---|
+  | 85 | (β) | ℤ/6205 | 112 | 10–16 |
+  | 160 | (β) | ℤ/10455 × ℤ/3 | 630 | 4–16 |
+  | 240 | (β); patterns (1,3), (0,4) | ℤ/80 × ℤ/40 × ℤ/2 | 304; 536; 536 | 4–16 |
+  | 204 | 𝔓𝔓̄ | ℤ/15440 | 522 | 10–16 |
+  | 192 | 𝔓𝔓̄ | ℤ/20451 × ℤ/3 | 2132 | 4–16 |
+  | 136 | 𝔓𝔓̄ | ℤ/4656 × ℤ/48 | 3594 | 8–16 |
+
+  So the extremal (5; 32; 18, 18) lattice is not a rank-1 Hermitian lattice over any ℚ(ζ_m) with φ(m) = 64 in these
+  genera. m = 85 re-run by the coordinator: identical output. Controls: m = 120 (rank 32) reproduces §8.7;
+  m = 24 gives the rank-8 extremal 5-modular lattice. The factor 2 of §8.36 was a sign bug in the quotient by
+  N(U_K) (each class counted twice; completeness unaffected), fixed here: m = 55 now gives h⁻ = 10 classes.
+
+Open at rank 64: order-17 structures (genus mass ~10⁴⁰), isotypic order-17 group modules, 2.M₁₂.

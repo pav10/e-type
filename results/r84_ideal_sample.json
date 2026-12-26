@@ -1,0 +1,1396 @@
+{
+ "21": {
+  "m": 21,
+  "degree": 12,
+  "h_plus": "1",
+  "sign_rank": 5,
+  "tp_units_mod_squares": 2,
+  "primes_over_3_in_Kplus": [
+   [
+    2,
+    3
+   ]
+  ],
+  "block": 20,
+  "classes_tried": 3,
+  "classes_with_form": 3,
+  "lattices": 6,
+  "min_upper_bounds": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "records": [
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 3,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 5,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   },
+   {
+    "J": "(43, zeta - 9)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 13,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   },
+   {
+    "J": "(43, zeta - 9)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 14,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   },
+   {
+    "J": "(127, zeta - 94)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 17,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   },
+   {
+    "J": "(127, zeta - 94)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^6",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 20,
+    "min_upper": 4,
+    "min_exact": 4,
+    "kissing": 756
+   }
+  ],
+  "seconds": 1.8
+ },
+ "147": {
+  "m": 147,
+  "degree": 84,
+  "h_plus": "1",
+  "sign_rank": 41,
+  "tp_units_mod_squares": 2,
+  "primes_over_3_in_Kplus": [
+   [
+    2,
+    21
+   ]
+  ],
+  "block": 24,
+  "classes_tried": 5,
+  "classes_with_form": 5,
+  "lattices": 10,
+  "min_upper_bounds": [
+   4,
+   4,
+   12,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "records": [
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 7,
+    "min_upper": 4,
+    "bkz_stages": [
+     [
+      24,
+      4
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 11,
+    "min_upper": 4,
+    "bkz_stages": [
+     [
+      24,
+      4
+     ]
+    ]
+   },
+   {
+    "J": "(883, zeta - 64)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 28,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(883, zeta - 64)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 35,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1471, zeta - 721)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 31,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1471, zeta - 721)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2647, zeta - 275)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 31,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2647, zeta - 275)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 39,
+    "min_upper": 12,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      12
+     ]
+    ]
+   },
+   {
+    "J": "(3529, zeta - 785)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(3529, zeta - 785)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 37,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   }
+  ],
+  "seconds": 100.4
+ },
+ "129": {
+  "m": 129,
+  "degree": 84,
+  "h_plus": "1",
+  "sign_rank": 41,
+  "tp_units_mod_squares": 2,
+  "primes_over_3_in_Kplus": [
+   [
+    2,
+    21
+   ]
+  ],
+  "block": 24,
+  "classes_tried": 6,
+  "classes_with_form": 6,
+  "lattices": 12,
+  "min_upper_bounds": [
+   10,
+   12,
+   12,
+   12,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "records": [
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 17,
+    "min_upper": 12,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      12
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 23,
+    "min_upper": 10,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      10
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 151)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 32,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 151)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 38,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      20
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1291, zeta - 1024)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1291, zeta - 1024)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 39,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1549, zeta - 998)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 30,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1549, zeta - 998)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 12,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      12
+     ]
+    ]
+   },
+   {
+    "J": "(3613, zeta - 395)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 36,
+    "min_upper": 12,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      12
+     ]
+    ]
+   },
+   {
+    "J": "(3613, zeta - 395)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 42,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(4129, zeta - 803)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(4129, zeta - 803)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 38,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   }
+  ],
+  "seconds": 123.9
+ },
+ "196": {
+  "m": 196,
+  "degree": 84,
+  "h_plus": "1",
+  "sign_rank": 41,
+  "tp_units_mod_squares": 2,
+  "primes_over_3_in_Kplus": [
+   [
+    1,
+    21
+   ],
+   [
+    1,
+    21
+   ]
+  ],
+  "block": 24,
+  "classes_tried": 6,
+  "classes_with_form": 6,
+  "lattices": 12,
+  "min_upper_bounds": [
+   4,
+   4,
+   12,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "records": [
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 3,
+    "min_upper": 4,
+    "bkz_stages": [
+     [
+      24,
+      4
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 5,
+    "min_upper": 4,
+    "bkz_stages": [
+     [
+      24,
+      4
+     ]
+    ]
+   },
+   {
+    "J": "(197, zeta - 2)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 25,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(197, zeta - 2)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 25,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1373, zeta - 128)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 32,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1373, zeta - 128)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 36,
+    "min_upper": 12,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      12
+     ]
+    ]
+   },
+   {
+    "J": "(2549, zeta - 545)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 31,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2549, zeta - 545)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 32,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(3137, zeta - 807)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 32,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      20
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(3137, zeta - 807)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 35,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(3529, zeta - 347)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 36,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(3529, zeta - 347)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 34,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   }
+  ],
+  "seconds": 93.9
+ },
+ "172": {
+  "m": 172,
+  "degree": 84,
+  "h_plus": "1",
+  "sign_rank": 39,
+  "tp_units_mod_squares": 8,
+  "primes_over_3_in_Kplus": [
+   [
+    1,
+    21
+   ],
+   [
+    1,
+    21
+   ]
+  ],
+  "block": 24,
+  "classes_tried": 6,
+  "classes_with_form": 3,
+  "lattices": 24,
+  "min_upper_bounds": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   10,
+   10,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "records": [
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 14,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 18,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 2,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 35,
+    "min_upper": 10,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      10
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 3,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 39,
+    "min_upper": 10,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      10
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 4,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 35,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 5,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 40,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 6,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 56,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "O",
+    "form": true,
+    "unit_mask": 7,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 60,
+    "min_upper": 8,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      8
+     ]
+    ]
+   },
+   {
+    "J": "(173, zeta - 2)",
+    "form": false
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 37,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 41,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 2,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 57,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 3,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 62,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 4,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 58,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 5,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 62,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 6,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 78,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1033, zeta - 130)",
+    "form": true,
+    "unit_mask": 7,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 83,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(1549, zeta - 512)",
+    "form": false
+   },
+   {
+    "J": "(1721, zeta - 535)",
+    "form": false
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 0,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 36,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 1,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 41,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 2,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 57,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 3,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 61,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 4,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 57,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 5,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 62,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 6,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 78,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      18
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   },
+   {
+    "J": "(2237, zeta - 1481)",
+    "form": true,
+    "unit_mask": 7,
+    "det": "3^42",
+    "even": true,
+    "three_elementary": true,
+    "entry_bits": 82,
+    "min_upper": 14,
+    "bkz_stages": [
+     [
+      24,
+      16
+     ],
+     [
+      40,
+      14
+     ]
+    ]
+   }
+  ],
+  "seconds": 349.6
+ }
+}
