@@ -1633,3 +1633,15 @@ at 56,0 160 tested 6543 t 7061.16
 at 56,0 170 tested 6573 t 7096.29
 at 56,0 180 tested 6603 t 7134.94
 at 56,0 190 tested 6633 t 7169.83
+visiting 56,0 order 36 from 196
+at 56,0 200 tested 15 t 181.39
+at 56,0 210 tested 45 t 220.15
+at 56,0 220 tested 75 t 257.15
+at 56,0 230 tested 105 t 289.81
+at 56,0 240 tested 135 t 322.93
+at 56,0 250 tested 165 t 353.76
+done 56,0 260 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 58,0 order 36 from 0
+at 58,0 0 tested 195 t 378.56
+at 58,0 10 tested 225 t 411.96
+at 58,0 20 tested 255 t 452.3
