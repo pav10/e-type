@@ -1612,3 +1612,12 @@ one character pattern.  Survivors satisfy only necessary conditions; no lattice 
 Checked here: `bash verify.sh python3 gap` (GAP 4 with CTblLib 1.3.7 and PrimGrp; 53 s) regenerates the GAP tables and
 reproduces every candidate list and log, both in the scratch copy and in the repository copy.  `central-covers/positive.md`
 read for structure.
+
+### 8.44 Rank 84: C11 x C3^2 excluded (26 Dec 2026)
+
+User-supplied, added as `research/rank84-rank96/r84-nonisotypic/commuting-primes/c11-c3-square/`.  The single pattern
+left by the commuting-primes screen (8.43) is impossible: a rank-40 summand M with M' = 3M* gives either M' = M (min 16
+at the denominator-three cusp contradicts the forced coefficient identity g_3 - 120 g_0 = -12040/27) or a 3-modular
+rank-40 lattice C with min >= 6 that would need >= 108 240 vectors of norm 6, while its level-3 theta series allows
+<= 60 060.  Hence **no faithful action of C11 x C3^2**.  Checked here: `python3 -B verify_c11e2.py` reproduces
+`verification.log` (exact rational arithmetic).  The modular-forms argument was read for structure, not re-derived.
