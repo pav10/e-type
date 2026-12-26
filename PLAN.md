@@ -1531,3 +1531,21 @@ because unbalanced embeddings of a skew the lattice.  This is a sample, not an e
 **Not done.** A structured version: all (J, a) with a J conj(J) D_K = A for every ideal A of K+ of small norm (not only
 the Galois-stable, modular ones), using the saved class groups of 8.37; `r64_ideal_enum.py` already does this for A
 supported on the primes above 5 (`AEXP`).
+
+### 8.40 Rank 96: order-17 non-split extensions closed (26 Dec 2026)
+
+All 292 lattices of `research/rank84-rank96/lattice-lab/inputs/Ncomplete.json` (order-17 non-split extensions, rank 96,
+even unimodular) are excluded: each has an explicit vector of norm <= 8, stored with its basis in `outputs/N17/N{i}.json`
+(`N17lattices.run` asserts the norm exactly before saving).  Tally of the shortest vector found: norm 4: 4, norm 6: 3,
+norm 8: 285.  Reduction passes needed (`N17lattices.py`, then `N17strong.py BLOCK SHARD NSHARDS [LOGGLOB]`):
+
+| pass | lattices still at norm 10 afterwards |
+|---|---|
+| BKZ-32 | 268 (norms 4/8 found for 24) |
+| BKZ-50 | 192 |
+| BKZ-60 | 47 |
+| BKZ-70 | 0 |
+
+Every lattice that reached block 70 fell, most in about 2 minutes, a third in about 20.  So no even unimodular lattice of
+rank 96 with minimum 10 lies in this family; the closure is unconditional given the completeness of `Ncomplete.json`
+(taken from the snapshot, not re-derived here).  Logs: `logs/N17*.log`.
