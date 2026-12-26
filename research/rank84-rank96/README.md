@@ -34,6 +34,7 @@ Cloud installation paths. Use your GAP installation for those scripts.
 
 ## Rank 84
 
+- A follow-up excludes faithful actions of `PSL₂(8)` and `PSL₂(8).3` on the target. [Proofs and verifiers](r84-psl8/README.md)
 - The character-table audit covers the supplied 1,442 rows. A smaller projection replaced the large PARI kernel calculation for `SL₂(43)`. [Audit](lattice-certificates/proofs/screen84.md) · [Projection](lattice-certificates/sl43.py)
 - The separate order-three dilation check on seven Coxeter–Todd blocks checked 343 moment triples in one case. Of 958,707 representatives in the other case, 1,756 passed the local tests and 1,734 failed the normalizer condition. The remaining 22 had norm-12 witnesses. The full account of the reduction is pending. The order-four experiment left eight entries without a witness and its modularity filter is unfinished. [Dilation log](lattice-lab/logs/verify_dilation7.log) · [Order-four log](lattice-lab/logs/B4process.log)
 - The order-43 search with an order-three normalizer stopped in round 0 with 1,057,496 distinct traversal labels and 307,488 processed. It flagged 460 for stabilizer checks and recorded a smallest shell of 11 pairs. It exported zero survivors. [Progress](quaternion43/progress.json) · [Search log](lattice-lab/logs/q43main.log)
