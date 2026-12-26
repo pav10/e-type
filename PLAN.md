@@ -1549,3 +1549,22 @@ norm 8: 285.  Reduction passes needed (`N17lattices.py`, then `N17strong.py BLOC
 Every lattice that reached block 70 fell, most in about 2 minutes, a third in about 20.  So no even unimodular lattice of
 rank 96 with minimum 10 lies in this family; the closure is unconditional given the completeness of `Ncomplete.json`
 (taken from the snapshot, not re-derived here).  Logs: `logs/N17*.log`.
+
+### 8.41 Rank 84: cyclotomic conductors 172 and 129 with an order-three normalizer (26 Dec 2026)
+
+User-supplied certificate, added as `research/rank84-rank96/r84-conductors/` (README, two proofs, standard-library verifiers).
+Claim: a rank-84 3-modular lattice of minimum 16 admits no automorphism of order 172 (char. poly Phi_172), resp. of order
+129 (Phi_129), together with an order-three element normalising it and acting on the order-43 subgroup by zeta -> zeta^6.
+Conductor 172: 4 Galois representatives cover all 43 twists, witness norms 12, 14, 14, 12.  Conductor 129: 18
+representatives, witness norms {4: 1, 8: 2, 10: 1, 12: 7, 14: 7}.  Scope: only these simultaneous symmetries; conductor
+172 or 129 alone is NOT excluded (relative class numbers 792 653 572 and 37 821 539 of the full fields, cf. 8.38).
+
+Checked here:
+* `bash verify_all.sh` (0.2 s) and `python3 -B verify_grams.py` (14 s, full 84-dimensional Grams: positive definite,
+  even, det 3^42, 3 G^-1 integral, the witness vector integral with the stated norm): output identical to the logs.
+* Independent PARI (bnfinit, GRH-conditional): the degree-28 fixed field E of the normaliser in Q(zeta_172) has h = 43,
+  h(E+) = 1, so h^-(E) = 43; in Q(zeta_129), h(S) = 203 (cyclic), h(S+) = 1, so h^-(S) = 203.  Both as in the proofs.
+  The full-field relative class numbers printed by `class_numbers.py` agree with agent S's values in 8.38.
+* Read both reductions (Hilbert 90 normalisation, determinant ideal, unit-norm index, kernel generator, Galois orbits):
+  no gap found; the 7-part shift by a Gauss sum (conductor 129) changes the lift of sigma, which the proof notes and which
+  is harmless for a minimum test.  Not re-derived independently beyond the class numbers above.

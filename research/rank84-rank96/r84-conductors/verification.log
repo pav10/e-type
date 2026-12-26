@@ -1,0 +1,29 @@
+Relative class numbers, degrees 28 and 4: 43 1
+Nonprincipality bound: 3358968 > 1257018
+All 43 twist classes covered by exponents (0, 1, 3, 7)
+Twist exponent 0 squared norm 12
+Twist exponent 1 squared norm 14
+Twist exponent 3 squared norm 14
+Twist exponent 7 squared norm 12
+129 character products 1 203 883 relative class numbers 37821539 203 signature rank 13 upper bound on models 1218
+172 character products 4 43 21841 relative class numbers 792653572 43 signature rank 13 upper bound on models 172
+29-component certified by the absence of nonzero vectors of norm <=28.
+a = -3   b = 0   norm = 10
+a = -2   b = 0   norm =  8
+a = -1   b = 0   norm =  8
+a =  0   b = 0   norm =  4
+a = -3   b = 1   norm = 12
+a = -2   b = 1   norm = 12
+a = -1   b = 1   norm = 14
+a =  0   b = 1   norm = 12
+a =  1   b = 1   norm = 12
+a =  2   b = 1   norm = 12
+a =  3   b = 1   norm = 12
+a = -3   b = 2   norm = 14
+a = -2   b = 2   norm = 12
+a = -1   b = 2   norm = 14
+a =  0   b = 2   norm = 14
+a =  1   b = 2   norm = 14
+a =  2   b = 2   norm = 14
+a =  3   b = 2   norm = 14
+All 18 models excluded. Witness norms {4: 1, 8: 2, 10: 1, 12: 7, 14: 7}
