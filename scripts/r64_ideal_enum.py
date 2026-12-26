@@ -49,16 +49,18 @@ def dec(c):
     return v[::-1]
 def add(c, v):
     return enc([a + b for a, b in zip(dec(c), v)])
-p0 = int(sys.argv[4]) if len(sys.argv) > 4 else next(p for p in range(m + 1, 10**6, m) if pari("isprime(%d)" % p))
+# p0: one split prime (default: the smallest) or a comma list (when the primes over one p0 do not generate Cl(K))
+p0s = [int(t) for t in sys.argv[4].split(",")] if len(sys.argv) > 4 else [next(p for p in range(m + 1, 10**6, m) if pari("isprime(%d)" % p))]
+p0 = p0s[0] if len(p0s) == 1 else p0s
 P("""
 zz = Mod(x, f);
 cj(z) = subst(lift(z), x, Mod(x, f)^(m-1));
 sg(z, a) = subst(lift(z), x, Mod(x, f)^a);
-PR = idealprimedec(K, %d);
-""" % p0)
-npr = int(pari("#PR")); assert npr == n
+PR = concat([idealprimedec(K, q) | q <- %s]);
+""" % p0s)
+npr = int(pari("#PR")); assert npr == n * len(p0s)
 dl = [[int(t) for t in pari("bnfisprincipal(K, PR[%d], 0)" % (i + 1))] if r else [] for i in range(npr)]
-print("p0 = %d: %d primes, dlogs computed, %.1f s" % (p0, npr, time.time() - t0), flush=True)
+print("p0 = %s: %d primes, dlogs computed, %.1f s" % (p0, npr, time.time() - t0), flush=True)
 def sigma_index(i, a):
     pari("pi = Mod(nfbasistoalg(K, PR[%d].gen[2]), f); spi = sg(pi, %d)" % (i + 1, a))
     js = [j for j in range(npr) if int(pari("idealval(K, lift(spi), PR[%d])" % (j + 1))) > 0]
@@ -107,14 +109,15 @@ if AEXP or CEXP:
     print("C = %s, " % (cexp if CEXP else "-") + "A exponents %s over the primes above 5; stabiliser of order %d, generators %s" % (aexp, len(Hst), gens_mod), flush=True)
 perm = {a: [sigma_index(i, a) for i in range(npr)] for a in gens_mod}
 # BFS: word for every class; Galois images along the BFS tree (sigma_a is a group automorphism of Cl(K))
-word = {0: []}; img = {a: {0: 0} for a in gens_mod}; dq = deque([0])
+perm[-1] = conj   # complex conjugation (used only for tau below)
+word = {0: []}; img = {a: {0: 0} for a in list(gens_mod) + [-1]}; dq = deque([0])
 while dq:
     c = dq.popleft()
     for i in range(npr):
         d = add(c, dl[i])
         if d not in word:
             word[d] = word[c] + [i]; dq.append(d)
-            for a in gens_mod: img[a][d] = add(img[a][c], dl[perm[a][i]])
+            for a in list(gens_mod) + [-1]: img[a][d] = add(img[a][c], dl[perm[a][i]])
 assert len(word) == h, "primes over p0 do not generate Cl(K)"
 # consistency of the Galois action (homomorphism check on all primes from a few classes)
 for a in gens_mod:
@@ -122,6 +125,22 @@ for a in gens_mod:
         for i in range(npr):
             assert img[a][add(c, dl[i])] == add(img[a][c], dl[perm[a][i]]), "Galois action not a homomorphism?"
 print("all %d classes reached, max word length %d, %.1f s" % (h, max(len(w) for w in word.values()), time.time() - t0), flush=True)
+# with C != 1, complex conjugation (not in Stab(C)) still acts: conj(C J'_c) = C J'_{tau(c)}, tau(c) = -c - 2[C]
+# (J conj(J) is principal for every J here); verified on a few classes.
+tau = None
+if CEXP:
+    # tau(c) = conj(c) + [conj C] - [C]  (conj(C J'_c) = C (conj(C)/C) conj(J'_c))
+    dC = [int(t) for t in pari("bnfisprincipal(K, CI, 0)")]
+    dCb = [int(t) for t in pari("bnfisprincipal(K, CIb, 0)")]
+    tau = lambda c: add(img[-1][c], [b - a for a, b in zip(dC, dCb)])
+    pari("cjI(I) = idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, I)[, j]), f))))))")
+    def Jof(c):
+        pari("JJ = CI"); [pari("JJ = idealmul(K, JJ, PR[%d])" % (i + 1)) for i in word[c]]
+        return pari("JJ")
+    for c in list(word)[1:4] + [0]:
+        A1 = Jof(c); A2 = Jof(tau(c))
+        assert pari("(a, b) -> bnfisprincipal(K, idealdiv(K, cjI(a), b), 0) == 0")(A1, A2), "tau check failed"
+    print("complex conjugation used as affine map tau on classes (checked)", flush=True)
 seen = set(); reps = []
 for c in sorted(word):
     if c in seen: continue
@@ -130,6 +149,9 @@ for c in sorted(word):
         y = st.pop()
         for a in gens_mod:
             z = img[a][y]
+            if z not in orb: orb.add(z); st.append(z)
+        if tau is not None:
+            z = tau(y)
             if z not in orb: orb.add(z); st.append(z)
     if os.environ.get("NOGAL"): orb = {c}
     seen |= orb; reps.append((c, len(orb)))
@@ -190,7 +212,9 @@ else:
     pari("qa = 1; bm = beta")
 pari("PI = vector(%d, i, 0)" % npr)
 for i in range(npr):
-    pari("pr = bnfisprincipal(K, idealmul(K, PR[%d], PR[%d]), 1); if(#pr[1] && pr[1] != 0, error(\"P conj P not principal\")); PI[%d] = Mod(nfbasistoalg(K, pr[2]), f)" % (i + 1, conj[i] + 1, i + 1))
+    pari("pr = bnfisprincipal(K, idealmul(K, PR[%d], PR[%d]), 1); PI[%d] = if(#pr[1] && pr[1] != 0, 0, Mod(nfbasistoalg(K, pr[2]), f))" % (i + 1, conj[i] + 1, i + 1))
+PIcls = [[int(t) for t in pari("bnfisprincipal(K, idealmul(K, PR[%d], PR[%d]), 0)" % (i + 1, conj[i] + 1))] for i in range(npr)]
+print("primes P with P conj(P) non-principal: %d of %d" % (sum(1 for v in PIcls if any(v)), npr), flush=True)
 print("generators of P conj(P) computed, %.1f s" % (time.time() - t0), flush=True)
 
 results = {"m": m, "h": h, "p0": p0, "orbits": len(reps), "a0_per_class": k_tp, "target": TARGET, "tested": 0,
@@ -209,9 +233,18 @@ for idx, (c, osz) in enumerate(reps):
     if idx % NS != SH: continue
     if DEEP is not None and not any(c == dc for dc, _ in DEEP): continue
     w = word[c]
-    pari("J = CI; g = delta / qa")
+    # J' conj(J') must be principal (else no form); its generator from the PI, or directly if some PI is missing
+    jc = [0] * r
+    for i in w: jc = [(a + b) % d for a, b, d in zip(jc, PIcls[i], cyc)]
+    if any(jc):
+        results["no_form"] += 1; continue
+    pari("J = CI; g = delta / qa; JJ = 1")
+    direct = any(pari("PI[%d] == 0" % (i + 1)) for i in w)
     for i in w:
-        pari("J = idealmul(K, J, PR[%d]); g = g * PI[%d]" % (i + 1, i + 1))
+        pari("J = idealmul(K, J, PR[%d]); JJ = idealmul(K, JJ, idealmul(K, PR[%d], PR[%d]))" % (i + 1, i + 1, conj[i] + 1))
+        if not direct: pari("g = g * PI[%d]" % (i + 1))
+    if direct:
+        pari("pr = bnfisprincipal(K, JJ, 1); if(pr[1] != 0, error(\"JJ class\")); g = g * Mod(nfbasistoalg(K, pr[2]), f)")
     if idx < 3: pari("Jb = idealhnf(K, matconcat(vector(n, j, nfalgtobasis(K, cj(Mod(nfbasistoalg(K, idealhnf(K, J)[, j]), f)))))); if(idealhnf(K, idealmul(K, lift(g), if(AEXP_SET, AI, 1))) != idealmul(K, idealmul(K, J, Jb), K.diff), error(\"generator check failed\"))")
     ok = pari("my(w = 0, cand = [1, b1]); for(k = 1, #cand, for(j = 0, 2*m-1, my(t = zz^j * cand[k] * g); if(cj(t) == t, w = t; break(2)))); w")
     if ok == 0:
