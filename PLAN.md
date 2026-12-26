@@ -1621,3 +1621,54 @@ at the denominator-three cusp contradicts the forced coefficient identity g_3 - 
 rank-40 lattice C with min >= 6 that would need >= 108 240 vectors of norm 6, while its level-3 theta series allows
 <= 60 060.  Hence **no faithful action of C11 x C3^2**.  Checked here: `python3 -B verify_c11e2.py` reproduces
 `verification.log` (exact rational arithmetic).  The modular-forms argument was read for structure, not re-derived.
+
+### 8.45 Plan: building lattices for the remaining PSL2(7) characters (26 Dec 2026)
+
+**Why PSL2(7) is the hub.** All 48 U3(3) and all 231 U3(3).2 candidates of 8.43 restrict (GAP class fusions) to PSL2(7)
+characters in the list of 92 (`r84-nonisotypic/psl2-7/candidates.json`); the 223 PGL2(7) candidates restrict to 35 of the
+92 or to the isotypic 12 chi_7.  So closing the 92 mixed characters plus 12 chi_7 closes all four groups.  (12 chi_7 for
+the bare group L3(2) is not a row of the isotypic screen `screen84.csv`; it is treated here as candidate 93.)
+
+**Notation.** S = PSL2(7), P = C7, B = N_S(P) = 7:3 = P<y>, w an involution inverting the torus (S = B u BwB).  Character
+(t, a, b, d, k) on (1, 3+3bar, 6, 7, 8); known: t + d + 2k = 12, k = a + b - t, b >= t, k != 1; L (x) Z_7 is projective,
+hence isomorphic to P_1^t + P_3^a + P_5^(b-t) + P_7^d (PIMs 1+6, 3+3bar+8, 6+8, 7): the 7-adic module is determined.
+F = L^P = sqrt(7) K with K Coxeter-Todd, pi_F(L) = F/7.  There are 29 distinct triples (t, d, k) among the 92.
+
+**Key reduction (compressed operator).**  Put Bop = 7 pi_F w |_F, an endomorphism of K.  Then
+* Bop is integral on K, self-adjoint, and Bop y = y^-1 Bop;
+* on K (x) Q it has eigenvalue 7 on the chi_1 part (rank t), -1 on the chi_7 part (rank d), and Bop^2 = 7 on the chi_8 part
+  (rank 2k, the y-moving part).  (Hecke algebra e_P QS e_P: traces of e w e are 1, -1/7, 0 and of (e w e)^2 are 1, 1/49,
+  2/7 on chi_1, chi_7, chi_8; computed from the class of w u_b, to be re-verified in GAP.)
+* The Gram matrix of Lambda_P = ZS.F (rank t + 7d + 8k, the part of L in the principal 3-block 1, 7, 8) is determined by
+  (K, y, Bop): diagonal blocks 7 G_K, off-diagonal blocks G_K y^i Bop y^j.  Lambda_P is a sublattice of L, so any vector of
+  norm < 16 in it excludes the datum (this is the mechanism of the PSL2(8) exclusions "three translates of a root").
+On N = K^y (rank t + d): Bop = 8E - 1 with E the projection on the chi_1 part, i.e. N contains N_1 + N_7 (orthogonal) with
+glue of exponent dividing 8 = [S:B], N_1 = L^S rescaled; on R (y-moving, rank 2k) Bop is a self-adjoint similarity of
+norm 7 intertwining y and y^-1.  This is a finite problem on the Coxeter-Todd lattice.
+
+**Stage 0 (hours).** GAP: verify the Hecke eigenvalues above and the analogous ones for the two classes of S4 (fixed rank
+t + b, eigenvalue -1/6 on chi_6, glue exponent | 7) and for A4, D8, S3; export class representatives y of order 1 or 3
+in Aut(CT) with fixed rank 12 - 2k (data: `psl2-7/ct.g`, 46 trace triples already tabulated).
+**Stage 1 (gate; 1-2 days).** For each of the 29 triples and (0, 12, 0): enumerate all (y, Bop) up to the centraliser of
+y in Aut(CT).  Method: backtracking on the images of a reduced basis of N and of R under C = Bop - 3 (C^2 = 16 on N) resp.
+Bop (Bop^2 = 7 on R), pruned by C^T G C = 16 G, G C symmetric, and orbit reduction for the first image; then integrality
+on K.  Fallback if the search is too wide: enumerate N_1 through its genus (rank t <= 6, level | 24, minimum >= 4).
+Output: `results/r84_psl27_stage1.json` (per triple: number of data, or "no operator": the triple is excluded).
+**Stage 2 (same code path).** Build Lambda_P for every datum, check evenness, run LLL/BKZ; a vector of norm < 16 kills the
+datum.  Record survivors with Gram matrices.  Decision point: report counts; if no datum survives for a triple, all its
+characters (and those of PGL2(7), U3(3), U3(3).2 above it) are excluded.
+**Stage 3 (chi_6 part; days).** For surviving data, L^S is known.  Enumerate Q = L^(S4) for both classes: rank t + b,
+Q contains L^S + Q_6 with glue of exponent | 7, Q_6 of rank b - (t-part) with minimum >= 16 and determinant bounded by the
+7-adic glue 7^(t + 5(b-t)) and the 2-glue; rank <= 6 lattices near the Hermite bound form a short list.  Lambda_6 = ZS.Q
+(Gram from Q and the eigenvalue -1/6).  Kill by short vectors.
+**Stage 4 (chi_3 + chi_3bar part, a > 0).** L meets V_3^a in a Hermitian Z[(1+sqrt(-7))/2]-lattice locally of the form
+(Klein lattice) (x) H, H of rank a <= 6; enumerate H with the induced minimum and determinant bounds.  21 of the 92
+characters have a = 0 and skip this stage: do those first.
+**Stage 5 (assembly).** Lambda_0 = Lambda_P + Lambda_6 + Lambda_3 has finite {2, 3, 7}-index in L.  Enumerate S-invariant
+overlattices in Lambda_0^# (MeatAxe on the p-parts; at 7 the answer is forced by projectivity), keep the even 3-modular
+ones, BKZ.  A lattice that survives BKZ-70 is a genuine candidate for the target and gets reported at once; proving
+minimum 16 would be a separate job.
+
+**Expectation.** Stage 1-2 is cheap and decides most triples: either no integral operator exists or Lambda_P is short.
+The method is the user's own (compressed operators), applied uniformly.  It is primarily an exclusion engine; a positive
+outcome needs a datum to survive all five stages.
