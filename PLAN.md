@@ -1767,3 +1767,24 @@ modes the 22 U3(3) survivors are unchanged (one rank-30 theta list loses a value
 gluing, not Hermite.  Correction to `archive/CAMPAIGN_BRIEF.md`: the LP values for gamma_44 and gamma_48 quoted there as
 "certified" come from numerical data whose positivity was not verified by its authors; do not use them for exclusions.
 Status of U3(3)/U3(3).2 after 8.46-8.51: U3(3) 22 characters, U3(3).2 30 mixed rows (253 radical vectors) + 5 isotypic.
+
+### 8.52 PSL2(7) step B: the compressed operator on Coxeter-Todd; five k = 3 triples excluded (26 Dec 2026)
+
+`research/rank84-rank96/r84-nonisotypic/psl2-7-operator/` (README there).  Question: for which (t, d, k) does K =
+Coxeter-Todd carry T integral, self-adjoint, T y = y^-1 T (y of order 3 in Aut K, trace 12 - 3k), T = 8E - 1 on
+N = K^y (E of rank t), T^2 = 7 on R = K cap ker(1+y+y^2), and q(x) = 7|x|^2 - (x,Tx) >= 8 off the 7-eigenspace?
+Complete enumeration per class of y (7 classes of order 3 in Aut K, all real, checked in GAP): T_N from X = T_N - 3
+with X^2 = 16 by row backtracking; T_R from its image S = T(R), a Lagrangian 7R < S < R split along pi = 3 + omega
+(116 / 3652 / 285 704 choices for k = 3 / 4 / 5; for k = 5, t in {0,2} via C(y)-orbits, 394 orbits); glue matched on
+K/(N+R) (3-elementary); q computed on K.
+**Result:** k = 3 kills (0,6,3), (1,5,3), (5,1,3), (6,0,3) (no integral T at all) and (4,2,3) (integral T exist,
+none with q >= 8).  Every k = 4, 5, 6 triple and (2,4,3), (3,3,3) has an operator with q >= 8; so do the even-t
+k = 0 triples and (0,8,2), (2,6,2), (4,4,2) (built from Aut(K) involutions c inverting y: T = c(3+y) + 1+y+y^2).
+Open: k = 0 with t = 3, 5; k = 2 with t = 1, 3, 5, 6 (pruned search running, `log_k2.txt`).
+Checks: a direct T_R search gives the same 6048 operators for k = 3; an independent mod-3 hash of C^-1 D C gives
+integral glued operators only for t = 2, 3, 4; for t = 4 every gluing T_N has an explicit n with 0 < q(n) <= 6.
+A 4-design moment test (minimal and norm-6 shells of K) excludes nothing.
+**Effect:** PSL2(7) characters 92 -> 78 (14 removed).  U3(3): 22 -> 16 (rows 1, 11, 13, 15, 20, 21 of
+`u3-3/lattice-tests/remaining.json`; fusion-independent).  U3(3).2: 30 mixed rows -> 26 (rows 21, 24, 28, 30).
+Side result: order-43 traversal round 1 finished (1 223 314 classes, 657 flagged, smallest shell 11 pairs, no
+survivor); round 2 started.

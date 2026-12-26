@@ -1,0 +1,14 @@
+|Aut K| = 78382080
+order-3 classes: 7  representatives found per class: [ 1, 1, 1, 1, 1, 1, 1 
+ ]  identity present: true
+  class size 2  trace -6  fixed rank 0  index in classes.json 1
+  class size 10080  trace 0  fixed rank 4  index in classes.json 2
+  class size 6720  trace -3  fixed rank 2  index in classes.json 3
+  class size 3360  trace 6  fixed rank 8  index in classes.json 4
+  class size 120960  trace 0  fixed rank 4  index in classes.json 5
+  class size 1120  trace 3  fixed rank 6  index in classes.json 6
+  class size 560  trace -6  fixed rank 0  index in classes.json 7
+
+real	0m4.502s
+user	0m4.427s
+sys	0m0.060s

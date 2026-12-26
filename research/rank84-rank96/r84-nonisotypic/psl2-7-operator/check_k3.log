@@ -1,0 +1,10 @@
+Lagrangian method: 6048 operators (1s)
+direct method: 6048 operators; same set: True (7s)
+t=0: T_N = -1: integral glued operators 0 of 6048
+t=6: T_N = 7: integral glued operators 0 of 6048
+integral glued operators per t (no q condition): {0: 0, 1: 0, 2: 816480, 3: 9688896, 4: 816480, 5: 0, 6: 0}
+t=4: 1620 gluing T_N; witnesses with 0 < q < 8 among vectors of norm <= 16 found for all but 0; largest witness q = 6
+
+real	4m50.970s
+user	4m49.380s
+sys	0m0.212s

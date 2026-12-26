@@ -1,0 +1,11 @@
+class 6 k=3: 15283 T_N, t-distribution {0: 1, 1: 438, 2: 9787, 3: 4668, 4: 352, 5: 36, 6: 1}  (279s)
+   R: min 4, 116 Lagrangians, 116 with min 7*min(R), 6048 operators T_R (280s)
+   q>=8 on N: 4646 T_N {0: 1, 1: 198, 2: 2475, 3: 1620, 4: 315, 5: 36, 6: 1}; q>=8 on R: 6048 T_R
+   glue-compatible pairs per t: {2: 163296, 3: 108864}
+   t=0 d=6: 0 glued operators (0 q-tested); q-min values {}
+   t=1 d=5: 0 glued operators (0 q-tested); q-min values {}
+   t=2 d=4: 163296 glued operators (50 q-tested); q-min values {8: 50}
+   t=3 d=3: 108864 glued operators (50 q-tested); q-min values {9: 50}
+   t=4 d=2: 0 glued operators (0 q-tested); q-min values {}
+   t=5 d=1: 0 glued operators (0 q-tested); q-min values {}
+   t=6 d=0: 0 glued operators (0 q-tested); q-min values {}
