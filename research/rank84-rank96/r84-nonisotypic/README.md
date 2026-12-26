@@ -10,7 +10,7 @@ using at least two distinct constituent orbits for the named group.
 |---|---:|---:|
 | PSL₂(7) | 293 | 92 |
 | PGL₂(7) | 5,449 | 223 |
-| U₃(3) | 118 | 48 |
+| U₃(3) | 118 | 22 |
 | U₃(3).2 | 3,190 | 231 |
 | SL₂(7) | 362 | 0 |
 | Isoclinic(2.L3(2).2) | 2,790 | 0 |
@@ -19,7 +19,9 @@ using at least two distinct constituent orbits for the named group.
   with GAP row labels. [Proof and results](psl2-7/README.md) · [Candidate rows](psl2-7/candidates.json)
 - The U₃(3) and U₃(3).2 lists also record the allowed characteristic-three
   composition vectors. The final compression test removes one row
-  from each group. [Proof and results](u3-3/mixed-u3.md) · [Compression test](u3-3/supplement/compression.md) · [Candidate rows](u3-3/final-candidates.json)
+  from each group. [Proof and results](u3-3/mixed-u3.md) · [Compression test](u3-3/supplement/compression.md) · [Character-screen candidates](u3-3/final-candidates.json)
+  The lattice-level follow-up excludes 26 of the 48 mixed base characters.
+  [Lattice proofs and verifiers](u3-3/lattice-tests/README.md) · [22 remaining base characters](u3-3/lattice-tests/remaining.json)
 - The two central-cover exclusions are complete. The last SL₂(7)
   character yields 16 rank-24 models. Ten have norm-six witnesses
   immediately, and the other six each fail all 126 compatible

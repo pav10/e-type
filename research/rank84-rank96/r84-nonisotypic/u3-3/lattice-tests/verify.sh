@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 earlier=$(realpath "${1:?Provide the prior rank84-nonisotypic directory}")
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 python_command=${2:-python3}
 gap_command=${3:-}
 work_dir=$(mktemp -d)

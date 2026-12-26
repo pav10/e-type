@@ -3,7 +3,7 @@
 A positive definite integral 3-modular lattice of rank 84 and minimum
 squared norm 16 cannot have any of 26 characters on the previous
 48-character list. The other 22 pass these tests.
-[Prior list](/workspace/rank84-nonisotypic/u3-3/final-candidates.json) ·
+[Prior list](../final-candidates.json) ·
 [Remaining characters](remaining.json) · [Per-character results](verification.log)
 
 ## Involution eigenspaces and the quaternion group
@@ -116,7 +116,7 @@ Run with Python assertions enabled, NumPy and cypari2. The optional
 third argument runs the group checks in GAP with PrimGrp.
 
 ```bash
-bash verify.sh /path/to/rank84-nonisotypic /path/to/python /path/to/gap
+bash verify.sh ../.. /path/to/python /path/to/gap
 ```
 
 Output row numbers are zero-based in the previous final U₃(3) list.
