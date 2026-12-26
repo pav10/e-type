@@ -2074,3 +2074,7 @@ at 85,1 110 tested 4212 t 5269.59
 at 85,1 120 tested 4242 t 5315.21
 at 85,1 130 tested 4272 t 5349.23
 at 85,1 140 tested 4302 t 5388.66
+done 85,1 150 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 86,0 order 24 from 0
+at 86,0 0 tested 4332 t 5421.96
+at 86,0 10 tested 4362 t 5462.11
