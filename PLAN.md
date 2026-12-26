@@ -1571,7 +1571,7 @@ Checked here:
 
 ### 8.42 Rank 84: mixed (non-isotypic) group actions, PSL2(8) closed (26 Dec 2026)
 
-User-supplied, added under `research/rank84-rank96/`:
+User-supplied, under `research/rank84-rank96/` (`r84-mixed/` added by me; `r84-psl8/` committed by the user):
 * `r84-mixed/`: screen of sums of >= 2 distinct rational Galois orbits for nine tables (L3(2), L3(2).2, 2.L3(2),
   2.L3(2).2, Isoclinic(2.L3(2).2), L2(8), L2(8).3, U3(3), U3(3).2) by prime-order fixed ranks and the 42-dimensional
   Brauer split at 3; proof that every faithful action of 2.L3(2).2 (order 672) is excluded (`cover672.md`), any sum of
@@ -1579,10 +1579,10 @@ User-supplied, added under `research/rank84-rank96/`:
   whose centraliser has no extra central element of order 3 or 4; completeness of q43graph needs a mass argument) and a
   short proof that no element of order 77 exists.  Survivor counts (characters, not lattices) after both tests:
   L3(2) 293, L3(2).2 5449, 2.L3(2) 362, 2.L3(2).2 0, Isoclinic 2790, L2(8) 11, L2(8).3 30, U3(3) 118, U3(3).2 3190.
-* `r84-psl8-mixed/`: the five mixed PSL2(8) characters left by further tests ((0,3,3,0,0), (0,6,2,0,0), (0,2,0,2,2),
+* `r84-psl8/` (the user's commit ab5833f): the five mixed PSL2(8) characters left by further tests ((0,3,3,0,0), (0,6,2,0,0), (0,2,0,2,2),
   (2,1,1,0,2), (2,4,0,0,2) in degrees (1,7,21,8,27)) are excluded (`mixed-k0.md`, `k2.md`); all twelve PSL2(8).3
   characters restrict to three of them.
-* `r84-psl8-isotypic/`: the isotypic PSL2(8) character (0,0,4,0,0) is excluded (seven Coxeter-Todd blocks, exhaustive
+* `r84-psl8/isotypic/`: the isotypic PSL2(8) character (0,0,4,0,0) is excluded (seven Coxeter-Todd blocks, exhaustive
   glue test over 2 x 5 713 920 choices, plus an independent root-graph check).
 So **PSL2(8) and PSL2(8).3 cannot act faithfully** on the target, in any representation.
 
