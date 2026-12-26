@@ -590,3 +590,225 @@ new signature 142 12 4488 [24, 3, 1, 1] 519.5
 class 142 order 6 shell 12 bound 12 vectors 4488 roots 0 mass 16.57392 goal 25.05324 t 519.51 cpu 519.44
 at 61,0 30 tested 882 t 522.28
 at 61,0 20 tested 1479 t 943.45
+new signature 144 12 4800 [24, 1, 1, 2] 950.4
+class 144 order 8 shell 8 bound 12 vectors 4800 roots 0 mass 16.04281 goal 25.05324 t 950.4 cpu 950.17
+new signature 143 12 5280 [24, 3, 1, 2] 543.0
+class 143 order 12 shell 8 bound 12 vectors 5280 roots 0 mass 16.65725 goal 25.05324 t 543.06 cpu 542.92
+done 61,0 40 orbits new 9 total 144 mass 301745563543/18114969600 open 27203/3240
+visiting 94,1 order 1536 from 0
+at 94,1 0 tested 912 t 552.12
+new signature 145 12 4872 [24, 1, 1, 1] 965.1
+class 145 order 2 shell 12 bound 12 vectors 4872 roots 0 mass 16.54281 goal 25.05324 t 965.1 cpu 964.86
+new signature 146 12 4488 [24, 3, 1, 1] 972.3
+class 146 order 6 shell 12 bound 12 vectors 4488 roots 0 mass 16.70948 goal 25.05324 t 972.37 cpu 972.13
+at 61,0 30 tested 1509 t 975.84
+at 94,1 10 tested 942 t 574.01
+done 94,1 18 orbits new 0 total 144 mass 301745563543/18114969600 open 27203/3240
+visiting 3,1 order 1296 from 0
+at 3,1 0 tested 966 t 577.03
+new signature 144 12 5664 [192, 1, 1, 1] 587.5
+class 144 order 48 shell 12 bound 12 vectors 5664 roots 0 mass 16.67808 goal 25.05324 t 587.56 cpu 587.43
+new signature 145 12 5808 [48, 2, 1, 2] 589.1
+class 145 order 32 shell 8 bound 12 vectors 5808 roots 0 mass 16.70933 goal 25.05324 t 589.1 cpu 588.97
+at 3,1 10 tested 996 t 591.26
+new signature 146 8 576 [576, 6, 4, 2] 593.4
+class 146 order 6912 shell 8 bound 8 vectors 576 roots 0 mass 16.70948 goal 25.05324 t 593.55 cpu 593.42
+done 61,0 40 orbits new 6 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 108,1 order 1536 from 0
+at 108,1 0 tested 1539 t 1005.68
+at 3,1 20 tested 1026 t 603.02
+at 108,1 10 tested 1569 t 1025.49
+done 108,1 18 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 3,1 order 1296 from 0
+at 3,1 0 tested 1593 t 1028.27
+at 3,1 30 tested 1056 t 625.68
+at 3,1 10 tested 1623 t 1042.16
+at 3,1 40 tested 1086 t 637.39
+done 3,1 43 orbits new 3 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 146,0 order 6912 from 0
+at 146,0 0 tested 1095 t 640.38
+at 3,1 20 tested 1653 t 1053.28
+at 3,1 30 tested 1683 t 1074.73
+at 146,0 10 tested 1125 t 664.94
+done 146,0 11 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 146,1 order 6912 from 0
+at 146,1 0 tested 1128 t 665.12
+at 3,1 40 tested 1713 t 1086.88
+done 3,1 43 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 4,1 order 1296 from 0
+at 4,1 0 tested 1722 t 1091.68
+at 146,1 10 tested 1158 t 682.36
+done 146,1 11 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 4,1 order 1296 from 0
+at 4,1 0 tested 1161 t 684.48
+at 4,1 10 tested 1752 t 1108.22
+at 4,1 10 tested 1191 t 700.47
+at 4,1 20 tested 1782 t 1125.3
+at 4,1 20 tested 1221 t 717.73
+done 4,1 29 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 99,1 order 1296 from 0
+done 4,1 29 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 90,1 order 1296 from 0
+at 99,1 0 tested 1809 t 1136.22
+at 90,1 0 tested 1248 t 727.26
+at 90,1 10 tested 1278 t 742.7
+at 99,1 10 tested 1839 t 1154.8
+done 90,1 19 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 77,0 order 384 from 0
+new signature 147 8 192 [192, 2, 96, 2] 756.9
+class 147 order 256 shell 8 bound 8 vectors 192 roots 0 mass 16.71338 goal 25.05324 t 757.23 cpu 757.16
+at 77,0 0 tested 1305 t 757.26
+done 99,1 19 orbits new 0 total 147 mass 302691672343/18114969600 open 865081/103680
+visiting 88,0 order 384 from 0
+new signature 147 8 192 [192, 2, 96, 2] 1169.9
+class 147 order 256 shell 8 bound 8 vectors 192 roots 0 mass 16.71338 goal 25.05324 t 1170.19 cpu 1169.97
+at 88,0 0 tested 1866 t 1170.23
+new signature 148 12 5040 [24, 3, 1, 2] 785.6
+class 148 order 24 shell 8 bound 12 vectors 5040 roots 0 mass 16.75505 goal 25.05324 t 785.62 cpu 785.55
+at 77,0 10 tested 1335 t 788.56
+new signature 148 12 5040 [24, 3, 1, 2] 1200.1
+class 148 order 24 shell 8 bound 12 vectors 5040 roots 0 mass 16.75505 goal 25.05324 t 1200.2 cpu 1199.98
+at 88,0 10 tested 1896 t 1203.21
+new signature 149 12 4776 [24, 1, 1, 1] 822.6
+class 149 order 2 shell 12 bound 12 vectors 4776 roots 0 mass 17.25505 goal 25.05324 t 822.58 cpu 822.52
+at 77,0 20 tested 1365 t 824.11
+new signature 149 12 4776 [24, 1, 1, 1] 1234.3
+class 149 order 2 shell 12 bound 12 vectors 4776 roots 0 mass 17.25505 goal 25.05324 t 1234.28 cpu 1234.06
+at 88,0 20 tested 1926 t 1235.74
+at 77,0 30 tested 1395 t 859.95
+at 88,0 30 tested 1956 t 1271.52
+at 77,0 40 tested 1425 t 892.59
+at 88,0 40 tested 1986 t 1304.48
+at 77,0 50 tested 1455 t 925.73
+at 88,0 50 tested 2016 t 1336.4
+at 77,0 60 tested 1485 t 953.63
+at 88,0 60 tested 2046 t 1364.49
+done 77,0 69 orbits new 3 total 150 mass 312574709143/18114969600 open 202129/25920
+visiting 72,0 order 324 from 0
+done 88,0 69 orbits new 3 total 150 mass 312574709143/18114969600 open 202129/25920
+visiting 84,0 order 324 from 0
+at 72,0 0 tested 1512 t 963.13
+at 84,0 0 tested 2073 t 1373.25
+new signature 150 12 4680 [24, 1, 1, 1] 1377.4
+class 150 order 2 shell 12 bound 12 vectors 4680 roots 0 mass 17.75505 goal 25.05324 t 1377.45 cpu 1377.24
+new signature 150 12 4680 [24, 1, 1, 1] 967.6
+class 150 order 2 shell 12 bound 12 vectors 4680 roots 0 mass 17.75505 goal 25.05324 t 967.62 cpu 967.53
+new signature 151 12 4800 [24, 1, 1, 1] 1378.1
+class 151 order 2 shell 12 bound 12 vectors 4800 roots 0 mass 18.25505 goal 25.05324 t 1378.16 cpu 1377.95
+new signature 151 12 4800 [24, 1, 1, 1] 968.3
+class 151 order 2 shell 12 bound 12 vectors 4800 roots 0 mass 18.25505 goal 25.05324 t 968.32 cpu 968.23
+new signature 152 12 4488 [24, 1, 1, 1] 1378.7
+class 152 order 2 shell 12 bound 12 vectors 4488 roots 0 mass 18.75505 goal 25.05324 t 1378.72 cpu 1378.51
+new signature 152 12 4488 [24, 1, 1, 1] 969.0
+class 152 order 2 shell 12 bound 12 vectors 4488 roots 0 mass 18.75505 goal 25.05324 t 968.99 cpu 968.9
+at 72,0 10 tested 1542 t 981.62
+at 84,0 10 tested 2103 t 1391.95
+new signature 153 12 5112 [24, 2, 1, 1] 984.7
+class 153 order 48 shell 8 bound 12 vectors 5112 roots 0 mass 18.77588 goal 25.05324 t 984.77 cpu 984.68
+new signature 153 12 5112 [24, 2, 1, 1] 1395.1
+class 153 order 48 shell 8 bound 12 vectors 5112 roots 0 mass 18.77588 goal 25.05324 t 1395.19 cpu 1394.98
+new signature 154 12 4896 [24, 1, 1, 2] 993.0
+class 154 order 4 shell 8 bound 12 vectors 4896 roots 0 mass 19.02588 goal 25.05324 t 993.04 cpu 992.96
+new signature 154 12 4896 [24, 1, 1, 2] 1404.2
+class 154 order 4 shell 8 bound 12 vectors 4896 roots 0 mass 19.02588 goal 25.05324 t 1404.24 cpu 1404.04
+at 72,0 20 tested 1572 t 1000.33
+at 84,0 20 tested 2133 t 1411.21
+at 84,0 30 tested 2163 t 1430.88
+at 72,0 30 tested 1602 t 1021.32
+new signature 155 12 4848 [24, 1, 1, 1] 1438.9
+class 155 order 6 shell 12 bound 12 vectors 4848 roots 0 mass 19.19255 goal 25.05324 t 1438.97 cpu 1438.79
+new signature 155 12 4848 [24, 1, 1, 1] 1029.6
+class 155 order 6 shell 12 bound 12 vectors 4848 roots 0 mass 19.19255 goal 25.05324 t 1029.61 cpu 1029.53
+at 84,0 40 tested 2193 t 1446.57
+at 72,0 40 tested 1632 t 1037.92
+at 84,0 50 tested 2223 t 1466.67
+at 72,0 50 tested 1662 t 1058.09
+done 84,0 54 orbits new 6 total 156 mass 347672462743/18114969600 open 151909/25920
+visiting 102,0 order 288 from 0
+done 72,0 54 orbits new 6 total 156 mass 347672462743/18114969600 open 151909/25920
+visiting 107,0 order 288 from 0
+at 102,0 0 tested 2235 t 1473.7
+at 107,0 0 tested 1674 t 1068.25
+at 102,0 10 tested 2265 t 1489.3
+new signature 156 12 5064 [24, 1, 1, 1] 1508.1
+class 156 order 4 shell 12 bound 12 vectors 5064 roots 0 mass 19.44255 goal 25.05324 t 1508.1 cpu 1507.43
+at 102,0 20 tested 2295 t 1509.3
+at 107,0 10 tested 1704 t 1105.33
+new signature 157 12 4800 [48, 1, 1, 1] 1519.6
+class 157 order 8 shell 12 bound 12 vectors 4800 roots 0 mass 19.56755 goal 25.05324 t 1519.65 cpu 1518.84
+new signature 156 12 4800 [48, 1, 1, 1] 1113.3
+class 156 order 8 shell 12 bound 12 vectors 4800 roots 0 mass 19.31755 goal 25.05324 t 1113.32 cpu 1112.8
+new signature 157 12 5064 [24, 1, 1, 1] 1117.0
+class 157 order 4 shell 12 bound 12 vectors 5064 roots 0 mass 19.56755 goal 25.05324 t 1117.01 cpu 1116.44
+at 102,0 30 tested 2325 t 1528.38
+at 102,0 40 tested 2355 t 1545.68
+at 102,0 50 tested 2385 t 1560.96
+at 107,0 20 tested 1734 t 1154.31
+at 102,0 60 tested 2415 t 1570.18
+done 102,0 64 orbits new 2 total 158 mass 354465576343/18114969600 open 142189/25920
+visiting 26,1 order 768 from 0
+at 26,1 0 tested 2427 t 1573.72
+at 26,1 10 tested 2457 t 1592.42
+at 107,0 30 tested 1764 t 1203.65
+at 26,1 20 tested 2487 t 1614.55
+done 26,1 30 orbits new 0 total 158 mass 354465576343/18114969600 open 142189/25920
+visiting 147,0 order 256 from 0
+at 147,0 0 tested 2517 t 1625.94
+new signature 158 12 4896 [48, 1, 1, 1] 1630.3
+class 158 order 8 shell 12 bound 12 vectors 4896 roots 0 mass 19.69255 goal 25.05324 t 1630.35 cpu 1627.35
+new signature 159 12 4488 [24, 1, 1, 1] 1637.6
+class 159 order 4 shell 12 bound 12 vectors 4488 roots 0 mass 19.94255 goal 25.05324 t 1637.68 cpu 1634.46
+new signature 160 12 4704 [24, 1, 1, 1] 1640.0
+class 160 order 4 shell 12 bound 12 vectors 4704 roots 0 mass 20.19255 goal 25.05324 t 1640.06 cpu 1636.83
+new signature 161 12 4416 [48, 1, 1, 1] 1643.8
+class 161 order 8 shell 12 bound 12 vectors 4416 roots 0 mass 20.31755 goal 25.05324 t 1643.83 cpu 1640.44
+new signature 162 12 5184 [48, 1, 1, 1] 1645.5
+class 162 order 8 shell 12 bound 12 vectors 5184 roots 0 mass 20.44255 goal 25.05324 t 1645.53 cpu 1642.03
+at 107,0 40 tested 1794 t 1244.27
+new signature 163 12 4752 [48, 1, 1, 1] 1664.9
+class 163 order 4 shell 12 bound 12 vectors 4752 roots 0 mass 20.69255 goal 25.05324 t 1664.99 cpu 1661.37
+at 147,0 10 tested 2547 t 1665.03
+at 147,0 20 tested 2577 t 1689.62
+at 107,0 50 tested 1824 t 1280.69
+new signature 164 12 4752 [48, 1, 1, 1] 1702.8
+class 164 order 4 shell 12 bound 12 vectors 4752 roots 0 mass 20.94255 goal 25.05324 t 1702.8 cpu 1698.4
+at 107,0 60 tested 1854 t 1304.79
+done 107,0 64 orbits new 2 total 158 mass 354465576343/18114969600 open 142189/25920
+visiting 26,1 order 768 from 0
+at 26,1 0 tested 1866 t 1305.68
+at 147,0 30 tested 2607 t 1717.42
+at 26,1 10 tested 1896 t 1323.88
+at 147,0 40 tested 2637 t 1750.68
+at 26,1 20 tested 1926 t 1347.36
+done 26,1 30 orbits new 0 total 158 mass 354465576343/18114969600 open 142189/25920
+visiting 147,0 order 256 from 0
+at 147,0 0 tested 1956 t 1358.29
+new signature 158 12 4896 [48, 1, 1, 1] 1361.7
+class 158 order 8 shell 12 bound 12 vectors 4896 roots 0 mass 19.69255 goal 25.05324 t 1361.79 cpu 1356.4
+new signature 159 12 4488 [24, 1, 1, 1] 1369.1
+class 159 order 4 shell 12 bound 12 vectors 4488 roots 0 mass 19.94255 goal 25.05324 t 1369.1 cpu 1363.54
+new signature 160 12 4704 [24, 1, 1, 1] 1371.2
+class 160 order 4 shell 12 bound 12 vectors 4704 roots 0 mass 20.19255 goal 25.05324 t 1371.22 cpu 1365.62
+at 147,0 50 tested 2667 t 1784.45
+new signature 161 12 4416 [48, 1, 1, 1] 1375.0
+class 161 order 8 shell 12 bound 12 vectors 4416 roots 0 mass 20.31755 goal 25.05324 t 1375.08 cpu 1369.34
+new signature 162 12 5184 [48, 1, 1, 1] 1376.7
+class 162 order 8 shell 12 bound 12 vectors 5184 roots 0 mass 20.44255 goal 25.05324 t 1376.76 cpu 1370.93
+new signature 165 12 4656 [48, 1, 1, 1] 1794.4
+class 165 order 4 shell 12 bound 12 vectors 4656 roots 0 mass 21.19255 goal 25.05324 t 1794.47 cpu 1788.04
+new signature 163 12 4752 [48, 1, 1, 1] 1397.0
+class 163 order 4 shell 12 bound 12 vectors 4752 roots 0 mass 20.69255 goal 25.05324 t 1397.03 cpu 1391.01
+at 147,0 10 tested 1986 t 1397.06
+at 147,0 60 tested 2697 t 1813.36
+done 147,0 63 orbits new 8 total 166 mass 383902401943/18114969600 open 100069/25920
+visiting 62,0 order 240 from 0
+at 62,0 0 tested 2706 t 1822.56
+new signature 166 12 4512 [48, 1, 1, 1] 1825.5
+class 166 order 4 shell 12 bound 12 vectors 4512 roots 0 mass 21.44255 goal 25.05324 t 1825.57 cpu 1818.49
+at 147,0 20 tested 2016 t 1420.52
+new signature 164 12 4752 [48, 1, 1, 1] 1434.7
+class 164 order 4 shell 12 bound 12 vectors 4752 roots 0 mass 20.94255 goal 25.05324 t 1434.73 cpu 1427.93
+at 62,0 10 tested 2736 t 1858.82
+at 147,0 30 tested 2046 t 1449.04
+at 62,0 20 tested 2766 t 1892.02
+at 147,0 40 tested 2076 t 1482.15
