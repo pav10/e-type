@@ -1758,3 +1758,12 @@ every even 3-elementary rank-16 lattice of determinant 3^4 has N1 = 48 + 9 M1 >=
 case with oddity 0 dies by a shadow argument; only odd with oddity 4 rests on Cohn-Elkies alone.  All remaining rows
 keep >= 4 bits of slack in every cyclic part, so further theta work on these parts is not expected to pay.  The PSL2(7)
 glue test rerun with Cohn-Elkies constants: unchanged (1 exclusion).  Details: `r84-nonisotypic/u3-3/extension-cyclic/README.md`.
+
+### 8.51 Cohn-Elkies constants in the U3(3) tests (26 Dec 2026)
+
+`research/rank84-rank96/r84-nonisotypic/u3-3/hermite-rerun/` reruns the user's U3(3) lattice tests with exact gamma_24 and
+Cohn-Elkies constants (rigorous) and, as a sensitivity test only, with the numerical LP values in ranks 40-48.  In both
+modes the 22 U3(3) survivors are unchanged (one rank-30 theta list loses a value).  The binding conditions are theta and
+gluing, not Hermite.  Correction to `archive/CAMPAIGN_BRIEF.md`: the LP values for gamma_44 and gamma_48 quoted there as
+"certified" come from numerical data whose positivity was not verified by its authors; do not use them for exclusions.
+Status of U3(3)/U3(3).2 after 8.46-8.51: U3(3) 22 characters, U3(3).2 30 mixed rows (253 radical vectors) + 5 isotypic.
