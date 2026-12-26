@@ -465,7 +465,7 @@ field F_q).  Hence Σ_(𝔭 inert) a_𝔭 ≡ (r/2)(q − 1)/2 (mod 2): Lemma D 
       "ℚ(ζ₄₃)/E up to units; as h(ℚ(ζ₄₃)) = 211 is prime to 21·2 this forces M ≅ (𝔓^11, Tr(x ȳ)/43), the Craig lattice A₄₂^(11) (minimum ≥ 22 by Craig's "
       "bound; a vector of norm 22 is found).  (ii) Every G-lattice in W₂ is M ⊗_O Λ, Λ an O-lattice of rank 2, and every invariant form is h_M ⊗ h_Λ, "
       "h_Λ Hermitian (O_𝔭G maps onto End(M_𝔭) for all 𝔭).  (iii) (M ⊗ Λ)^# = M ⊗ Λ', Λ' = (√−43)⁻¹Λ^(#h); determinant p^42 with p inert in E "
-      "(p = 3, 5, 7 are) ⇔ Λ'/Λ ≅ O/pO; then (Λ, Tr h_Λ) is an even ℤ-lattice of rank 4 and determinant p², so for p ≤ 7 its minimum is 2 "
+      "(p = 3, 5, 7, 19 are) ⇔ Λ'/Λ ≅ O/pO; then (Λ, Tr h_Λ) is an even ℤ-lattice of rank 4 and determinant p², so for p ≤ 7 its minimum is 2 "
       "(Hermite: ≤ √2·√p < 4), Λ = Oe₁ ⊕ Oe₂ with Gram matrix [[1, b], [b̄, c]], b = r/√−43, r² ≡ −p (mod 43), c = (r² + p)/43: **unique up to "
       "isometry**.  So for each p ∈ {3, 5, 7} there is exactly one PSL₂(43)-invariant lattice L_p of determinant p^42 in W₂, the rank-2 Hermitian "
       "ℤ[ζ₄₃]-lattice 𝔓^11 ⊕ 𝔓^11 with form [[1, b], [b̄, c]]/43, and min L_p ≤ min M = 22 (pure tensors).  [proved, given the quoted facts in (i)]")
@@ -473,30 +473,43 @@ field F_q).  Hence Σ_(𝔭 inert) a_𝔭 ≡ (r/2)(q − 1)/2 (mod 2): Lemma D 
     if os.path.exists(tp):
         td = json.load(open(tp))
         P("")
-        P("  Computed (`scripts/r84_psl43_tensor.py`, results/r84_psl43_tensor.json; Gram matrices exact, lattices verified even, of determinant "
-          "p^(rank/2) and p-elementary; short vectors exact):"); P("")
-        P("  | q (group PSL₂(q)) | level p | rank | M | Λ | minimum of L_p | needed by the targets |"); P("  |---|---|---|---|---|---|---|")
-        need = {(43, 3): "16 for (3; 42; 16, 16): **excluded**", (43, 5): "22 for (5; 42; 22, 22): **excluded**", (43, 7): "≥ 24 for the three (7; 42; ·, ·): **excluded**",
-                (7, 3): "control: extremal 3-modular rank 12 has minimum 4 — L is the Coxeter–Todd lattice", (19, 3): "control: extremal 3-modular rank 36 would be 8"}
-        for key, v in sorted(td.items(), key=lambda kv: tuple(map(int, kv[0].split(",")))):
-            q_, lv = map(int, key.split(","))
-            mn = ("= %d (exact, kissing number %d)" % (v["min_exact"], v["kissing"])) if "min_exact" in v else "≤ %d (exact vector; BKZ stages %s)" % (v["min_upper"], v["bkz_stages"])
-            P("  | %d | %d | %d | A_%d^(%d) | [[1, %d/√−%d], [·, %d]] | %s | %s |" % (q_, lv, v["rank"], q_ - 1, v["m"], v["r"], q_, v["c"], mn, need.get((q_, lv), "–")))
+        P("  (iv) General inert p (needed for p = 19): the minimum 2a of (Λ, Tr h_Λ) satisfies 2a ≤ γ₄·√p = √(2p), a minimal vector e₁ spans a direct "
+          "summand (class number 1), so Λ has Gram matrix [[a, b], [b̄, c]] with 1 ≤ a ≤ √(2p)/2, b = β/√−43, β ∈ O modulo a√−43·O, 43ac − N(β) = p: a "
+          "finite list containing every isometry class (enumerated by `scripts/r84_psl43_tensor.py enum 43 p NEED`).  Each L = M ⊗_O Λ is p-modular "
+          "(L^# ≅ M ⊗ Λ̄ rescaled by 1/p, and complex conjugation of 𝔓^11 identifies M̄ with M), so a target (p; 42; m, m') needs min L ≥ max(m, m') ≥ √(84p).  [proved]")
         P("")
-        assert td["43,3"]["min_upper"] < 16 and td["43,5"]["min_upper"] < 22 and td["43,7"]["min_upper"] <= 22
+        P("  Computed (`scripts/r84_psl43_tensor.py`, results/r84_psl43_tensor.json; Gram matrices exact, every lattice verified even, of determinant "
+          "p^(rank/2) and p-elementary; the short vectors are exact, so the bounds are rigorous):"); P("")
+        P("  | q (group PSL₂(q)) | level p | rank | M | lattices Λ (a; β; c) | minimum of L = M ⊗ Λ | needed |"); P("  |---|---|---|---|---|---|---|")
+        for key in ("7,3", "19,3"):
+            if key in td:
+                v = td[key]; q_ = v["p"]
+                P("  | %d | 3 | %d | A_%d^(%d) | (1; %d; %d) | = %d (exact, kissing number %d) | control: %s |" % (q_, v["rank"], q_ - 1, v["m"], v["r"], v["c"], v["min_exact"], v["kissing"],
+                  "extremal 3-modular of rank 12 has minimum 4: L is the Coxeter–Todd lattice" if q_ == 7 else "an extremal 3-modular lattice of rank 36 would have minimum 8"))
+        inert_done = []
+        for lv in (3, 5, 7, 19):
+            key = "enum 43,%d" % lv
+            if key not in td: continue
+            v = td[key]; inert_done.append(lv)
+            need = next(x for x in range(2, 200, 2) if x * x >= 84 * lv)                  # smallest even integer >= sqrt(84 p)
+            assert v["killed"] == v["lattices"] and all(r["min_upper"] < need for r in v["records"]) and v["a_max"] == int((2 * lv) ** 0.5 / 2 + 1e-9)
+            P("  | 43 | %d | 84 | A_42^(11) | %s | ≤ %s (exact vectors) | ≥ %d (√(84·%d) = %.2f): **all %d excluded** |" % (lv,
+              "; ".join("(%d; %d%s; %d)" % (r["a"], r["beta"][0], " + %dω" % r["beta"][1] if r["beta"][1] else "", r["c"]) for r in v["records"]),
+              ", ".join(str(r["min_upper"]) for r in v["records"]), need, lv, (84 * lv) ** 0.5, v["lattices"]))
+        P("")
         lev43 = sorted(set(t.p for t, _ in big[(43, 2)]))
-        assert lev43 == [3, 5, 7] and not big[(43, 1)], lev43
+        assert set(lev43) <= set(inert_done) and not big[(43, 1)], (lev43, inert_done)
+        assert all(int(pari.kronecker(-43, pp)) == -1 for pp in lev43)
         k42 = sorted(t.short for t, _ in big[(43, 2)] if t.k == 42)
-        assert all((t.p == 3 and t.m > 10) or (t.p == 5 and t.m > 14) or (t.p == 7 and max(t.m, t.mp) > 22) for t, _ in big[(43, 2)] if t.k == 42)
         P("  **Consequence: no lattice of any rank-84 target of this file (levels %s) is invariant under SL₂(43) or PSL₂(43).**  Indeed an element of "
-          "order 43 must have type 43-(2,0)-0 (43-(1,42) is excluded for every target), which survives only for %d targets, all of level 3, 5 or 7 (§4); "
-          "the module is then W₁ or W₂; W₁ is impossible for p = 3, 5, 7 alike (5 ∤ |G|, and χ has 3- and 7-defect zero); in W₂ the determinant is "
-          "p^k with 42 | k (|Λ'/Λ| is a power of p²), which leaves the targets %s, and for these the unique lattice L_p has a vector shorter than the "
-          "required minimum (L₇ is 7-modular, so both minima are ≤ 22).  In particular the extremal 3-modular lattice of rank 84, if it exists, has no "
-          "automorphism group SL₂(43) or PSL₂(43); an element of order 43 remains possible only inside a group not containing PSL₂(43) (the rank-2 "
-          "ℤ[ζ₄₃]-genus has mass 10^26).  [proved, given the quoted facts in (i); the short vectors are exact]  Side remark: for p = 7 BKZ-40 finds no "
-          "vector of norm < 22 in L₇; even if min L₇ = 22 it is not a witness (min·min* ≤ 484/7 = 69.1 < 84)." % (
-              ", ".join(str(pp) for pp in sorted(levels) if nper.get(pp)), len(big[(43, 2)]), ", ".join(k42)))
+          "order 43 must have type 43-(2,0)-0 (43-(1,42) is excluded for every target), which survives only for %d targets, all of level %s (§4), and these "
+          "primes are inert in ℚ(√−43); the module is then W₁ or W₂; W₁ is impossible for each of these p (p ∤ |G| or χ of p-defect zero: p = 3, 7 divide "
+          "χ(1) = 42 exactly as often as |G|; 5, 19 ∤ |G|); in W₂ the determinant is p^k with 42 | k (|Λ'/Λ| is a power of p²), which leaves the %d targets "
+          "with k = 42 (%s%s), and every lattice of the complete lists above has a vector shorter than √(84p).  In particular the extremal 3-modular "
+          "lattice of rank 84, if it exists, has no automorphism group SL₂(43) or PSL₂(43); an element of order 43 remains possible only inside a group not "
+          "containing PSL₂(43) (the rank-2 ℤ[ζ₄₃]-genus has mass 10^26).  [proved, given the quoted facts in (i); the short vectors are exact]  Side remarks: "
+          "the largest min·min* bound in the family is 34²/19 = 60.8 (level 19); for p = 7 BKZ-40 finds no vector of norm < 22 in L₇ (22²/7 = 69.1 < 84 anyway)." % (
+              ", ".join(str(pp) for pp in sorted(levels) if nper.get(pp)), len(big[(43, 2)]), ", ".join(map(str, lev43)), len(k42), ", ".join(k42[:8]), " …" if len(k42) > 8 else ""))
     P("")
     # fixed-point-free structures over all cyclotomic fields
     P("### Elements with characteristic polynomial a power of Φ_m (L a Hermitian ℤ[ζ_m]-lattice of rank 84/φ(m))"); P("")

@@ -1455,3 +1455,32 @@ Three agents: targets/automorphism types, group lattices, ideal lattices. **No w
   N(U_K) (each class counted twice; completeness unaffected), fixed here: m = 55 now gives h⁻ = 10 classes.
 
 Open at rank 64: order-17 structures (genus mass ~10⁴⁰), isotypic order-17 group modules, 2.M₁₂.
+
+### 8.38 Rank 84: multi-agent attack (26–27 Dec 2026)
+
+Agents: targets/automorphism types, literature/constructions. The group-lattice agent was stopped by the model's
+safeguards after the screen and the type filter (gap/r84g_*.g, results/r84g_*; no bounds). **No witness.**
+
+- **Targets** (results/r84_targets.md, r84_theta_n84_p{17,19}.json; exact LP/Farkas): 1093 targets for p ≤ 19
+  (3: 1, 5: 18, 7: 41, 11: 99, 13: 270, 17: 408, 19: 256). Cheapest (19; 42; 40, 40), 1.0013·√84, 30 free
+  parameters; (3; 42; 16, 16) has none, kissing number 119 421 161 244 (two computations). p = 23 not run.
+- **Types for (3; 42; 16, 16)** (results/aut_types84.md, scripts/r84_aut_types.py): prime orders 2, 3, 5, 7, 11, 43
+  only; fixed-point-free types 3-(42,0), 7-(14,0), 43-(2,0). Over all targets, primes ≥ 11: 11, 13, 17, 43.
+- **Hermitian genera:** only rank 1 is small. 3-modular ideal-lattice genera over ℚ(ζ_m), all non-empty:
+  m = 147 (h⁻ = 5 874 617), 129 (37 821 539), 196 (82 708 823), 172 (792 653 572). Not enumerated (degree-84
+  class group). Samples (98 lattices, results/r84_ideal_sample.json) all have a vector of norm ≤ 14. Rank 2 over
+  ℤ[ζ43], ℤ[ζ49]: masses 10^26.2, 10^24.6.
+- **SL₂(43), PSL₂(43):** 2χ (χ of degree 42) cannot have det 3⁴² (3-defect zero). 2(ψ+ψ̄): every invariant
+  lattice is A₄₂⁽¹¹⁾ ⊗_O Λ, O = ℤ[(1+√−43)/2] (quoted facts on ψ, not re-proved). Exact short vectors
+  (scripts/r84_psl43_tensor.py): level 3 norm 10 (need 16; re-run by the coordinator), level 5 norm 14 (22),
+  level 7 norm 22 (24), level 19 ≤ 34 (40). Controls: PSL₂(7) gives Coxeter–Todd.
+- **MW84** (y² = x³ + t⁴³ + 1 over F₂₅₇²(t); results/r84lit_mw84_q257_{gram,dual}.json): even, det 257¹⁴,
+  vector of norm 16, dual vector of norm 620/257 (all re-checked): min·min* ≤ 38.60, γ = 6.35.
+- **Literature** (results/lit_rank84.md): nothing known on 3-modular rank 84; best γ on file 7.367 (Chen);
+  target not excluded by theta series or the mod-2L test of arXiv:2612.22402.
+- **Controls:** ambiguous ideals of ℚ(ζ₁₂₉) (44 lattices, 3-modular) min ≤ 10; ℚ(ζ₁₇₂) principal ≤ 8; ℚ(ζ₁₄₇),
+  ℚ(ζ₁₉₆) ≤ 4; K12 ⊗_{ℤ[ω]} M7 min 4 (the "min 8" of the skill notes not reproduced). BKZ-30 returns 14–18 on the
+  ℚ(ζ₁₂₉) lattices; BKZ-50 is needed at this rank.
+
+Open at rank 84: the rest of the group screen; full ideal-lattice genera (≥ 5.9·10⁶ classes); types with fixed
+points for q = 5, 7, 11; order 43 outside PSL₂(43); char-2 and char-3 Mordell–Weil lattices; level 23.
