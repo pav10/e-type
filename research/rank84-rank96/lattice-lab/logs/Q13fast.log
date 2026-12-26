@@ -1082,3 +1082,304 @@ visiting 77,0 order 384 from 0
 at 77,0 0 tested 420 t 386.11
 at 77,0 10 tested 450 t 419.88
 at 77,0 20 tested 480 t 455.81
+at 77,0 30 tested 510 t 492.59
+at 77,0 40 tested 540 t 528.53
+at 77,0 50 tested 570 t 562.89
+at 77,0 60 tested 600 t 592.81
+done 77,0 69 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 72,0 order 324 from 0
+at 72,0 0 tested 627 t 602.87
+at 72,0 10 tested 657 t 622.55
+at 72,0 20 tested 687 t 641.52
+at 72,0 30 tested 717 t 662.52
+at 72,0 40 tested 747 t 680.28
+at 72,0 50 tested 777 t 701.57
+done 72,0 54 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 107,0 order 288 from 0
+at 107,0 0 tested 789 t 712.06
+at 107,0 10 tested 819 t 753.79
+at 107,0 20 tested 849 t 802.02
+at 107,0 30 tested 879 t 852.36
+at 107,0 40 tested 909 t 893.56
+at 107,0 50 tested 939 t 929.94
+at 107,0 60 tested 969 t 955.74
+done 107,0 64 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 71,0 order 216 from 0
+at 71,0 0 tested 981 t 958.22
+at 71,0 10 tested 1011 t 977.56
+at 71,0 20 tested 1041 t 995.2
+at 71,0 30 tested 1071 t 1015.72
+at 71,0 40 tested 1101 t 1035.46
+at 71,0 50 tested 1131 t 1057.77
+at 71,0 60 tested 1161 t 1078.44
+at 71,0 70 tested 1191 t 1097.85
+done 71,0 72 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 39,0 order 144 from 6
+at 39,0 10 tested 1209 t 1117.14
+at 39,0 20 tested 1239 t 1153.66
+at 39,0 30 tested 1269 t 1189.88
+at 39,0 40 tested 1299 t 1229.1
+at 39,0 50 tested 1329 t 1265.67
+at 39,0 60 tested 1359 t 1305.08
+at 39,0 70 tested 1389 t 1332.01
+done 39,0 74 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 74,0 order 144 from 0
+at 74,0 0 tested 1401 t 1339.36
+at 74,0 10 tested 1431 t 1378.66
+at 74,0 20 tested 1461 t 1415.26
+at 74,0 30 tested 1491 t 1454.11
+at 74,0 40 tested 1521 t 1492.62
+at 74,0 50 tested 1551 t 1530.19
+at 74,0 60 tested 1581 t 1566.77
+at 74,0 70 tested 1611 t 1604.55
+done 74,0 74 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 115,0 order 144 from 0
+at 115,0 0 tested 1623 t 1611.94
+at 115,0 10 tested 1653 t 1633.4
+at 115,0 20 tested 1683 t 1654.76
+at 115,0 30 tested 1713 t 1676.32
+at 115,0 40 tested 1743 t 1696.67
+at 115,0 50 tested 1773 t 1718.17
+at 115,0 60 tested 1803 t 1739.01
+done 115,0 66 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 116,0 order 144 from 0
+at 116,0 0 tested 1821 t 1750.93
+at 116,0 10 tested 1851 t 1772.63
+at 116,0 20 tested 1881 t 1793.98
+at 116,0 30 tested 1911 t 1814.29
+at 116,0 40 tested 1941 t 1834.37
+at 116,0 50 tested 1971 t 1854.76
+at 116,0 60 tested 2001 t 1874.34
+done 116,0 65 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 77,1 order 384 from 0
+at 77,1 0 tested 2016 t 1883.26
+at 77,1 10 tested 2046 t 1912.38
+at 77,1 20 tested 2076 t 1947.04
+at 77,1 30 tested 2106 t 1979.08
+at 77,1 40 tested 2136 t 2018.77
+at 77,1 50 tested 2166 t 2045.36
+at 77,1 60 tested 2196 t 2077.95
+done 77,1 69 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 72,1 order 324 from 0
+at 72,1 0 tested 2223 t 2095.03
+at 72,1 10 tested 2253 t 2114.64
+at 72,1 20 tested 2283 t 2134.39
+at 72,1 30 tested 2313 t 2153.54
+at 72,1 40 tested 2343 t 2174.52
+at 72,1 50 tested 2373 t 2194.23
+done 72,1 54 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 107,1 order 288 from 0
+at 107,1 0 tested 2385 t 2205.58
+at 107,1 10 tested 2415 t 2256.67
+at 107,1 20 tested 2445 t 2306.71
+at 107,1 30 tested 2475 t 2351.13
+at 107,1 40 tested 2505 t 2395.16
+at 107,1 50 tested 2535 t 2425.31
+at 107,1 60 tested 2565 t 2456.79
+done 107,1 64 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 147,1 order 256 from 0
+at 147,1 0 tested 2577 t 2458.1
+at 147,1 10 tested 2607 t 2479.38
+at 147,1 20 tested 2637 t 2514.33
+at 147,1 30 tested 2667 t 2538.7
+at 147,1 40 tested 2697 t 2573.96
+at 147,1 50 tested 2727 t 2606.04
+at 147,1 60 tested 2757 t 2634.22
+done 147,1 63 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 62,1 order 240 from 0
+at 62,1 0 tested 2766 t 2639.3
+at 62,1 10 tested 2796 t 2676.03
+at 62,1 20 tested 2826 t 2708.77
+at 62,1 30 tested 2856 t 2750.82
+at 62,1 40 tested 2886 t 2786.79
+at 62,1 50 tested 2916 t 2824.71
+at 62,1 60 tested 2946 t 2859.48
+at 62,1 70 tested 2976 t 2883.69
+done 62,1 78 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 7,0 order 72 from 0
+at 7,0 0 tested 3000 t 2904.78
+at 7,0 10 tested 3030 t 2924.82
+at 7,0 20 tested 3060 t 2945.32
+at 7,0 30 tested 3090 t 2968.07
+at 7,0 40 tested 3120 t 2984.1
+at 7,0 50 tested 3150 t 3005.71
+at 7,0 60 tested 3180 t 3025.72
+at 7,0 70 tested 3210 t 3046.71
+at 7,0 80 tested 3240 t 3067.68
+at 7,0 90 tested 3270 t 3088.51
+at 7,0 100 tested 3300 t 3108.41
+at 7,0 110 tested 3330 t 3127.91
+at 7,0 120 tested 3360 t 3141.25
+at 7,0 130 tested 3390 t 3158.77
+at 7,0 140 tested 3420 t 3178.88
+done 7,0 150 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 11,0 order 72 from 0
+at 11,0 0 tested 3450 t 3191.11
+at 11,0 10 tested 3480 t 3212.36
+at 11,0 20 tested 3510 t 3233.36
+at 11,0 30 tested 3540 t 3253.22
+at 11,0 40 tested 3570 t 3271.92
+at 11,0 50 tested 3600 t 3293.32
+at 11,0 60 tested 3630 t 3313.18
+at 11,0 70 tested 3660 t 3332.24
+at 11,0 80 tested 3690 t 3348.93
+at 11,0 90 tested 3720 t 3367.38
+at 11,0 100 tested 3750 t 3388.32
+at 11,0 110 tested 3780 t 3407.03
+at 11,0 120 tested 3810 t 3428.23
+at 11,0 130 tested 3840 t 3447.73
+at 11,0 140 tested 3870 t 3459.58
+at 11,0 150 tested 3900 t 3477.82
+at 11,0 160 tested 3930 t 3493.0
+at 11,0 170 tested 3960 t 3507.05
+at 11,0 180 tested 3990 t 3520.95
+done 11,0 186 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 71,1 order 216 from 0
+at 71,1 0 tested 4008 t 3533.97
+at 71,1 10 tested 4038 t 3554.17
+at 71,1 20 tested 4068 t 3574.24
+at 71,1 30 tested 4098 t 3593.58
+at 71,1 40 tested 4128 t 3614.16
+at 71,1 50 tested 4158 t 3633.94
+at 71,1 60 tested 4188 t 3656.39
+at 71,1 70 tested 4218 t 3675.53
+done 71,1 72 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 76,0 order 72 from 0
+at 76,0 0 tested 4224 t 3681.8
+at 76,0 10 tested 4254 t 3719.78
+at 76,0 20 tested 4284 t 3757.66
+at 76,0 30 tested 4314 t 3795.25
+at 76,0 40 tested 4344 t 3828.22
+at 76,0 50 tested 4374 t 3866.8
+at 76,0 60 tested 4404 t 3905.8
+at 76,0 70 tested 4434 t 3941.31
+at 76,0 80 tested 4464 t 3980.27
+at 76,0 90 tested 4494 t 4020.89
+at 76,0 100 tested 4524 t 4056.8
+at 76,0 110 tested 4554 t 4088.78
+at 76,0 120 tested 4584 t 4119.58
+at 76,0 130 tested 4614 t 4158.04
+at 76,0 140 tested 4644 t 4190.55
+done 76,0 150 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 85,0 order 72 from 0
+at 85,0 0 tested 4674 t 4221.08
+at 85,0 10 tested 4704 t 4256.35
+at 85,0 20 tested 4734 t 4292.89
+at 85,0 30 tested 4764 t 4327.22
+at 85,0 40 tested 4794 t 4360.46
+at 85,0 50 tested 4824 t 4396.12
+at 85,0 60 tested 4854 t 4434.79
+at 85,0 70 tested 4884 t 4470.2
+at 85,0 80 tested 4914 t 4506.9
+at 85,0 90 tested 4944 t 4536.96
+at 85,0 100 tested 4974 t 4573.58
+at 85,0 110 tested 5004 t 4608.5
+at 85,0 120 tested 5034 t 4645.75
+at 85,0 130 tested 5064 t 4683.65
+at 85,0 140 tested 5094 t 4711.82
+done 85,0 150 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 9,1 order 192 from 0
+at 9,1 0 tested 5124 t 4738.12
+at 9,1 10 tested 5154 t 4758.24
+at 9,1 20 tested 5184 t 4774.96
+at 9,1 30 tested 5214 t 4793.74
+at 9,1 40 tested 5244 t 4813.27
+at 9,1 50 tested 5274 t 4830.01
+done 9,1 60 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 12,1 order 192 from 0
+at 12,1 0 tested 5304 t 4842.63
+at 12,1 10 tested 5334 t 4858.48
+at 12,1 20 tested 5364 t 4879.77
+at 12,1 30 tested 5394 t 4896.71
+at 12,1 40 tested 5424 t 4916.5
+at 12,1 50 tested 5454 t 4933.75
+done 12,1 60 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 67,1 order 192 from 0
+at 67,1 0 tested 5484 t 4953.06
+at 67,1 10 tested 5514 t 4981.36
+at 67,1 20 tested 5544 t 5017.38
+at 67,1 30 tested 5574 t 5052.23
+at 67,1 40 tested 5604 t 5083.75
+at 67,1 50 tested 5634 t 5118.11
+at 67,1 60 tested 5664 t 5151.27
+done 67,1 69 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 8,1 order 144 from 0
+at 8,1 0 tested 5691 t 5172.39
+at 8,1 10 tested 5721 t 5191.16
+at 8,1 20 tested 5751 t 5209.16
+at 8,1 30 tested 5781 t 5227.31
+at 8,1 40 tested 5811 t 5247.0
+at 8,1 50 tested 5841 t 5266.88
+at 8,1 60 tested 5871 t 5286.11
+at 8,1 70 tested 5901 t 5304.72
+at 8,1 80 tested 5931 t 5325.34
+at 8,1 90 tested 5961 t 5335.72
+at 8,1 100 tested 5991 t 5353.95
+at 8,1 110 tested 6021 t 5368.84
+at 8,1 120 tested 6051 t 5383.18
+done 8,1 126 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 10,1 order 144 from 0
+at 10,1 0 tested 6069 t 5391.96
+at 10,1 10 tested 6099 t 5411.15
+at 10,1 20 tested 6129 t 5429.89
+at 10,1 30 tested 6159 t 5449.36
+at 10,1 40 tested 6189 t 5466.98
+at 10,1 50 tested 6219 t 5485.56
+at 10,1 60 tested 6249 t 5502.58
+at 10,1 70 tested 6279 t 5522.41
+at 10,1 80 tested 6309 t 5542.16
+at 10,1 90 tested 6339 t 5558.54
+at 10,1 100 tested 6369 t 5571.38
+done 10,1 102 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 39,1 order 144 from 0
+at 39,1 0 tested 6375 t 5576.49
+at 39,1 10 tested 6405 t 5615.6
+at 39,1 20 tested 6435 t 5654.37
+at 39,1 30 tested 6465 t 5691.44
+at 39,1 40 tested 6495 t 5731.84
+at 39,1 50 tested 6525 t 5771.7
+at 39,1 60 tested 6555 t 5803.51
+at 39,1 70 tested 6585 t 5832.97
+done 39,1 74 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 42,0 order 48 from 0
+at 42,0 0 tested 6597 t 5841.71
+at 42,0 10 tested 6627 t 5876.12
+at 42,0 20 tested 6657 t 5914.26
+at 42,0 30 tested 6687 t 5946.14
+at 42,0 40 tested 6717 t 5984.39
+at 42,0 50 tested 6747 t 6027.17
+at 42,0 60 tested 6777 t 6065.47
+at 42,0 70 tested 6807 t 6097.87
+at 42,0 80 tested 6837 t 6133.77
+at 42,0 90 tested 6867 t 6167.9
+at 42,0 100 tested 6897 t 6197.69
+at 42,0 110 tested 6927 t 6237.98
+at 42,0 120 tested 6957 t 6276.89
+at 42,0 130 tested 6987 t 6316.54
+at 42,0 140 tested 7017 t 6345.75
+at 42,0 150 tested 7047 t 6389.04
+at 42,0 160 tested 7077 t 6425.23
+at 42,0 170 tested 7107 t 6464.2
+at 42,0 180 tested 7137 t 6499.67
+at 42,0 190 tested 7167 t 6538.13
+at 42,0 200 tested 7197 t 6578.42
+at 42,0 210 tested 7227 t 6618.36
+at 42,0 220 tested 7257 t 6656.38
+at 42,0 230 tested 7287 t 6688.06
+at 42,0 240 tested 7317 t 6722.62
+at 42,0 250 tested 7347 t 6747.42
+done 42,0 254 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 57,0 order 48 from 0
+at 57,0 0 tested 7359 t 6757.04
+at 57,0 10 tested 7389 t 6790.35
+at 57,0 20 tested 7419 t 6827.99
+at 57,0 30 tested 7449 t 6857.93
+at 57,0 40 tested 7479 t 6893.27
+at 57,0 50 tested 7509 t 6932.89
+at 57,0 60 tested 7539 t 6969.64
+at 57,0 70 tested 7569 t 7009.18
+at 57,0 80 tested 7599 t 7044.58
+at 57,0 90 tested 7629 t 7073.27
+at 57,0 100 tested 7659 t 7115.49
+at 57,0 110 tested 7689 t 7157.93
+at 57,0 120 tested 7719 t 7191.83
