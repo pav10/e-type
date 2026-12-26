@@ -16,6 +16,9 @@ The compression test removes one further character for each group.
 The final lists retain 48 mixed base characters and 231 mixed extension
 characters. [Additional exclusion](supplement/compression.md) · [Final candidates](final-candidates.json)
 
+The lattice-level follow-up excludes 26 of the 48 mixed base characters.
+The remaining 22 pass the stated tests. [Lattice proofs and verifiers](lattice-tests/README.md) · [Remaining base characters](lattice-tests/remaining.json)
+
 ## Reproduction
 
 Use the prior mixed-screen directory containing screen.py and core-tables.log. Run the following from this directory, substituting the paths to those inputs.
