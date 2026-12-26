@@ -1728,3 +1728,13 @@ Details: `results/r84_psl27_local.md`; code `scripts/r84_psl27_local.py`, `scrip
 `results/r84g2_summary.md`.  Claimed new result: if 43 divides |G| then L (x) Q is isotypic (proof uses CFSG and Glauberman;
 not yet reviewed line by line here).  Its character screens are weaker than r84-nonisotypic on the shared tables;
 impossible element orders 64, 77, 176, 189, 224, 297, 392, 441.
+
+### 8.48 U3(3).2: 231 -> at most 36 by restriction (26 Dec 2026)
+
+User-supplied bundle `research/rank84-rank96/r84-nonisotypic/u3-3/extension/`.  Restricting the 231 U3(3).2 characters to
+U3(3) and using the 26 lattice-level exclusions of 8.46 removes 195.  Left: 31 with mixed restriction (over 11 base
+characters) and 5 restricting to 6 copies of the degree-14 irreducible (outside the mixed test).  A mod-3 radical
+factor screen trims the choices on the 31 rows from 581 to 269 but removes no row.  Checked here: `tables.g`
+regenerates `tables.log` (GAP with autoloaded packages), `verify.py` reproduces `verification.log` and
+`restriction-results.json` byte for byte.  These are character candidates, not lattices.  If this branch is reopened,
+the mod-3 factors on the 31 rows are the first thing to examine (user's suggestion).

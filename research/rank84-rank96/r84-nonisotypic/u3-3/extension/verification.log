@@ -1,0 +1,7 @@
+Excluded by ordinary restriction: 195
+Mixed-over-base extension rows: 31
+Distinct mixed base restrictions: 11
+Isotypic-over-base extension rows: 5
+Mod-3 radical vectors on the 31 mixed-over-base rows: 581 -> 269
+Mixed rows with a compatible mod-3 vector: 31
+Histogram of positive compatible-vector counts: {2: 6, 4: 6, 5: 2, 8: 10, 10: 4, 34: 2, 35: 1}
