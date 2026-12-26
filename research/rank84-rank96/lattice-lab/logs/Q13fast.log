@@ -589,3 +589,4 @@ class 143 order 12 shell 8 bound 12 vectors 4968 roots 0 mass 15.91781 goal 25.0
 new signature 142 12 4488 [24, 3, 1, 1] 519.5
 class 142 order 6 shell 12 bound 12 vectors 4488 roots 0 mass 16.57392 goal 25.05324 t 519.51 cpu 519.44
 at 61,0 30 tested 882 t 522.28
+at 61,0 20 tested 1479 t 943.45
