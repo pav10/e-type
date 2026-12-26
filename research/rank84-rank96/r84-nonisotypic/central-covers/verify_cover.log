@@ -1,0 +1,11 @@
+2.L3(2) 362 after fixed-seven test 7
+Isoclinic(2.L3(2).2) 2790 after fixed-seven test 3
+a 0 Jordan counts []
+a 1 Jordan counts []
+a 2 Jordan counts [(4, 0, 0, 8)]
+a 3 Jordan counts []
+a 4 Jordan counts []
+a 5 Jordan counts []
+a 6 Jordan counts []
+Base remaining a=2
+Isoclinic remaining [[[11, 12, 13, 14], 2], [[4, 5], 2], [[3], 2]]

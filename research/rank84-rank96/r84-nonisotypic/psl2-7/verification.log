@@ -1,0 +1,8 @@
+Coxeter-Todd cyclic-six trace triples 46
+Stages: original, positive seven-fixed rank, projective base, projective full, cubic, cyclic-six
+L2(7) L3(2) order 168 Brauer table True {'ordinary': 293, 'survives': 293}
+L3(2) [293, 286, 105, 105, 92, 92]
+By degree-eight multiplicity [(0, 6), (2, 18), (3, 22), (4, 22), (5, 17), (6, 7)]
+L2(7).2 L3(2).2 order 336 Brauer table True {'ordinary': 6572, 'survives': 5449, 'fails_brauer_fixed_ranks': 1123}
+L3(2).2 [5449, 5446, 1453, 655, 573, 223]
+Distinct base restrictions 36 including 5 extension characters over the isotypic base (0, 0, 0, 12, 0)

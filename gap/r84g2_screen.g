@@ -16,6 +16,7 @@
 LoadPackage("ctbllib");
 N := 84;
 if not IsBound(BUDGET) then BUDGET := 2*10^6; fi;
+if not IsBound(MAXSOLS) then MAXSOLS := 30000; fi;
 if not IsBound(OUT) then OUT := "r84g2_screen.out"; fi;
 okprimes := n -> IsSubset([2,3,7,11], Set(Factors(n)));
 ALLOW := function(p, f)
@@ -87,7 +88,7 @@ GlueTest := function(T, nm, items, s, img, kersz)
   local comps, n, p, B, dec, j, sub, U, W, dU, logup, cp, ep, lU, lW, ord, lo, bestfail, vU, vW, bt, key;
   comps := Filtered([1..Length(items)], j -> s[j] > 0);
   n := Length(comps);
-  if n > 14 then return "toomany"; fi;
+  if n > 9 then return "toomany"; fi;
   dec := rec();
   for p in Filtered([2,3,7,11], q -> img mod q = 0) do
     key := Concatenation(nm, "_", String(p));
@@ -96,7 +97,7 @@ GlueTest := function(T, nm, items, s, img, kersz)
     if bt = fail then dec.(p) := fail; else
       B := List(Irr(bt), ValuesOfClassFunction);
       dec.(p) := List(comps, j -> s[j] * SolutionMat(B, ValuesOfClassFunction(RestrictedClassFunction(ClassFunction(T, items[j].R), bt))));
-      dec.(String(p)) := List(Irr(bt), x -> x[1]);
+      dec.(Concatenation("deg",String(p))) := List(Irr(bt), x -> x[1]);
     fi;
   od;
   for sub in Combinations([1..n]) do
@@ -115,13 +116,76 @@ GlueTest := function(T, nm, items, s, img, kersz)
       if dec.(p) = fail then cp := Minimum(dU, N - dU);
       else
         vU := Sum(sub, i -> dec.(p)[i]); vW := Sum(W, i -> dec.(p)[i]);
-        cp := Sum([1..Length(vU)], k -> dec.(String(p))[k] * Minimum(vU[k], vW[k]));
+        cp := Sum([1..Length(vU)], k -> dec.(Concatenation("deg",String(p)))[k] * Minimum(vU[k], vW[k]));
       fi;
       logup := logup + ep * cp * Log(Float(p));
     od;
     if logup < lo - 1.e-6 then return Concatenation("glue:", String(dU), ":", String(Int(lo/Log(10.))), ">", String(Int(logup/Log(10.)))); fi;
   od;
   return "ok";
+end;
+
+
+# ---- cyclic glue test: Lemma G applied to H = <y> for every power y of x (results/r84g2_glue.md).
+# Input: element order n and F[t] = dim ker(x^t - 1) for t | n.
+CycGlue := function(n, Ft)
+  local divs, mult, d, e, t, mp, comps, sub, S, W, dU, lo, up, p, m, am, bm, k, vp, val;
+  divs := DivisorsInt(n);
+  mult := rec();
+  for d in divs do
+    val := Sum(DivisorsInt(d), e -> MoebiusMu(d/e) * Ft[Position(divs, e)]) / Phi(d);
+    if not IsInt(val) or val < 0 then Error("mult"); fi;
+    mult.(d) := val;
+  od;
+  for t in divs do
+    if t = 1 then continue; fi;
+    mp := rec();
+    for d in divs do
+      if mult.(d) = 0 then continue; fi;
+      e := d / Gcd(d, n/t);
+      if not IsBound(mp.(e)) then mp.(e) := 0; fi;
+      mp.(e) := mp.(e) + mult.(d) * Phi(d) / Phi(e);
+    od;
+    comps := List(RecNames(mp), Int);
+    if Length(comps) < 2 or Length(comps) > 12 then continue; fi;
+    for sub in Combinations(comps) do
+      if Length(sub) = 0 or Length(sub) = Length(comps) or not comps[1] in sub then continue; fi;
+      W := Difference(comps, sub);
+      dU := Sum(sub, e -> mp.(e) * Phi(e));
+      lo := Maximum(LOWERLOGA(dU), LOWERLOGA(N - dU));
+      if lo <= 0. then continue; fi;
+      up := 0.;
+      for p in Set(Factors(t)) do
+        vp := 0; k := t; while k mod p = 0 do vp := vp + 1; k := k/p; od;
+        for m in DivisorsInt(k) do
+          am := Sum(Filtered(sub, e -> e / p^Valuation(e, p) = m), e -> mp.(e) * Phi(e)) / Phi(m);
+          bm := Sum(Filtered(W, e -> e / p^Valuation(e, p) = m), e -> mp.(e) * Phi(e)) / Phi(m);
+          up := up + vp * Phi(m) * Minimum(am, bm) * Log(Float(p));
+        od;
+      od;
+      if up < lo - 1.e-6 then return [t, sub, dU]; fi;
+    od;
+  od;
+  return true;
+end;
+CYCCACHE := rec();
+CycTestChar := function(T, X, ker)
+  local os, i, n, divs, Ft, y, cnt, seen, qo, key;
+  os := OrdersClassRepresentatives(T);
+  seen := [];
+  for i in [1..Length(os)] do
+    # order of x modulo the kernel
+    n := First(DivisorsInt(os[i]), dd -> PowerMap(T, dd, i) in ker);
+    if n = 1 or [n, X[i]] in seen then continue; fi;
+    divs := DivisorsInt(n);
+    Ft := List(divs, t -> Sum([0..n/t - 1], j -> X[PowerMap(T, (t*j) mod os[i], i)]) / (n/t));
+    # X[PowerMap(T,0,i)] is the identity class
+    key := String([n, Ft]);
+    if not IsBound(CYCCACHE.(key)) then CYCCACHE.(key) := CycGlue(n, Ft); fi;
+    if CYCCACHE.(key) <> true then return [i, n, CYCCACHE.(key)]; fi;
+    Add(seen, [n, X[i]]);
+  od;
+  return true;
 end;
 
 Screen := function(nm)
@@ -162,7 +226,8 @@ Screen := function(nm)
     nodes := nodes + 1;
     if nodes > BUDGET then over := true; return; fi;
     if rem = 0 then
-      if Number(chosen, x -> x > 0) >= 2 then Add(sols, ShallowCopy(chosen)); fi;
+      if Number(chosen, x -> x > 0) >= 2 then Add(sols, ShallowCopy(chosen));
+        if Length(sols) >= MAXSOLS then over := true; fi; fi;
       return;
     fi;
     if idx > Length(items) then return; fi;
@@ -211,6 +276,10 @@ Screen := function(nm)
       if br = "fail" then bad := "brauer"; fi;
     else br := "-"; fi;
     if bad = false then
+      gl := CycTestChar(T, X, ker);
+      if gl <> true then bad := Concatenation("cyc:", String(gl[2])); fi;
+    fi;
+    if bad = false then
       gl := GlueTest(T, nm, items, s, img, k);
       if gl{[1..Minimum(4,Length(gl))]} = "glue" then bad := gl; fi;
     fi;
@@ -226,18 +295,22 @@ names := [];
 if IsBound(ONLY) then names := ONLY; else
 for nm in AllCharacterTableNames(IsDuplicateTable, false) do
   t := CharacterTable(nm);
-  if t <> fail and Size(t) > 1 and okprimes(Size(t)) and not IsAbelian(t) then Add(names, nm); fi;
+  if t <> fail and Size(t) > 1 and okprimes(Size(t)) and not IsSolvableCharacterTable(t) then Add(names, nm); fi;
 od; fi;
-PrintTo(OUT, "");
-ostr := OutputTextFile(OUT, true); SetPrintFormattingStatus(ostr, false);
+if not IsBound(APPEND) then PrintTo(OUT, ""); fi;
 for nm in names do
+  ostr := OutputTextFile(OUT, true); SetPrintFormattingStatus(ostr, false);
+  AppendTo(ostr, "%% start ", nm, "\n"); CloseStream(ostr);
   r := Screen(nm);
+  ostr := OutputTextFile(OUT, true); SetPrintFormattingStatus(ostr, false);
   if r[1] then AppendTo(ostr, "## ", nm, " budget exceeded after ", r[2], " nodes; partial results follow\n"); fi;
   for x in r[3] do
     AppendTo(ostr, "@@ ", nm, " | ", Size(CharacterTable(nm)), " | ", x, "\n");
   od;
   AppendTo(ostr, "%% ", nm, " done nodes=", r[2], " sols=", Length(r[3]),
            " surv=", Number(r[3], x -> x[1] = false), "\n");
+  CloseStream(ostr);
 od;
+ostr := OutputTextFile(OUT, true);
 AppendTo(ostr, "DONE\n");
 QUIT;

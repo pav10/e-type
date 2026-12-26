@@ -1,0 +1,9 @@
+GAP normalizer and Coxeter-Todd checks reproduced
+Order-six signatures 60
+U3(3) U3(3) order 6048 Brauer table True {'ordinary': 153, 'survives': 118, 'fails_brauer_fixed_ranks': 34, 'fails_brauer_dimension': 1}
+U3(3) remaining at successive stages [118, 54, 49, 49, 49]
+U3(3).2 U3(3).2 order 12096 Brauer table True {'ordinary': 3739, 'survives': 3190, 'fails_brauer_fixed_ranks': 535, 'fails_brauer_dimension': 14}
+U3(3).2 remaining at successive stages [3190, 769, 674, 266, 232]
+Extension rows restricting to six copies of degree 14 5
+Distinct mixed restrictions 37
+Candidate characters and 42-dimensional factor rows agree

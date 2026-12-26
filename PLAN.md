@@ -1590,3 +1590,25 @@ Checked here: `screen.py` reproduces `results.json` byte for byte; `core-tables.
 here vs 1.3.9 there) is identical; `cover672.py`, `mixed8/verify8.py`, `verify_all.sh` (PSL2(8) mixed), `verify.sh`
 (isotypic, incl. C++ glue search and root-graph check) and the GAP scripts `table8.g`, `check_k2.g` all reproduce the
 supplied logs.  The proofs were read for structure, not re-derived line by line.
+
+### 8.43 Rank 84: non-isotypic symmetry search (26 Dec 2026)
+
+User-supplied, added as `research/rank84-rank96/r84-nonisotypic/` (`baseline/` is a symlink to `../r84-mixed`, whose
+files are byte-identical to the bundle's copy).  Results (faithful rational characters with >= 2 distinct orbits):
+
+| Group | after r84-mixed (8.42) | after these tests |
+|---|---|---|
+| PSL2(7) | 293 | 92 |
+| PGL2(7) | 5449 | 223 |
+| U3(3) | 118 | 48 |
+| U3(3).2 | 3190 | 231 |
+| SL2(7) | 362 | 0 (all faithful actions excluded) |
+| Isoclinic(2.L3(2).2) | 2790 | 0 |
+
+The last SL2(7) character reduces to 16 rank-24 models: 10 have vectors of norm 6, the other 6 fail all 126 compatible
+gluings.  With a commuting element of order 11, an elementary abelian 3-subgroup of rank 3 is impossible; rank 2 leaves
+one character pattern.  Survivors satisfy only necessary conditions; no lattice was constructed.
+
+Checked here: `bash verify.sh python3 gap` (GAP 4 with CTblLib 1.3.7 and PrimGrp; 53 s) regenerates the GAP tables and
+reproduces every candidate list and log, both in the scratch copy and in the repository copy.  `central-covers/positive.md`
+read for structure.

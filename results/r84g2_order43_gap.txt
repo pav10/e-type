@@ -1,0 +1,10 @@
+L2(43): rational irreducibles of degree <= 42 (orbit rep, m, degree, fixed dim\
+s of order-43 classes, value at central involution):
+   1 m=1 deg 1 fix43 [ 1, 1 ] central [  ]
+   23 m=1 deg 42 fix43 [ 0, 0 ] central [  ]
+L2(43): admissible degree-42 sums: [ [ [ 23, 1 ] ] ]
+SL2(43): rational irreducibles of degree <= 42 (orbit rep, m, degree, fixed di\
+ms of order-43 classes, value at central involution):
+   1 m=1 deg 1 fix43 [ 1, 1 ] central [ 1 ]
+   44 m=1 deg 42 fix43 [ 0, 0 ] central [ 42 ]
+SL2(43): admissible degree-42 sums: [  ]
