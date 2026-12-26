@@ -519,3 +519,4 @@ progress 0 1073824 1222592 637 11 7130.93 rate 32.94
 progress 0 1075616 1222603 637 11 7192.71 rate 32.9
 /usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-fzzzvi9j', '/mp-ya3skg0c', '/mp-78gu18vf', '/mp-ajrn6q_7', '/mp-u_v937lw', '/mp-s965svvw'}
   warnings.warn(
+begin 0 cursor 1075744 size 1222604 special 637 minimum shell pairs 11 workers 2
