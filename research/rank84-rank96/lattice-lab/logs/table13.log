@@ -1,0 +1,23 @@
+class orders [ 1, 2, 4, 3, 6, 12, 12, 7, 14, 7, 14, 7, 14, 13, 26, 13, 26 ]
+1 degree 1 indicator 1 invariants 1 conductor 1
+2 degree 7 indicator 1 invariants 1 conductor 13
+3 degree 7 indicator 1 invariants 1 conductor 13
+4 degree 12 indicator 1 invariants 0 conductor 7
+5 degree 12 indicator 1 invariants 0 conductor 7
+6 degree 12 indicator 1 invariants 0 conductor 7
+7 degree 13 indicator 1 invariants 1 conductor 1
+8 degree 14 indicator 1 invariants 2 conductor 1
+9 degree 14 indicator 1 invariants 2 conductor 1
+10 degree 6 indicator -1 invariants 0 conductor 13
+Character( CharacterTable( "2.L2(13)" ), [ 6, -6, 0, 0, 0, 0, 0, -1, 1, -1, 1, -1, 1, E(13)+E(13)^3+E(13)^4+E(13)^9+E(13)^10+E(13)^12, -E(13)-E(13)^3-E(13)^4-E(13)^9-E(13)^10-E(13)^12, E(13)^2+E(13)^5+E(13)^6+E(13)^7+E(13)^8+E(13)^11, -E(13)^2-E(13)^5-E(13)^6-E(13)^7-E(13)^8-E(13)^11 ] )
+11 degree 6 indicator -1 invariants 0 conductor 13
+Character( CharacterTable( "2.L2(13)" ), [ 6, -6, 0, 0, 0, 0, 0, -1, 1, -1, 1, -1, 1, E(13)^2+E(13)^5+E(13)^6+E(13)^7+E(13)^8+E(13)^11, -E(13)^2-E(13)^5-E(13)^6-E(13)^7-E(13)^8-E(13)^11, E(13)+E(13)^3+E(13)^4+E(13)^9+E(13)^10+E(13)^12, -E(13)-E(13)^3-E(13)^4-E(13)^9-E(13)^10-E(13)^12 ] )
+12 degree 12 indicator -1 invariants 0 conductor 7
+Character( CharacterTable( "2.L2(13)" ), [ 12, -12, 0, 0, 0, 0, 0, -E(7)-E(7)^6, E(7)+E(7)^6, -E(7)^2-E(7)^5, E(7)^2+E(7)^5, -E(7)^3-E(7)^4, E(7)^3+E(7)^4, -1, 1, -1, 1 ] )
+13 degree 12 indicator -1 invariants 0 conductor 7
+Character( CharacterTable( "2.L2(13)" ), [ 12, -12, 0, 0, 0, 0, 0, -E(7)^3-E(7)^4, E(7)^3+E(7)^4, -E(7)-E(7)^6, E(7)+E(7)^6, -E(7)^2-E(7)^5, E(7)^2+E(7)^5, -1, 1, -1, 1 ] )
+14 degree 12 indicator -1 invariants 0 conductor 7
+Character( CharacterTable( "2.L2(13)" ), [ 12, -12, 0, 0, 0, 0, 0, -E(7)^2-E(7)^5, E(7)^2+E(7)^5, -E(7)^3-E(7)^4, E(7)^3+E(7)^4, -E(7)-E(7)^6, E(7)+E(7)^6, -1, 1, -1, 1 ] )
+15 degree 14 indicator -1 invariants 2 conductor 1
+16 degree 14 indicator -1 invariants 2 conductor 12
+17 degree 14 indicator -1 invariants 2 conductor 12

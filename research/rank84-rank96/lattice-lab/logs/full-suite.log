@@ -1,0 +1,118 @@
+odd rank 96, shadow coefficients at norm 8 [-50145600, -48238912, -50125200]
+p, rank, exponent, dimension 11 16 8 8
+p, rank, exponent, dimension 13 12 7 8
+p, rank, exponent, dimension 7 12 10 5
+p, rank, exponent, dimension 7 18 11 7
+p, rank, exponent, dimension 7 18 13 7
+p, rank, exponent, dimension 7 24 12 9
+all fixed-space theta tests passed
+(48, 42, 1, 0, 3414528, 15552, 207552000, 3532800, 1050)
+(48, 42, 1, 2, 3406336, 14528, 207748608, 3557376, 1050)
+(48, 44, 1, 0, 1688064, 69504, 103923200, 6771200, 450)
+(48, 44, 1, 2, 1679872, 67456, 104119808, 6820352, 450)
+(48, 46, 1, 0, 824832, 177408, 52108800, 13248000, 150)
+(48, 46, 1, 2, 816640, 173312, 52305408, 13346304, 150)
+(48, 48, 0, 0, 0, 0, 52416000, 52416000, 0)
+(48, 48, 1, 0, 393216, 393216, 26201600, 26201600, 0)
+(48, 48, 1, 2, 385024, 385024, 26398208, 26398208, 0)
+Any order-three fixed space has rank zero or 22 through 48.
+p=7 rank 12, s=10, coefficient at norm 2 in 7-partial dual is -6
+p=5 fixed rank, glue exponent and smaller 3-exponent [(12, 10, 6), (12, 12, 6), (16, 13, 6), (16, 15, 2), (16, 15, 6), (20, 12, 10), (20, 14, 10), (20, 16, 6), (20, 16, 10), (24, 15, 10), (28, 12, 14), (28, 14, 14), (32, 13, 14), (36, 12, 18)]
+p=5 rank 28, odd indices 320437824 exceed 268451840
+p=5 rank 36, sum at norm 32 in moving partial duals is -3515052
+prime types above 7 before fixed-lattice tests confirmed
+p, rank, exponent, dimension 13 12 7 8
+rank modulo 13 for diagonal [1, 1, 1, 1, 1] 91 > 78
+rank modulo 13 for diagonal [1, 1, 1, 1, 2] 91 > 78
+p, rank, exponent, dimension 7 24 12 9
+prime 3 remaining nonzero fixed-space types [(48, 24), (42, 27), (36, 28), (36, 30), (32, 32), (30, 29), (24, 24)]
+prime 5 remaining nonzero fixed-space types [(32, 16), (28, 17), (24, 16), (24, 18), (20, 17), (20, 19), (16, 16), (8, 8)]
+prime 7 remaining nonzero fixed-space types [(24, 12), (18, 13)]
+11 1512 [(4, 1512)]
+19 5544 [(4, 1512), (6, 4032)]
+prime 7 (fixed rank, glue exponent, fixed 3-exponent) [(12, 10, 6), (12, 12, 0), (12, 12, 6), (12, 12, 12), (0, 0, 0)]
+prime 11 (fixed rank, glue exponent, fixed 3-exponent) [(4, 4, 2)]
+prime 43 (fixed rank, glue exponent, fixed 3-exponent) [(0, 0, 0)]
+Checked 253 binary Hermitian forms with explicit witnesses {14: 210, 6: 1, 12: 42}
+group 12096 degree 42 trace of h 6 columns (zero-based) [0, 2, 4, 6, 12, 14, 24, 26, 32, 34, 44, 46]
+det of Q principal minor 23002559954684850733056 2-valuation 41
+Only fixed dimension zero survives for order 17.
+C17:C16 verified. Frames 2 C4 1232 minus C4 4640 C2 216
+Witness counts by (orbit length, sign, norm) [((2, 1, 6), 15), ((2, 1, 8), 201), ((4, -1, 8), 4424), ((4, 1, 8), 1116)]
+43:21 verified. Binary forms 40, representatives 5 witness norms [(2, 2), (4, 10), (6, 6), (8, 14), (10, 6), (12, 12), (14, 60)]
+Diagonal H. Endomorphism dimension 16 isometries 720 representatives 34 Counter({(6, 10): 19, (8, 8): 12, (6, 6): 3})
+Scalar maps. Isometries 65 representatives 2 Counter({(6, 6): 1, (6, 10): 1})
+Original level-3 passes 807 {'five': 407, 'seven': 72, 'two': 150, 'brauer': 92, 'six': 17, 'fano': 54, 'unitary': 6, 'three': 9}
+All screen rows 1442 {'five': 668, 'seven': 83, 'two': 403, 'brauer': 92, 'six': 17, 'fano': 54, 'unitary': 6, 'three': 116, 'prime': 3}
+Involution cases 214 with solutions through rank 37 [(36, 18, 36, 0, 1), (36, 18, 36, 1, 3)]
+signs -1 -1 indices [4, 6, 8, 10] rows 12 14 [60918816, -444447, -29350, -1512, -54]~ [-2628562176, 18008448, 1119414, 51520, 1389]~ negative combination [-130890720, -213879, -83936, -10472, -825]~
+signs 1 1 indices [5, 7, 9] rows 11 13 [264513759/16, -23226, -1272, -49]~ [-11759438805/16, 786225, 38399, 1114]~ negative combination [-312682155/2, -26685, -6121, -601]~
+rank 12, exponent 23 space dimension 22 solutions []
+rank 12, exponent 24 space dimension 24 solutions [(-1, 1)]
+maximal singular subspaces 151470, deep orbits [324, 1620]
+cyclic glue representatives 194 by invariant dimension Counter({5: 177, 9: 9, 7: 7, 15: 1})
+cyclic glue representatives 1728 by invariant dimension Counter({5: 1670, 7: 37, 9: 20, 15: 1})
+Positive trace 86 87 ideal divisors up to Galois 61 axes used 52 others with roots 9
+All off-diagonal residues 32756 Counter({'root': 30864, 0: 1424, 1: 468})
+Flags for model 0 133 Counter({14: 119, 12: 10, 10: 2, 8: 2})
+Flags for model 1 133 Counter({14: 106, 12: 24, 8: 3})
+Full symplectic group covered. Isometries 979200 representatives 7375
+All pairs checked in the original lattice Counter({(6, 10): 7316, (6, 6): 38, (8, 8): 21})
+M integral and even, discriminant 17^20
+Twelve endomorphisms commuting with the group, trace determinant 3^18 and 36 norm-one units
+18 stable isotropic choices in each radical
+324 even unimodular gluings verified Counter({8: 259, 6: 65})
+Degree-16 rational constituent six times. The common sublattice has a vector of norm 6.
+Degree-48 rational constituent twice. All eight choices have a vector of norm 8.
+mod 2 verified False
+mod 3 verified False
+mod 17 False 0 201 expected 201
+mod 2 verified True
+mod 3 verified True
+mod 17 True 7 193 expected 193
+mod 17 True 13 241 expected 241
+mod 17 True 14 217 expected 217
+I8 total 10462480 orbits 21
+E8 total 10462480 orbits 9
+I8-5 306 11
+I8-6 3312 122
+I8-8 2542 130
+I8-9 18064 598
+I8-12 3200 94
+I8-14 4645 402
+I8-15 4645 269
+I8-16 9160 244
+I8-18 2240 149
+I8-20 1613 171
+E8-0 30 3
+E8-1 151 126
+E8-2 386 43
+E8-3 143 30
+E8-4 496 64
+E8-5 21 2
+E8-6 399 36
+E8-7 77 29
+E8-8 101 84
+Orbit coverage Counter({'I8': 10462480, 'E8': 10462480, 'subspaces': 51531, 'pairs': 2607, 'fixed6': 11})
+Witnesses by orbit length, sign and norm Counter({(4, 1, 8): 46107, (4, -1, 8): 46107, (4, 1, 4): 4046, (4, -1, 4): 4046, (2, 1, 8): 2263, (2, 1, 6): 344, (6, 1, 6): 11})
+Order 19 with fixed space. Moving-lattice cases 85
+Order 13 with fixed space. Signed permutation orbits [1, 27, 344, 41]
+All required 13:12 moving-lattice flags verified.
+Counter({(13, 4, True, 8): 3410, (13, 4, False, 8): 3228, (13, 6, True, 6): 319, (13, 2, True, 8): 100, (13, 4, True, 4): 89, (13, 3, False, 6): 71, (13, 6, False, 6): 68, (13, 4, False, 4): 55, (19, 6, False, 6): 44, (13, 2, True, 6): 41, (19, 2, False, 4): 18, (19, 2, False, 6): 18, (19, 2, False, 8): 4, (19, 6, True, 6): 1})
+case -1 sep 0 passed 0 / 0 calls 218212 nodes 1 11 27 89 177 140 52 21 9 7 7 0 0
+case 0 sep 0 passed 0 / 0 calls 2544982 nodes 1 6 22 130 962 2976 1795 846 593 230 139 0 0
+case 0 sep 4 passed 0 / 0 calls 1052091 nodes 1 6 30 128 990 431 238 20 20 0 0 0 0
+case 1 sep 2 passed 12 / 12 calls 63040 nodes 1 8 13 8 43 82 96 33 27 12 12 12 12
+case 1 sep 6 passed 88 / 88 calls 732830 nodes 1 6 42 223 680 570 369 113 113 88 88 88 88
+verified 100 coordinate matrices and 10 reductions
+case 0 covers 10440 spaces using 26 representatives
+case 1 covers 10440 spaces using 228 representatives
+case 2 covers 10440 spaces using 380 representatives
+case 3 covers 10440 spaces using 348 representatives
+case 4 covers 10440 spaces using 550 representatives
+case 5 covers 10440 spaces using 550 representatives
+case 6 covers 10440 spaces using 72 representatives
+case 7 covers 10440 spaces using 734 representatives
+case 8 covers 10440 spaces using 104 representatives
+case 9 covers 10440 spaces using 306 representatives
+17:8 vector counts [Counter({8: 3240}), Counter({8: 35508, 4: 120}), Counter({8: 84, 6: 16})]

@@ -1,0 +1,10 @@
+0 3 perp 72 Mat([3, 24])
+   BKZ-20: shortest found 10
+   BKZ-30: shortest found 10
+   BKZ-40: shortest found 10
+   BKZ-46: shortest found 8
+0 norm 8
+1 3 perp 72 Mat([3, 24])
+   BKZ-20: shortest found 12
+   BKZ-30: shortest found 8
+1 norm 8

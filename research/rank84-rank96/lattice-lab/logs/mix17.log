@@ -1,0 +1,8 @@
+P proj 306 gram Counter({1: 28, 17: 4}) min 6
+Q proj 612 gram Counter({17: 16, 1: 16}) min 12
+P p=2 factors [ [ 16, 1, 2 ] ] socle dimension 32 head dimension 32
+P p=3 factors [ [ 16, 2, 2 ] ] socle dimension 16 head dimension 16
+P p=17 factors [ [ 2, 1, 2 ], [ 14, 1, 2 ] ] socle dimension 4 head dimension 28
+Q p=2 factors [ [ 8, 1, 2 ], [ 8, 1, 2 ] ] socle dimension 32 head dimension 32
+Q p=3 factors [ [ 16, 2, 2 ] ] socle dimension 32 head dimension 32
+Q p=17 factors [ [ 8, 1, 4 ] ] socle dimension 16 head dimension 16

@@ -1,0 +1,42 @@
+match 0 7 8 0.24
+tried 3 20 0.5
+tried 3 80 2.31
+match 3 104 8 2.87
+tried 5 20 0.39
+match 5 41 8 1.0
+tried 6 20 0.02
+tried 6 80 0.05
+open 6 220
+match 7 9 8 0.37
+tried 9 20 1.5
+tried 9 80 3.73
+match 9 139 8 6.28
+tried 10 20 0.82
+match 10 48 8 2.16
+tried 11 20 0.02
+tried 11 80 0.08
+open 11 220
+tried 12 20 1.1
+tried 12 80 3.94
+match 12 113 8 5.75
+tried 14 20 0.64
+tried 14 80 4.17
+match 14 212 8 10.05
+tried 15 20 1.32
+tried 15 80 3.84
+match 15 140 8 6.03
+tried 20 20 0.45
+tried 20 80 3.39
+match 20 180 8 6.14
+tried 23 20 1.23
+tried 23 80 5.02
+open 23 220
+tried 26 20 0.7
+match 26 51 8 1.82
+tried 28 20 0.35
+tried 28 80 2.25
+match 28 165 8 5.69
+tried 32 20 0.61
+tried 32 80 2.35
+open 32 220
+elapsed 81.04

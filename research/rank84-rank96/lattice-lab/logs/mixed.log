@@ -1,0 +1,4 @@
+hom dim 8 antis 720
+gens 2 acting on 3 720 on 17 720
+fixed3 24 Mat([3, 24]) 6
+witness 6

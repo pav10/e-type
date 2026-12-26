@@ -1,0 +1,5 @@
+rank 2 modified aut 720 2 min 6
+rank 2 Gram [3, 32; 17, 8] basis 18 fixed Mat([3, 24]) 11
+rank 3 principal direct aut 10368 63
+rank 3 indecomposable aut 12096 3
+rank 3 Gram Mat([17, 12]) basis 12 fixed Mat([3, 24]) 11

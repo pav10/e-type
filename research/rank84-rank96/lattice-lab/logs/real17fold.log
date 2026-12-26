@@ -1,0 +1,10 @@
+0 26 Counter({8: 26}) 2.4
+1 228 Counter({8: 227, 'open': 1}) 8.4
+2 380 Counter({8: 377, 'open': 3}) 13.7
+3 348 Counter({8: 339, 'open': 9}) 19.1
+4 550 Counter({8: 536, 'open': 14}) 25.1
+5 550 Counter({8: 542, 'open': 8}) 30.8
+6 72 Counter({8: 67, 'open': 5}) 32.3
+7 734 Counter({8: 726, 'open': 8}) 39.9
+8 104 Counter({8: 101, 'open': 3}) 41.9
+9 306 Counter({8: 299, 'open': 7}) 45.9

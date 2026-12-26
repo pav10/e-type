@@ -7,6 +7,9 @@ related extension of Kitaoka's rank bound.
 Start with **[PLAN.md](PLAN.md)** — critical review of the earlier notes, the
 constructions, validation, first results and the next steps.
 
+The rank-84 and rank-96 search snapshot includes code, proofs, witnesses and
+notes for resuming the unfinished searches. [Research snapshot](research/rank84-rank96/README.md)
+
 ```bash
 ./setup.sh
 ```

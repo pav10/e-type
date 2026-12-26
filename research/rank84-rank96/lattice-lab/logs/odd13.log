@@ -1,0 +1,8 @@
+C6 0 1 Counter({False: 1}) 0.0
+C6 1 27 Counter({False: 25, True: 2}) 0.08
+C6 2 344 Counter({False: 312, True: 32}) 1.03
+C6 3 41 Counter({False: 23, True: 18}) 0.1
+() Counter({(4, False): 1})
+(2, 2) Counter({(4, False): 312, (6, False): 32})
+(3, 3) Counter({(4, False): 312, (6, False): 32})
+(2, 2, 2) Counter({(4, False): 23, (6, False): 18})

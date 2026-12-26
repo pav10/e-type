@@ -1,0 +1,2 @@
+projection lattice Counter({3: 44, 1: 32, 51: 20}) den rho 1
+O_F lattice [3, 64; 17, 20] Counter({3: 44, 1: 32, 51: 20}) diag min 188 8.2

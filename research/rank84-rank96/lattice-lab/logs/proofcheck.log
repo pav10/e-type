@@ -1,0 +1,10 @@
+prime 7 (fixed rank, glue exponent, fixed 3-exponent) [(12, 10, 6), (12, 12, 0), (12, 12, 6), (12, 12, 12), (0, 0, 0)]
+prime 11 (fixed rank, glue exponent, fixed 3-exponent) [(4, 4, 2)]
+prime 43 (fixed rank, glue exponent, fixed 3-exponent) [(0, 0, 0)]
+Checked 253 binary Hermitian forms with explicit witnesses {14: 210, 6: 1, 12: 42}
+group 12096 degree 42 trace of h 6 columns (zero-based) [0, 2, 4, 6, 12, 14, 24, 26, 32, 34, 44, 46]
+det of Q principal minor 23002559954684850733056 2-valuation 41
+Only fixed dimension zero survives for order 17.
+C17:C16 verified. Frames 2 C4 1232 minus C4 4640 C2 216
+Witness counts by (orbit length, sign, norm) [((2, 1, 6), 15), ((2, 1, 8), 201), ((4, -1, 8), 4424), ((4, 1, 8), 1116)]
+43:21 verified. Binary forms 40, representatives 5 witness norms [(2, 2), (4, 10), (6, 6), (8, 14), (10, 6), (12, 12), (14, 60)]

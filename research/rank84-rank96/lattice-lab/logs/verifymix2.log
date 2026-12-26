@@ -1,0 +1,10 @@
+group image 2 384 minor rank 384
+group image 3 256 minor rank 256
+group image 3 128 minor rank 128
+group image 17 356 minor rank 356
+P 2 Hermitian automorphism group 720 radical at 17 8
+All 720 glues at three, one orbit, norm 6
+P 3 Hermitian automorphism group 12096 radical at 17 12
+P^3 24 witnesses cover 53046 projective points, with 288 orbits left
+survivors 5
+All remaining P^3 flags have norm-8 witnesses

@@ -1,0 +1,11 @@
+p=7 rank 12, s=10, coefficient at norm 2 in 7-partial dual is -6
+p=5 fixed rank, glue exponent and smaller 3-exponent [(12, 10, 6), (12, 12, 6), (16, 13, 6), (16, 15, 2), (16, 15, 6), (20, 12, 10), (20, 14, 10), (20, 16, 6), (20, 16, 10), (24, 15, 10), (28, 12, 14), (28, 14, 14), (32, 13, 14), (36, 12, 18)]
+p=5 rank 28, odd indices 320437824 exceed 268451840
+Traceback (most recent call last):
+  File "/workspace/lattice-lab/proofs/check_primes84.py", line 165, in <module>
+    if __name__=='__main__':check()
+                            ^^^^^^^
+  File "/workspace/lattice-lab/proofs/check_primes84.py", line 157, in check
+    assert final==[(28,14,14,(1,-1)),(36,12,18,(-1,1))],final
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [(28, 14, 14, (1, -1)), (36, 12, 18, (1, 1)), (36, 12, 18, (1, -1)), (36, 12, 18, (-1, 1)), (36, 12, 18, (-1, -1))]

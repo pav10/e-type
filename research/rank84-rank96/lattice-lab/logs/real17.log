@@ -1,0 +1,51 @@
+new 0 480 semilinear True
+new 1 48 semilinear True
+new 2 32 semilinear True
+new 3 32 semilinear True
+new 4 24 semilinear True
+new 5 24 semilinear True
+new 6 288 semilinear True
+new 7 16 semilinear True
+new 8 144 semilinear True
+new 9 48 semilinear True
+types 10 Counter({7: 24, 2: 22, 6: 15, 3: 9, 0: 7, 8: 6, 1: 5, 4: 5, 5: 5, 9: 2})
+disc 8 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 4 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 13 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 13 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 13 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 15 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 16 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 15 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 16 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009
+disc 15 split True
+fixed 12 1
+fixed 24 24137569
+fixed 48 14063084452067724991009

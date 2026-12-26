@@ -1,0 +1,4 @@
+#!/bin/bash
+set -e
+export HOME=/workspace/gap-local/home
+exec /workspace/gap-local/gap-4.14.0/gap -A -T -q -x 4096 "$@"

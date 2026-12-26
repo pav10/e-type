@@ -1,0 +1,30 @@
+fixed 6 8 tensor
+fixed 7 8 tensor
+fixed 16 8 tensor
+fixed 17 8 tensor
+fixed 23 8 tensor
+unresolved 40
+try 41 2 32 8 Mat([2, 32])
+fixed 41 8 order2
+try 45 2 32 8 Mat([2, 32])
+fixed 45 8 order2
+try 46 2 32 8 Mat([2, 32])
+fixed 46 8 order2
+try 48 2 32 8 Mat([2, 32])
+fixed 48 8 order2
+try 52 2 32 8 Mat([2, 32])
+fixed 52 8 order2
+try 53 2 32 8 Mat([2, 32])
+fixed 53 8 order2
+try 55 2 32 8 Mat([2, 32])
+fixed 55 8 order2
+try 56 2 32 8 Mat([2, 32])
+fixed 56 8 order2
+fixed 58 8 tensor
+fixed 61 8 tensor
+try 62 2 32 8 Mat([2, 32])
+fixed 62 8 order2
+fixed 63 8 tensor
+try 64 2 32 8 Mat([2, 32])
+fixed 64 8 order2
+unresolved 65

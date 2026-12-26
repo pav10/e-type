@@ -1,0 +1,6 @@
+210 Counter({'(2, False)': 144, '(6, False)': 50, '(6, True)': 16}) 129.88
+420 Counter({'(2, False)': 288, '(6, False)': 100, '(6, True)': 32}) 273.23
+630 Counter({'(2, False)': 452, '(6, False)': 146, '(6, True)': 32}) 429.87
+840 Counter({'(2, False)': 616, '(6, False)': 192, '(6, True)': 32}) 582.37
+1050 Counter({'(2, False)': 826, '(6, False)': 192, '(6, True)': 32}) 821.3
+1260 Counter({'(2, False)': 1036, '(6, False)': 192, '(6, True)': 32}) 1006.94

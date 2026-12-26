@@ -1,0 +1,6 @@
+rational dimension 4
+End [2, 1, 0, -1; 1, 4, 1, -1; 0, 1, 4, -2; -1, -1, -2, 8]
+central module 288 [1, 1, 0, -1]
+symmetry 16 2
+gen 0 True 1
+gen 0 True 1

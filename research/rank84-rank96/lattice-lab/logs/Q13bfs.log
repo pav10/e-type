@@ -1,0 +1,34 @@
+class 0 order 7962624 shell 4 bound 4 vectors 96 roots 960 mass 0.0 goal 25.05324 t 1.54 cpu 0.62
+visiting 0,0 order 7962624 from 0
+at 0,0 0 tested 3 t 1.9
+class 1 order 276480 shell 4 bound 8 vectors 1344 roots 960 mass 0.0 goal 25.05324 t 4.81 cpu 1.92
+class 2 order 2592 shell 4 bound 8 vectors 360 roots 384 mass 0.00039 goal 25.05324 t 7.22 cpu 2.89
+class 3 order 1296 shell 8 bound 8 vectors 432 roots 96 mass 0.00116 goal 25.05324 t 8.75 cpu 3.62
+done 0,0 4 orbits new 3 total 4 mass 46229/39813120 open 37818132539/1509580800
+visiting 0,1 order 7962624 from 0
+at 0,1 0 tested 15 t 9.79
+class 4 order 1296 shell 8 bound 8 vectors 432 roots 96 mass 0.00193 goal 25.05324 t 16.59 cpu 6.73
+done 0,1 4 orbits new 1 total 5 mass 76949/39813120 open 12605655913/503193600
+visiting 1,0 order 276480 from 0
+at 1,0 0 tested 27 t 24.1
+class 5 order 3456 shell 4 bound 10 vectors 552 roots 384 mass 0.00222 goal 25.05324 t 27.44 cpu 11.18
+class 6 order 115200 shell 8 bound 8 vectors 960 roots 960 mass 0.00223 goal 25.05324 t 37.83 cpu 15.39
+class 7 order 72 shell 8 bound 10 vectors 192 roots 96 mass 0.01612 goal 25.05324 t 39.79 cpu 16.35
+class 8 order 144 shell 8 bound 8 vectors 144 roots 96 mass 0.02306 goal 25.05324 t 54.79 cpu 22.5
+done 1,0 8 orbits new 4 total 9 mass 4591273/199065600 open 839668183/33546240
+visiting 6,0 order 115200 from 0
+at 6,0 0 tested 51 t 57.11
+class 9 order 192 shell 8 bound 10 vectors 144 roots 96 mass 0.02827 goal 25.05324 t 58.12 cpu 24.07
+done 6,0 5 orbits new 1 total 10 mass 5628073/199065600 open 839493463/33546240
+visiting 1,1 order 276480 from 0
+at 1,1 0 tested 66 t 62.0
+class 10 order 144 shell 8 bound 8 vectors 144 roots 96 mass 0.03522 goal 25.05324 t 87.69 cpu 42.36
+class 11 order 72 shell 8 bound 10 vectors 192 roots 96 mass 0.04911 goal 25.05324 t 102.34 cpu 51.94
+done 1,1 8 orbits new 2 total 12 mass 9775273/199065600 open 838794583/33546240
+visiting 6,1 order 115200 from 0
+at 6,1 0 tested 90 t 103.24
+class 12 order 192 shell 8 bound 10 vectors 144 roots 96 mass 0.05431 goal 25.05324 t 131.81 cpu 69.54
+done 6,1 5 orbits new 1 total 13 mass 10812073/199065600 open 838619863/33546240
+visiting 5,0 order 3456 from 0
+at 5,0 0 tested 105 t 133.51
+class 13 order 3456 shell 4 bound 8 vectors 360 roots 240 mass 0.0546 goal 25.05324 t 137.3 cpu 73.42

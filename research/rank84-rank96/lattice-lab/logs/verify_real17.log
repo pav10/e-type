@@ -1,0 +1,12 @@
+verified 100 coordinate matrices and 10 reductions
+case 0 covers 10440 spaces using 26 representatives
+case 1 covers 10440 spaces using 228 representatives
+case 2 covers 10440 spaces using 380 representatives
+case 3 covers 10440 spaces using 348 representatives
+case 4 covers 10440 spaces using 550 representatives
+case 5 covers 10440 spaces using 550 representatives
+case 6 covers 10440 spaces using 72 representatives
+case 7 covers 10440 spaces using 734 representatives
+case 8 covers 10440 spaces using 104 representatives
+case 9 covers 10440 spaces using 306 representatives
+17:8 vector counts [Counter({8: 3240}), Counter({8: 35508, 4: 120}), Counter({8: 84, 6: 16})]

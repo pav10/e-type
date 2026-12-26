@@ -1,0 +1,30 @@
+d 20 E8 1
+B32 d 20 found 12 steps 66 time 1.32
+d 23 E8 2
+B32 d 23 found 12 steps 52 time 1.04
+d 31 E8 4
+B32 d 31 found 12 steps 105 time 2.28
+d 35 E8 2
+B32 d 35 found 12 steps 70 time 1.36
+d 39 E8 4
+B32 d 39 found 12 steps 107 time 2.12
+d 40 E8 3
+B32 d 40 found 12 steps 72 time 1.54
+d 43 E8 4
+B32 d 43 found 12 steps 106 time 2.64
+d 47 E8 6
+B32 d 47 found 12 steps 88 time 2.03
+d 51 E8 6
+B32 d 51 found 12 steps 128 time 2.82
+d 52 E8 5
+B32 d 52 found 12 steps 124 time 3.08
+d 55 E8 8
+B32 d 55 found 12 steps 72 time 1.76
+d 56 E8 6
+B32 d 56 found 12 steps 144 time 2.66
+d 59 E8 6
+B32 d 59 found 12 steps 146 time 3.12
+d 67 E8 6
+B32 d 67 found 12 steps 98 time 3.18
+d 71 E8 12
+B32 d 71 found 12 steps 104 time 2.04

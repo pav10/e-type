@@ -1,0 +1,3 @@
+all six powers conjugate, centralizer of order 84
+local witnesses 206418 norms Counter({14: 202569, 12: 3762, 10: 87}) min coverage by coloring 39
+seven-coordinate affine orbits 460 Counter({0: 445, 12: 6, 48: 3, 18: 3, 24: 2, 62622: 1}) first misses [([0, 0, 0, 0, 0, 0, 0], 62622, [4525, 4591, 4726, 4792]), ([0, 0, 0, 0, 0, 0, 1], 48, [46746, 46795, 46844, 46893]), ([0, 0, 0, 0, 0, 0, 2], 48, [46746, 46795, 46844, 46893]), ([0, 0, 0, 0, 0, 0, 3], 48, [46746, 46795, 46844, 46893])]

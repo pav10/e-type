@@ -1,0 +1,8 @@
+I8-6 122 Counter({'pairs killed': 122})
+I8-8 130 Counter({'pairs killed': 130})
+I8-12 94 Counter({'pairs killed': 94})
+I8-14 402 Counter({'pairs killed': 402})
+I8-15 269 Counter({'pairs killed': 269})
+I8-16 244 Counter({'pairs killed': 243})
+I8-16 [2, 1893] [2, 1893] 48 1
+E8-8 [2, 399] [4, 0] 48 16

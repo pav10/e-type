@@ -1,0 +1,54 @@
+initial 250 mass 1167/10 rem 49/3 time 5.0
+250 from 0 382 aut 6 mass 1753/15 rem 97/6 num 1 t 6.31 cpu 2.6
+251 from 0 417 aut 6 mass 3511/30 rem 16 num 2 t 6.61 cpu 2.7
+252 from 0 489 aut 6 mass 586/5 rem 95/6 num 3 t 7.08 cpu 2.8
+253 from 0 366 aut 6 mass 3521/30 rem 47/3 num 4 t 7.25 cpu 2.9
+254 from 0 94 aut 6 mass 1763/15 rem 31/2 num 6 t 7.33 cpu 2.9
+255 from 0 742 aut 6 mass 1177/10 rem 46/3 num 8 t 7.69 cpu 3.1
+256 from 0 400 aut 6 mass 1768/15 rem 91/6 num 11 t 7.76 cpu 3.2
+257 from 0 93 aut 6 mass 3541/30 rem 15 num 12 t 7.84 cpu 3.2
+258 from 0 347 aut 6 mass 591/5 rem 89/6 num 16 t 8.2 cpu 3.5
+259 from 0 78 aut 6 mass 3551/30 rem 44/3 num 17 t 8.29 cpu 3.5
+260 from 0 346 aut 6 mass 1778/15 rem 29/2 num 21 t 8.34 cpu 3.6
+261 from 0 57 aut 6 mass 1187/10 rem 43/3 num 22 t 8.43 cpu 3.6
+262 from 0 56 aut 6 mass 1783/15 rem 85/6 num 25 t 8.51 cpu 3.6
+step 0 total 26 rem 85/6 t 8.5
+263 from 67 80 aut 2 mass 3581/30 rem 41/3 num 47 t 8.83 cpu 3.8
+264 from 67 475 aut 2 mass 1798/15 rem 79/6 num 58 t 9.23 cpu 3.9
+265 from 4 400 aut 2 mass 3611/30 rem 38/3 num 65 t 9.34 cpu 4.0
+266 from 4 362 aut 2 mass 1813/15 rem 73/6 num 75 t 9.46 cpu 4.0
+267 from 4 453 aut 2 mass 3641/30 rem 35/3 num 83 t 10.24 cpu 4.3
+268 from 4 56 aut 2 mass 1828/15 rem 67/6 num 88 t 10.42 cpu 4.4
+269 from 4 780 aut 2 mass 3671/30 rem 32/3 num 95 t 10.7 cpu 4.5
+270 from 5 706 aut 2 mass 1843/15 rem 61/6 num 104 t 10.97 cpu 4.6
+271 from 5 473 aut 2 mass 3701/30 rem 29/3 num 111 t 11.35 cpu 4.8
+272 from 5 724 aut 2 mass 1858/15 rem 55/6 num 137 t 11.79 cpu 4.9
+273 from 37 346 aut 2 mass 3731/30 rem 26/3 num 217 t 12.59 cpu 5.3
+274 from 1 333 aut 2 mass 1873/15 rem 49/6 num 237 t 13.65 cpu 5.7
+275 from 1 369 aut 2 mass 3761/30 rem 23/3 num 253 t 14.07 cpu 5.9
+276 from 1 351 aut 2 mass 1888/15 rem 43/6 num 254 t 14.45 cpu 6.0
+277 from 2 1092 aut 2 mass 3791/30 rem 20/3 num 263 t 15.03 cpu 6.2
+278 from 3 1269 aut 2 mass 1903/15 rem 37/6 num 312 t 17.42 cpu 7.2
+step 10 total 418 rem 37/6 t 21.4
+279 from 24 347 aut 2 mass 3821/30 rem 17/3 num 422 t 22.12 cpu 9.0
+280 from 24 548 aut 2 mass 1918/15 rem 31/6 num 432 t 22.43 cpu 9.2
+281 from 33 329 aut 2 mass 3851/30 rem 14/3 num 471 t 23.64 cpu 9.7
+282 from 33 655 aut 2 mass 1933/15 rem 25/6 num 492 t 24.94 cpu 10.2
+283 from 38 691 aut 2 mass 3881/30 rem 11/3 num 542 t 25.42 cpu 10.4
+284 from 38 1111 aut 2 mass 1948/15 rem 19/6 num 566 t 25.66 cpu 10.5
+step 20 total 818 rem 19/6 t 27.8
+285 from 22 75 aut 2 mass 3911/30 rem 8/3 num 935 t 29.02 cpu 11.9
+286 from 25 2375 aut 2 mass 1963/15 rem 13/6 num 952 t 29.76 cpu 12.2
+step 30 total 1218 rem 13/6 t 33.2
+287 from 43 192 aut 2 mass 3941/30 rem 5/3 num 1326 t 34.44 cpu 14.0
+step 40 total 1618 rem 5/3 t 38.7
+288 from 69 918 aut 2 mass 1978/15 rem 7/6 num 1734 t 41.25 cpu 16.3
+step 50 total 2018 rem 7/6 t 44.9
+step 60 total 2418 rem 7/6 t 49.7
+step 70 total 2812 rem 7/6 t 52.6
+step 80 total 3206 rem 7/6 t 55.3
+step 90 total 3606 rem 7/6 t 60.1
+step 100 total 4006 rem 7/6 t 64.4
+step 110 total 4406 rem 7/6 t 69.1
+step 120 total 4806 rem 7/6 t 73.8
+finished 289 mass 1978/15 rem 7/6 time 76.3

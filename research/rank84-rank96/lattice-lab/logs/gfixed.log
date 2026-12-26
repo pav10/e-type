@@ -1,0 +1,22 @@
+base Mat([3, 16]) 6
+0 Mat([3, 32]) no vector below 10
+1 Mat([3, 32]) no vector below 10
+3 Mat([3, 32]) no vector below 10
+5 Mat([3, 32]) no vector below 10
+6 Mat([3, 32]) no vector below 10
+7 Mat([3, 32]) no vector below 10
+8 Mat([3, 32]) 6 192
+9 Mat([3, 32]) no vector below 10
+10 Mat([3, 32]) no vector below 10
+11 Mat([3, 32]) no vector below 10
+12 Mat([3, 32]) no vector below 10
+13 Mat([3, 32]) no vector below 10
+14 Mat([3, 32]) no vector below 10
+15 Mat([3, 32]) no vector below 10
+20 Mat([3, 32]) no vector below 10
+21 Mat([3, 32]) no vector below 10
+23 Mat([3, 32]) no vector below 10
+25 Mat([3, 32]) no vector below 10
+26 Mat([3, 32]) no vector below 10
+28 Mat([3, 32]) no vector below 10
+32 Mat([3, 32]) no vector below 10

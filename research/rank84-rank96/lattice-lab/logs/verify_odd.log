@@ -1,0 +1,4 @@
+Order 19 with fixed space. Moving-lattice cases 85
+Order 13 with fixed space. Signed permutation orbits [1, 27, 344, 41]
+All required 13:12 moving-lattice flags verified.
+Counter({(13, 4, True, 8): 3410, (13, 4, False, 8): 3228, (13, 6, True, 6): 319, (13, 2, True, 8): 100, (13, 4, True, 4): 89, (13, 3, False, 6): 71, (13, 6, False, 6): 68, (13, 4, False, 4): 55, (19, 6, False, 6): 44, (13, 2, True, 6): 41, (19, 2, False, 4): 18, (19, 2, False, 6): 18, (19, 2, False, 8): 4, (19, 6, True, 6): 1})

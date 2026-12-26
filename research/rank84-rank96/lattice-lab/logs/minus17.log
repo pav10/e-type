@@ -1,0 +1,11 @@
+step 60 400
+step 240 1200
+step 280 1320
+step 440 2080
+step 540 2720
+step 880 3600
+step 920 3760
+step 960 3840
+step 1000 4120
+step 1180 4480
+done 4640 Counter({(0, 1, False): 1380, (0, 2, False): 1380, (1, 1, False): 832, (1, 2, False): 832, (0, 1, True): 60, (0, 2, True): 60, (1, 1, True): 48, (1, 2, True): 48})

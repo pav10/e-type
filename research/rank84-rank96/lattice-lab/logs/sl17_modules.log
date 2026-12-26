@@ -1,0 +1,5 @@
+2 p=2 factors [ [ 48, 3, 2 ] ] socle dimension 96 head dimension 96
+3 p=3 factors [ [ 16, 2, 6 ] ] socle dimension 16 head dimension 16
+7 p=17 factors [ [ 16, 1, 2 ] ] socle dimension 32 head dimension 32
+13 p=17 factors [ [ 6, 1, 2 ], [ 10, 1, 2 ] ] socle dimension 12 head dimension 20
+14 p=17 factors [ [ 4, 1, 2 ], [ 12, 1, 2 ] ] socle dimension 8 head dimension 24

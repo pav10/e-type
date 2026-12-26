@@ -1,0 +1,21 @@
+cases-129 11 {4: 3, 6: 3, 8: 3, 10: 1, 12: 1}
+cases-147 11 {4: 11}
+cases-195 4 {8: 4}
+cases-208 1 {2: 1}
+cases-224 1 {2: 1}
+cases-260 4 {4: 4}
+cases-280 4 {4: 4}
+cases-288 2 {2: 2}
+cases-312 8 {4: 8}
+cases-336 8 {4: 8}
+cases-360 12 {2: 1, 4: 11}
+cases-420 10 {4: 3, 8: 7}
+twisted-129 11 {8: 4, 10: 1, 14: 6}
+twisted-147 11 {8: 5, 10: 6}
+twisted-195 4 {8: 4}
+twisted-208 1 {4: 1}
+twisted-224 1 {4: 1}
+twisted-260 4 {6: 2, 8: 2}
+twisted-280 4 {6: 2, 8: 2}
+twisted-288 2 {4: 2}
+Counter({(96, 'excluded'): 70, (84, 'excluded'): 44})

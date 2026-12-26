@@ -1,0 +1,12 @@
+begin 0 cursor 0 size 1 special 1 minimum shell pairs 4305 workers 3
+progress 0 1 6 3 397 0.75 rate 1.33
+progress 0 2343 17905 49 17 62.65 rate 37.4
+progress 0 4263 32561 49 13 126.48 rate 33.7
+progress 0 5799 44169 53 13 192.7 rate 30.09
+progress 0 7335 55570 89 13 253.94 rate 28.88
+progress 0 9063 68205 91 13 314.88 rate 28.78
+progress 0 11559 86224 95 13 377.38 rate 30.63
+progress 0 14055 104010 97 11 437.73 rate 32.11
+progress 0 16359 120054 109 11 499.81 rate 32.73
+progress 0 18855 137570 119 11 560.69 rate 33.63
+progress 0 20000 145448 121 11 594.9 rate 33.62

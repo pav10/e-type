@@ -1,0 +1,4 @@
+# The matrix cache is restored from the separately saved archive.
+/lattices.bin
+/lattices.bin.*
+/lattice-cache43.bin.zst

@@ -1,0 +1,4 @@
+Nilpotent case checked with four local vectors and 343 moment triples
+Five-block witnesses Counter({14: 150883, 12: 5000, 10: 6})
+total 958707 cols 1484 left 1756 v0 14 time 33.8102
+Remaining cases Counter({'normalizer': 1734, 12: 22})

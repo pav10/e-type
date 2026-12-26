@@ -1,0 +1,13 @@
+state 0 1
+state 0 -1
+state 1 1
+state 1 -1
+state 2 1
+state 2 -1
+state 3 1
+state 3 -1
+state 4 1
+state 4 -1
+state 5 1
+aut 311040 2 0.016
+new 11 [9] mass 28142383/9057484800 rem 0

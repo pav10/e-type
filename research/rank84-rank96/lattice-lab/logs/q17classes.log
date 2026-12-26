@@ -1,0 +1,87 @@
+class 0 key (9, 54, 117, 117, 432, 405, 801, 2268) aut 1296 mass 1/1296 remaining 7913/1008 percent 0.0098 t 0.32
+class 1 key (0, 18, 24, 45, 108, 363, 684, 1872) aut 48 mass 7/324 remaining 1973/252 percent 0.2752 t 0.36
+class 2 key (0, 18, 24, 45, 108, 363, 684, 1872) aut 48 mass 55/1296 remaining 7871/1008 percent 0.5405 t 0.38
+class 3 key (3, 6, 45, 69, 264, 477, 1029, 1764) aut 48 mass 41/648 remaining 3925/504 percent 0.8059 t 0.42
+class 4 key (3, 6, 39, 57, 396, 321, 879, 2040) aut 144 mass 91/1296 remaining 7843/1008 percent 0.8944 t 0.46
+class 5 key (6, 21, 45, 192, 258, 621, 1041, 1611) aut 144 mass 25/324 remaining 653/84 percent 0.9828 t 0.5
+end of 0
+class 6 key (0, 3, 9, 57, 183, 375, 804, 1800) aut 4 mass 53/162 remaining 158/21 percent 4.1671 t 0.59
+class 7 key (0, 3, 15, 45, 171, 387, 834, 1788) aut 4 mass 187/324 remaining 611/84 percent 7.3515 t 0.63
+class 8 key (0, 0, 12, 51, 168, 411, 876, 1734) aut 4 mass 67/81 remaining 295/42 percent 10.5358 t 0.67
+class 9 key (0, 0, 12, 51, 168, 411, 876, 1734) aut 8 mass 617/648 remaining 1159/168 percent 12.1279 t 0.72
+class 10 key (0, 9, 15, 54, 144, 381, 765, 1809) aut 12 mass 671/648 remaining 1145/168 percent 13.1894 t 0.74
+class 11 key (0, 9, 9, 72, 126, 405, 765, 1755) aut 48 mass 1369/1296 remaining 761/112 percent 13.4547 t 0.78
+class 12 key (0, 6, 12, 57, 156, 387, 792, 1788) aut 16 mass 725/648 remaining 377/56 percent 14.2508 t 0.82
+class 13 key (0, 9, 18, 36, 198, 315, 720, 1935) aut 12 mass 779/648 remaining 1117/168 percent 15.3123 t 0.89
+class 14 key (0, 6, 12, 69, 96, 459, 852, 1656) aut 16 mass 1639/1296 remaining 2213/336 percent 16.1083 t 0.91
+class 15 key (0, 9, 3, 96, 78, 465, 795, 1635) aut 48 mass 833/648 remaining 1103/168 percent 16.3737 t 0.92
+class 16 key (0, 3, 21, 36, 144, 417, 879, 1743) aut 4 mass 995/648 remaining 1061/168 percent 19.558 t 0.98
+class 17 key (0, 3, 12, 60, 132, 435, 864, 1695) aut 8 mass 269/162 remaining 130/21 percent 21.1502 t 1.02
+class 18 key (0, 12, 9, 69, 150, 357, 693, 1848) aut 24 mass 1103/648 remaining 1033/168 percent 21.6809 t 1.06
+class 19 key (0, 6, 15, 51, 150, 393, 807, 1782) aut 8 mass 148/81 remaining 253/42 percent 23.2731 t 1.16
+end of 1
+class 20 key (0, 0, 12, 51, 168, 411, 876, 1734) aut 8 mass 1265/648 remaining 991/168 percent 24.8652 t 1.5
+class 21 key (0, 6, 12, 57, 156, 387, 792, 1788) aut 16 mass 2611/1296 remaining 1961/336 percent 25.6613 t 1.72
+class 22 key (0, 6, 12, 69, 96, 459, 852, 1656) aut 16 mass 673/324 remaining 485/84 percent 26.4574 t 1.82
+class 23 key (0, 3, 12, 60, 132, 435, 864, 1695) aut 8 mass 1427/648 remaining 949/168 percent 28.0495 t 2.06
+end of 2
+class 24 key (0, 0, 12, 63, 108, 483, 936, 1602) aut 48 mass 2881/1296 remaining 1891/336 percent 28.3149 t 2.4
+class 25 key (0, 0, 12, 39, 228, 339, 816, 1866) aut 16 mass 1481/648 remaining 935/168 percent 29.111 t 2.52
+class 26 key (0, 3, 18, 42, 150, 411, 864, 1749) aut 8 mass 781/324 remaining 457/84 percent 30.7031 t 2.59
+class 27 key (0, 3, 6, 66, 174, 387, 804, 1773) aut 8 mass 1643/648 remaining 893/168 percent 32.2953 t 2.61
+class 28 key (0, 3, 15, 54, 126, 441, 879, 1689) aut 16 mass 3367/1296 remaining 1765/336 percent 33.0914 t 2.94
+class 29 key (0, 3, 21, 30, 174, 381, 849, 1809) aut 24 mass 3421/1296 remaining 1751/336 percent 33.6221 t 2.96
+class 30 key (0, 3, 6, 66, 174, 387, 804, 1773) aut 8 mass 3583/1296 remaining 1709/336 percent 35.2143 t 3.0
+class 31 key (0, 3, 18, 42, 150, 411, 864, 1749) aut 8 mass 3745/1296 remaining 1667/336 percent 36.8064 t 3.02
+class 32 key (0, 0, 12, 39, 228, 339, 816, 1866) aut 16 mass 1913/648 remaining 823/168 percent 37.6025 t 3.07
+class 33 key (0, 0, 12, 63, 108, 483, 936, 1602) aut 48 mass 3853/1296 remaining 1639/336 percent 37.8679 t 3.09
+class 34 key (3, 0, 15, 123, 336, 441, 963, 1770) aut 48 mass 485/162 remaining 34/7 percent 38.1332 t 3.19
+class 35 key (3, 3, 33, 102, 234, 537, 1071, 1629) aut 24 mass 1967/648 remaining 809/168 percent 38.6639 t 3.3
+class 36 key (3, 9, 63, 48, 162, 573, 1137, 1623) aut 72 mass 247/81 remaining 605/126 percent 38.8408 t 3.35
+class 37 key (3, 0, 21, 135, 204, 597, 1113, 1494) aut 72 mass 1985/648 remaining 2413/504 percent 39.0177 t 3.45
+end of 3
+end of 4
+class 38 key (0, 9, 0, 90, 144, 387, 720, 1773) aut 48 mass 3997/1296 remaining 4805/1008 percent 39.2831 t 4.52
+class 39 key (0, 9, 0, 90, 144, 387, 720, 1773) aut 48 mass 503/162 remaining 299/63 percent 39.5485 t 4.56
+end of 5
+class 40 key (0, 0, 18, 36, 171, 405, 891, 1755) aut 2 mass 292/81 remaining 535/126 percent 45.9171 t 5.23
+class 41 key (0, 0, 15, 39, 192, 381, 861, 1794) aut 4 mass 1249/324 remaining 1007/252 percent 49.1014 t 5.56
+class 42 key (0, 0, 9, 54, 189, 387, 846, 1773) aut 12 mass 319/81 remaining 493/126 percent 50.1629 t 5.61
+class 43 key (0, 0, 0, 72, 207, 369, 801, 1791) aut 12 mass 1303/324 remaining 965/252 percent 51.2243 t 5.63
+class 44 key (0, 3, 6, 66, 174, 387, 804, 1773) aut 12 mass 665/162 remaining 236/63 percent 52.2857 t 5.88
+class 45 key (0, 0, 9, 60, 159, 423, 876, 1707) aut 4 mass 1411/324 remaining 881/252 percent 55.4701 t 5.93
+class 46 key (0, 0, 9, 60, 159, 423, 876, 1707) aut 4 mass 373/81 remaining 409/126 percent 58.6544 t 5.98
+class 47 key (0, 0, 6, 66, 165, 417, 861, 1713) aut 4 mass 1573/324 remaining 755/252 percent 61.8387 t 6.23
+class 48 key (0, 0, 15, 39, 192, 381, 861, 1794) aut 4 mass 827/162 remaining 173/63 percent 65.023 t 6.57
+class 49 key (0, 0, 0, 72, 207, 369, 801, 1791) aut 12 mass 1681/324 remaining 671/252 percent 66.0845 t 6.69
+class 50 key (0, 0, 9, 54, 189, 387, 846, 1773) aut 12 mass 427/81 remaining 325/126 percent 67.1459 t 6.71
+class 51 key (0, 3, 12, 63, 117, 453, 879, 1662) aut 4 mass 1789/324 remaining 587/252 percent 70.3302 t 7.0
+class 52 key (0, 0, 6, 66, 165, 417, 861, 1713) aut 4 mass 935/162 remaining 131/63 percent 73.5145 t 7.24
+class 53 key (0, 0, 6, 66, 165, 417, 861, 1713) aut 4 mass 1951/324 remaining 461/252 percent 76.6989 t 7.53
+class 54 key (0, 0, 0, 87, 132, 459, 876, 1626) aut 16 mass 7885/1296 remaining 1781/1008 percent 77.4949 t 7.69
+class 55 key (0, 0, 12, 60, 123, 465, 921, 1635) aut 4 mass 8209/1296 remaining 1529/1008 percent 80.6793 t 7.7
+class 56 key (0, 0, 9, 63, 144, 441, 891, 1674) aut 12 mass 8317/1296 remaining 1445/1008 percent 81.7407 t 7.81
+class 57 key (0, 0, 9, 57, 174, 405, 861, 1740) aut 4 mass 8641/1296 remaining 1193/1008 percent 84.925 t 7.86
+class 58 key (0, 3, 0, 84, 156, 411, 804, 1719) aut 16 mass 4361/648 remaining 565/504 percent 85.7211 t 8.21
+class 59 key (0, 0, 9, 63, 144, 441, 891, 1674) aut 12 mass 4415/648 remaining 523/504 percent 86.7825 t 8.37
+end of 6
+class 60 key (0, 0, 21, 36, 135, 447, 936, 1683) aut 12 mass 4469/648 remaining 481/504 percent 87.844 t 9.44
+class 61 key (0, 3, 24, 36, 108, 459, 924, 1671) aut 16 mass 9019/1296 remaining 899/1008 percent 88.6401 t 9.54
+class 62 key (0, 0, 12, 51, 168, 411, 876, 1734) aut 4 mass 9343/1296 remaining 647/1008 percent 91.8244 t 11.52
+class 63 key (0, 9, 24, 45, 81, 453, 855, 1692) aut 12 mass 9451/1296 remaining 563/1008 percent 92.8858 t 12.31
+class 64 key (0, 0, 21, 30, 165, 411, 906, 1749) aut 4 mass 9775/1296 remaining 311/1008 percent 96.0701 t 12.91
+end of 7
+class 65 key (0, 0, 9, 72, 99, 495, 936, 1575) aut 18 mass 9847/1296 remaining 85/336 percent 96.7778 t 16.6
+end of 8
+class 66 key (0, 0, 18, 45, 126, 459, 936, 1656) aut 12 mass 9955/1296 remaining 19/112 percent 97.8392 t 22.99
+end of 9
+end of 10
+class 67 key (0, 0, 0, 63, 252, 315, 756, 1890) aut 336 mass 4357/567 remaining 1/6 percent 97.8771 t 28.43
+end of 11
+end of 12
+end of 13
+class 68 key (0, 0, 3, 81, 126, 465, 891, 1620) aut 12 mass 17617/2268 remaining 1/12 percent 98.9386 t 39.61
+end of 14
+end of 15
+class 69 key (0, 0, 18, 45, 126, 459, 936, 1656) aut 12 mass 8903/1134 remaining 0 percent 100.0 t 51.71
+total 70 mass 8903/1134 goal 8903/1134 missing 0

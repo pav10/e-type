@@ -1,0 +1,14 @@
+0 choices [96, 72, 48, 24] order 7962624 expected 7962624 time 0.138
+1 choices [48, 24, 480, 2] order 276480 expected 276480 time 0.849
+2 choices [24, 216, 8, 3] order 2592 expected 2592 time 0.387
+3 choices [432, 14, 6, 3] order 1296 expected 1296 time 0.748
+4 choices [432, 14, 6, 3] order 1296 expected 1296 time 0.704
+5 choices [24, 72, 1, 2] order 3456 expected 3456 time 0.264
+6 choices [960, 2, 480, 2] order 115200 expected 115200 time 1.359
+7 choices [24, 2, 48, 3] order 72 expected 72 time 0.509
+8 choices [144, 2, 72, 2] order 144 expected 144 time 5.904
+9 choices [48, 2, 24, 2] order 192 expected 192 time 0.345
+10 choices [144, 2, 72, 2] order 144 expected 144 time 5.09
+11 choices [24, 2, 48, 3] order 72 expected 72 time 0.357
+12 choices [48, 2, 24, 2] order 192 expected 192 time 0.32
+13 choices [24, 72, 4, 2] order 3456 expected 3456 time 0.194

@@ -1,0 +1,4 @@
+witnesses Counter({np.int64(8): 1420})
+generators 3
+covered 53046 1508598
+rest 288 Counter({6048: 198, 3024: 82, 1512: 4, 1008: 4})

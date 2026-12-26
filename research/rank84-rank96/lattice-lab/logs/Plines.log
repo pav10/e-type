@@ -1,0 +1,4 @@
+start B_T 4
+146880 73440
+Counter({4: 146880}) cosets Counter({510: 288})
+m 3 cross Counter({1: 192, 2: 144, 0: 36})

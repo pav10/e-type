@@ -1,0 +1,11 @@
+class orders [ 1, 2, 4, 3, 6, 8, 8, 16, 16, 16, 16, 9, 18, 9, 18, 9, 18, 17, 34, 17, 34 ]
+12 degree 8 indicator -1 invariants 0 conductor 17
+13 degree 8 indicator -1 invariants 0 conductor 17
+14 degree 16 indicator -1 invariants 0 conductor 1
+15 degree 16 indicator -1 invariants 0 conductor 9
+16 degree 16 indicator -1 invariants 0 conductor 9
+17 degree 16 indicator -1 invariants 0 conductor 9
+18 degree 18 indicator -1 invariants 2 conductor 16
+19 degree 18 indicator -1 invariants 2 conductor 16
+20 degree 18 indicator -1 invariants 2 conductor 16
+21 degree 18 indicator -1 invariants 2 conductor 16

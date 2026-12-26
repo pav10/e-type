@@ -1,0 +1,23 @@
+Q class 0 order 10368 roots 720
+Q class 1 order 192 roots 144
+Q class 2 order 576 roots 720
+Q class 3 order 192 roots 144
+Q class 4 order 12 roots 72
+Q class 5 order 24 roots 144
+Q class 6 order 48 roots 288
+Q class 7 order 32 roots 144
+Q class 8 order 12 roots 72
+Q class 9 order 12 roots 144
+Q class 10 order 672 roots 0
+Q class 11 order 336 roots 0
+Q class 12 order 192 roots 0
+Q class 13 order 96 roots 0
+Q class 14 order 48 roots 0
+Q class 15 order 32 roots 0
+Q class 16 order 12096 roots 0
+Q class 17 order 2880 roots 720
+Q class 18 order 32 roots 144
+Q class 19 order 36 roots 72
+Q class 20 order 8 roots 72
+Q class 21 order 24 roots 72
+Mass 237431/362880 witness norms Counter({6: 15, 8: 7})

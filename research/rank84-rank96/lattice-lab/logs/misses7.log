@@ -1,0 +1,56 @@
+sign 0000001 affine 6 targets 137788
+request 24
+nz 1 leading 38 solutions 206976 covered 24 remaining 0 time 0.287173
+leading 38 tries 173374 second 19700 solutions 206976 covered 24 remaining 0 time 0.287306
+sign 0000002 affine 6 targets 137788
+request 24
+nz 1 leading 38 solutions 206976 covered 24 remaining 0 time 0.102182
+leading 38 tries 173374 second 19700 solutions 206976 covered 24 remaining 0 time 0.102305
+sign 0000003 affine 6 targets 137788
+request 24
+nz 1 leading 38 solutions 206976 covered 24 remaining 0 time 0.25088
+leading 38 tries 173374 second 19700 solutions 206976 covered 24 remaining 0 time 0.251109
+sign 0000011 affine 2 targets 412972
+request 6
+nz 1 leading 72 solutions 406014 covered 6 remaining 0 time 0.372392
+leading 72 tries 335484 second 46752 solutions 406014 covered 6 remaining 0 time 0.372445
+sign 0000012 affine 1 targets 823543
+request 18
+nz 1 leading 453 solutions 1851710 covered 18 remaining 0 time 0.787119
+leading 453 tries 1799237 second 256879 solutions 1851710 covered 18 remaining 0 time 0.787796
+sign 0000013 affine 1 targets 823543
+request 18
+nz 1 leading 629 solutions 2508359 covered 18 remaining 0 time 0.8831
+leading 629 tries 2439986 second 349257 solutions 2508359 covered 18 remaining 0 time 0.883162
+sign 0000022 affine 2 targets 412972
+request 6
+nz 1 leading 72 solutions 406651 covered 6 remaining 0 time 0.135203
+leading 72 tries 335555 second 46758 solutions 406651 covered 6 remaining 0 time 0.135267
+sign 0000023 affine 1 targets 823543
+request 18
+nz 1 leading 777 solutions 3021487 covered 18 remaining 0 time 1.01276
+leading 777 tries 2984620 second 428158 solutions 3021487 covered 18 remaining 0 time 1.01289
+sign 0000033 affine 2 targets 412972
+request 6
+nz 1 leading 27 solutions 233583 covered 6 remaining 0 time 0.285201
+leading 27 tries 167553 second 22897 solutions 233583 covered 6 remaining 0 time 0.285326
+sign 0001023 affine 1 targets 823543
+request 24
+nz 1 leading 245 solutions 1163848 covered 24 remaining 0 time 0.652786
+leading 245 tries 1024836 second 151450 solutions 1163848 covered 24 remaining 0 time 0.652899
+sign 0001032 affine 1 targets 823543
+request 24
+nz 1 leading 309 solutions 1417129 covered 24 remaining 0 time 0.526325
+leading 309 tries 1271399 second 186692 solutions 1417129 covered 24 remaining 0 time 0.526392
+sign 0001223 affine 1 targets 823543
+request 12
+nz 1 leading 21 solutions 211974 covered 12 remaining 0 time 0.424528
+leading 21 tries 106338 second 15330 solutions 211974 covered 12 remaining 0 time 0.424587
+sign 0001332 affine 1 targets 823543
+request 12
+nz 1 leading 12 solutions 131712 covered 12 remaining 0 time 0.312904
+leading 12 tries 60917 second 8155 solutions 131712 covered 12 remaining 0 time 0.313315
+sign 0002113 affine 1 targets 823543
+request 12
+nz 1 leading 12 solutions 131712 covered 12 remaining 0 time 0.722371
+leading 12 tries 60917 second 8155 solutions 131712 covered 12 remaining 0 time 0.722478

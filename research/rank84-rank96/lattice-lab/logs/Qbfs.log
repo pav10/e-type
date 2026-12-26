@@ -1,0 +1,27 @@
+class 0 key ((0, 18, 0, 378, 108, 4932), 720) aut 10368 mass 1/10368 remaining 19783/30240 percent 0.0147 t 0.8
+class 1 key ((0, 0, 0, 126, 18, 1440), 144) aut 192 mass 55/10368 remaining 39251/60480 percent 0.8108 t 1.45
+class 2 key ((0, 6, 0, 162, 60, 2388), 720) aut 576 mass 73/10368 remaining 19573/30240 percent 1.0761 t 2.5
+class 3 key ((0, 0, 0, 126, 18, 1440), 144) aut 192 mass 127/10368 remaining 38831/60480 percent 1.8721 t 3.29
+end of 0
+class 4 key ((0, 0, 0, 18, 0, 1278), 72) aut 12 mass 991/10368 remaining 33791/60480 percent 14.6085 t 4.5
+class 5 key ((0, 0, 0, 18, 0, 1260), 144) aut 24 mass 1423/10368 remaining 31271/60480 percent 20.9766 t 5.06
+class 6 key ((0, 0, 0, 42, 12, 1248), 288) aut 48 mass 1639/10368 remaining 30011/60480 percent 24.1607 t 9.42
+class 7 key ((0, 0, 0, 42, 6, 1296), 144) aut 32 mass 1963/10368 remaining 28121/60480 percent 28.9368 t 9.79
+class 8 key ((0, 0, 0, 18, 0, 1278), 72) aut 12 mass 2827/10368 remaining 23081/60480 percent 41.6732 t 10.53
+class 9 key ((0, 0, 0, 18, 0, 1260), 144) aut 12 mass 3691/10368 remaining 18041/60480 percent 54.4095 t 11.01
+class 10 key ((0, 0, 0, 126, 0, 1512), 0) aut 672 mass 25945/72576 remaining 17951/60480 percent 54.6369 t 11.62
+class 11 key ((0, 0, 0, 126, 0, 1512), 0) aut 336 mass 26161/72576 remaining 17771/60480 percent 55.0918 t 12.44
+class 12 key ((0, 0, 0, 90, 0, 1440), 0) aut 192 mass 26539/72576 remaining 1091/3780 percent 55.8878 t 12.84
+class 13 key ((0, 0, 0, 42, 0, 1344), 0) aut 96 mass 27295/72576 remaining 8413/30240 percent 57.4799 t 13.29
+class 14 key ((0, 0, 0, 54, 0, 1368), 0) aut 48 mass 28807/72576 remaining 7783/30240 percent 60.6639 t 13.77
+class 15 key ((0, 0, 0, 30, 0, 1320), 0) aut 32 mass 31075/72576 remaining 3419/15120 percent 65.4401 t 13.91
+class 16 key ((0, 0, 0, 378, 0, 2016), 0) aut 12096 mass 31081/72576 remaining 217/960 percent 65.4527 t 23.66
+end of 1
+class 17 key ((0, 6, 0, 174, 36, 2460), 720) aut 2880 mass 155531/362880 remaining 65/288 percent 65.5058 t 28.05
+class 18 key ((0, 0, 0, 42, 6, 1296), 144) aut 32 mass 166871/362880 remaining 7/36 percent 70.2819 t 31.58
+end of 2
+end of 3
+class 19 key ((0, 0, 0, 0, 0, 1242), 72) aut 36 mass 176951/362880 remaining 1/6 percent 74.5273 t 59.45
+class 20 key ((0, 0, 0, 6, 0, 1254), 72) aut 8 mass 222311/362880 remaining 1/24 percent 93.6318 t 60.54
+class 21 key ((0, 0, 0, 18, 0, 1278), 72) aut 24 mass 237431/362880 remaining 0 percent 100.0 t 67.62
+total 22 mass 237431/362880 target 237431/362880
