@@ -26,8 +26,8 @@ using at least two distinct constituent orbits for the named group.
   gluings. The other order-672 cover was excluded by the earlier
   mod-three argument. [Local reductions](central-covers/cover.md) · [Last case](central-covers/positive.md) · [Earlier cover](reference/earlier-cover672.md)
 - With a commuting order-eleven element, an elementary abelian
-  3-subgroup of rank three is impossible. Rank two has one character
-  pattern left up to relabeling. [Commuting prime-order tests](commuting-primes/README.md)
+  3-subgroup of rank two or larger is impossible. The final rank-two
+  pattern fails an exact theta-series test. [Character screen](commuting-primes/README.md) · [Final exclusion](commuting-primes/c11-c3-square/c11e2.md)
 
 The survivors satisfy the specified necessary conditions. The checks
 found no rank-84 lattice with the requested minimum.

@@ -48,7 +48,7 @@ dimension of its x-fixed part.
 |---|---|---|---|
 | 0, 0 | (2,0), (1,1), (1,1) | (40,0), (22,2), (22,2), (0,0) | Excluded |
 | 0, 0 | (2,1), (2,1) | (42,2), (42,2), (0,0), (0,0) | Excluded |
-| 0, 0 | (2,2), (2,0) | (44,4), (40,0), (0,0), (0,0) | Survives |
+| 0, 0 | (2,2), (2,0) | (44,4), (40,0), (0,0), (0,0) | [Excluded by the cusp test](c11-c3-square/c11e2.md) |
 | 2, 2 | (1,1), (1,0), (1,0) | (44,4), (42,2), (42,2), (22,2) | Excluded |
 
 For the theta test let F be the order-three fixed lattice of rank r′
@@ -73,13 +73,14 @@ at most one free parameter, and all the checked coefficients must
 be nonnegative. The pairs (22,2) and (42,2) fail these tests.
 [Theta verification](eleven-three-theta.log)
 
-In the surviving pattern the rank-40 and rank-44 spaces are each fixed
+In the pattern that passes the initial theta tests the rank-40 and rank-44 spaces are each fixed
 by one subgroup of E and moving for another. The bound min(3F*)≥16
 therefore applies to both. The allowed determinant exponents at three
 are respectively 40 and either 42 or 52. The shared index is at most
 3²⁰ since the rank-40 space is the moving space for an order-three
 operator. Its square is 3 to the power 40+t₄₄−42, so t₄₄=42. This
-pattern accounts for 12 labeled characters.
+pattern accounts for 12 labeled characters. The denominator-three cusp
+excludes all of them. [Final exclusion](c11-c3-square/c11e2.md)
 
 ## Commuting involutions
 
