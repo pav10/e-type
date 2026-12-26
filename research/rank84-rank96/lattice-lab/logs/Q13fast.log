@@ -1712,3 +1712,23 @@ at 78,0 90 tested 1530 t 1991.72
 at 78,0 100 tested 1560 t 2021.18
 at 78,0 110 tested 1590 t 2062.62
 at 78,0 120 tested 1620 t 2101.59
+at 78,0 130 tested 1650 t 2139.62
+at 78,0 140 tested 1680 t 2174.96
+at 78,0 150 tested 1710 t 2211.22
+at 78,0 160 tested 1740 t 2246.16
+at 78,0 170 tested 1770 t 2285.65
+at 78,0 180 tested 1800 t 2324.85
+at 78,0 190 tested 1830 t 2365.49
+at 78,0 200 tested 1860 t 2402.25
+at 78,0 210 tested 1890 t 2438.14
+done 78,0 218 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 32,0 order 32 from 0
+at 32,0 0 tested 1914 t 2457.61
+at 32,0 10 tested 1944 t 2482.45
+at 32,0 20 tested 1974 t 2504.84
+at 32,0 30 tested 2004 t 2524.39
+at 32,0 40 tested 2034 t 2551.42
+at 32,0 50 tested 2064 t 2578.54
+at 32,0 60 tested 2094 t 2605.44
+at 32,0 70 tested 2124 t 2627.81
+at 32,0 80 tested 2154 t 2659.23
