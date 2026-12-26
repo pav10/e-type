@@ -1708,3 +1708,23 @@ A. Classify the Z_2 S-lattices in the rational irreducibles (chi_7: A_7, D_7, E_
 B. Decide by hand or by a search on Coxeter-Todd (rank 12, minutes) for which triples an operator T exists at all.
 C. The S4 analogue for chi_6 (two classes; eigenvalue -1/6 on chi_6, glue exponent | 7).
 D. Only then compute: priority to the 13 triples under the surviving U3(3) characters.
+
+### 8.47 PSL2(7): local lattice classification and its inequalities (26 Dec 2026)
+
+Details: `results/r84_psl27_local.md`; code `scripts/r84_psl27_local.py`, `scripts/r84_psl27_gluetest.py`.
+* Classified all Z_p S-lattices in the rational irreducibles (graduated orders, checked by machine): 10 lattices in chi_7
+  (only p = 2 matters), 4 in chi_6 (p = 2, 7), 4 in chi_8 (p = 3, 7), one Hermitian lattice in chi_3.  The orders for
+  chi_6 and chi_8 are hereditary, so the local type of an isotypic component is one integer per prime; the only real
+  2-adic freedom is in the chi_7 component.
+* Derived min(M) <= gamma_m Gamma_V det(M)^(1/nm) with Gamma = 4.333, 3.397, 5.115 for chi_7, chi_6, chi_8.  It beats
+  Blichfeldt only at large multiplicity and excludes no character.
+* Lemma G (glue bounds) run on the 92 + 1 characters excludes exactly one, chi_1 + chi_6 + 11 chi_7, by a 1.6 per cent
+  margin.  91 + 1 remain.
+* Verdict: determinant/Hermite arguments are exhausted for PSL2(7).  The remaining theoretical leverage is exact
+  structure: step B (which operators T exist on Coxeter-Todd) and involution eigenlattices with theta constraints as in
+  the U3(3) tests.
+
+**Group-lattice agent (finished).**  Files `results/r84g2_*`, `scripts/r84g2_*`, `gap/r84g2_*`; summary in
+`results/r84g2_summary.md`.  Claimed new result: if 43 divides |G| then L (x) Q is isotypic (proof uses CFSG and Glauberman;
+not yet reviewed line by line here).  Its character screens are weaker than r84-nonisotypic on the shared tables;
+impossible element orders 64, 77, 176, 189, 224, 297, 392, 441.

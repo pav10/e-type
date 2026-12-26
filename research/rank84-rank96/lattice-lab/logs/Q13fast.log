@@ -2325,3 +2325,41 @@ at 42,1 160 tested 5421 t 5870.14
 at 42,1 170 tested 5451 t 5906.07
 at 42,1 180 tested 5481 t 5948.99
 at 42,1 190 tested 5511 t 5989.09
+at 42,1 200 tested 5541 t 6029.53
+at 42,1 210 tested 5571 t 6067.76
+at 42,1 220 tested 5601 t 6105.4
+at 42,1 230 tested 5631 t 6143.25
+at 42,1 240 tested 5661 t 6175.84
+at 42,1 250 tested 5691 t 6207.15
+done 42,1 254 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12960
+visiting 45,0 order 16 from 0
+at 45,0 0 tested 5703 t 6216.83
+at 45,0 10 tested 5733 t 6250.4
+at 45,0 20 tested 5763 t 6286.15
+at 45,0 30 tested 5793 t 6322.94
+at 45,0 40 tested 5823 t 6357.74
+at 45,0 50 tested 5853 t 6393.06
+at 45,0 60 tested 5883 t 6432.27
+at 45,0 70 tested 5913 t 6468.66
+at 45,0 80 tested 5943 t 6502.06
+at 45,0 90 tested 5973 t 6538.03
+at 45,0 100 tested 6003 t 6576.6
+at 45,0 110 tested 6033 t 6610.43
+at 45,0 120 tested 6063 t 6648.12
+at 45,0 130 tested 6093 t 6687.23
+at 45,0 140 tested 6123 t 6725.29
+at 45,0 150 tested 6153 t 6760.99
+at 45,0 160 tested 6183 t 6798.21
+at 45,0 170 tested 6213 t 6829.29
+at 45,0 180 tested 6243 t 6870.56
+at 45,0 190 tested 6273 t 6906.61
+at 45,0 200 tested 6303 t 6942.35
+at 45,0 210 tested 6333 t 6976.71
+at 45,0 220 tested 6363 t 7011.84
+at 45,0 230 tested 6393 t 7047.67
+at 45,0 240 tested 6423 t 7084.46
+at 45,0 250 tested 6453 t 7120.9
+at 45,0 260 tested 6483 t 7159.52
+at 45,0 270 tested 6513 t 7197.46
+visiting 45,0 order 16 from 271
+at 45,0 280 tested 30 t 188.16

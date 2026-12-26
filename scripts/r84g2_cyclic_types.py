@@ -18,6 +18,8 @@ Hermite constant bound is rounded upward: pi is replaced by 3.14159).
 import json
 import math
 import sys
+import time
+TLIM = 60
 from functools import lru_cache
 
 N = 84
@@ -138,10 +140,14 @@ def enumerate_types(n, cap):
     sols, count = [], 0
     mult = {}
 
+    t0 = time.time()
+
     def rec(i, rem, fix, mov, l):
         nonlocal count
         if count >= cap:
             return
+        if time.time() - t0 > TLIM:
+            raise TimeoutError
         if rem == 0:
             if l != n:
                 return
@@ -175,7 +181,10 @@ def enumerate_types(n, cap):
             rec(i + 1, rem - k * f, nf, nm, lcm(l, d) if k else l)
             mult[d] = 0
 
-    rec(0, N, [0] * len(ps), [0] * len(ps), 1)
+    try:
+        rec(0, N, [0] * len(ps), [0] * len(ps), 1)
+    except TimeoutError:
+        return None, sols
     return count, sols
 
 
@@ -188,12 +197,22 @@ def main():
         # quick faithfulness bound: sum over prime powers q || n of phi(q) <= 84
         if sum(phi(p ** vp(n, p)) for p in primes_of(n)) > N:
             continue
+        if any(n % m == 0 for m in impossible):
+            out[n] = {"count": 0, "examples": [], "reason": "multiple of an impossible order"}
+            continue
         cnt, sols = enumerate_types(n, cap)
+        if cnt is None:
+            out[n] = {"count": "undecided (time limit %ds)" % TLIM, "examples": []}
+            print(n, "undecided", flush=True)
+            continue
         out[n] = {"count": cnt if cnt < cap else ">=%d" % cap, "examples": [{str(k): v for k, v in s.items()} for s in sols[:5]]}
         if cnt == 0:
             impossible.append(n)
+        out[n]["count"] = cnt if cnt < cap else ">=%d" % cap
         print(n, out[n]["count"], out[n]["examples"][:1], flush=True)
-    res = {"cap": cap, "impossible_orders": impossible, "types": out}
+    minimal = [m for m in impossible if not any(m % k == 0 and k != m for k in impossible)]
+    res = {"cap": cap, "impossible_orders_minimal": minimal, "types": out}
+    print("minimal impossible orders:", minimal)
     json.dump(res, open("results/r84g2_cyclic_types.json", "w"), indent=1)
     print("impossible orders:", impossible)
 

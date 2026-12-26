@@ -1,0 +1,1173 @@
+{
+ "cap": 1,
+ "impossible_orders_minimal": [
+  64,
+  77,
+  176,
+  189,
+  224,
+  297,
+  392,
+  441
+ ],
+ "types": {
+  "2": {
+   "count": ">=1",
+   "examples": [
+    {
+     "1": 48,
+     "2": 36
+    }
+   ]
+  },
+  "3": {
+   "count": ">=1",
+   "examples": [
+    {
+     "3": 42
+    }
+   ]
+  },
+  "4": {
+   "count": ">=1",
+   "examples": [
+    {
+     "4": 42
+    }
+   ]
+  },
+  "6": {
+   "count": ">=1",
+   "examples": [
+    {
+     "3": 24,
+     "6": 18
+    }
+   ]
+  },
+  "7": {
+   "count": ">=1",
+   "examples": [
+    {
+     "7": 14
+    }
+   ]
+  },
+  "8": {
+   "count": ">=1",
+   "examples": [
+    {
+     "8": 21
+    }
+   ]
+  },
+  "9": {
+   "count": ">=1",
+   "examples": [
+    {
+     "9": 14
+    }
+   ]
+  },
+  "11": {
+   "count": ">=1",
+   "examples": [
+    {
+     "11": 8,
+     "1": 4
+    }
+   ]
+  },
+  "12": {
+   "count": ">=1",
+   "examples": [
+    {
+     "12": 21
+    }
+   ]
+  },
+  "14": {
+   "count": ">=1",
+   "examples": [
+    {
+     "7": 8,
+     "14": 6
+    }
+   ]
+  },
+  "16": {
+   "count": ">=1",
+   "examples": [
+    {
+     "16": 6,
+     "8": 9
+    }
+   ]
+  },
+  "18": {
+   "count": ">=1",
+   "examples": [
+    {
+     "9": 8,
+     "18": 6
+    }
+   ]
+  },
+  "21": {
+   "count": ">=1",
+   "examples": [
+    {
+     "21": 7
+    }
+   ]
+  },
+  "22": {
+   "count": ">=1",
+   "examples": [
+    {
+     "11": 4,
+     "22": 4,
+     "1": 4
+    }
+   ]
+  },
+  "24": {
+   "count": ">=1",
+   "examples": [
+    {
+     "24": 7,
+     "8": 7
+    }
+   ]
+  },
+  "27": {
+   "count": ">=1",
+   "examples": [
+    {
+     "27": 3,
+     "9": 5
+    }
+   ]
+  },
+  "28": {
+   "count": ">=1",
+   "examples": [
+    {
+     "28": 7
+    }
+   ]
+  },
+  "32": {
+   "count": ">=1",
+   "examples": [
+    {
+     "32": 3,
+     "16": 3,
+     "8": 3
+    }
+   ]
+  },
+  "33": {
+   "count": ">=1",
+   "examples": [
+    {
+     "33": 4,
+     "3": 2
+    }
+   ]
+  },
+  "36": {
+   "count": ">=1",
+   "examples": [
+    {
+     "36": 7
+    }
+   ]
+  },
+  "42": {
+   "count": ">=1",
+   "examples": [
+    {
+     "21": 4,
+     "42": 3
+    }
+   ]
+  },
+  "44": {
+   "count": ">=1",
+   "examples": [
+    {
+     "44": 4,
+     "4": 2
+    }
+   ]
+  },
+  "48": {
+   "count": ">=1",
+   "examples": [
+    {
+     "48": 3,
+     "24": 3,
+     "12": 3
+    }
+   ]
+  },
+  "49": {
+   "count": ">=1",
+   "examples": [
+    {
+     "49": 2
+    }
+   ]
+  },
+  "54": {
+   "count": ">=1",
+   "examples": [
+    {
+     "27": 2,
+     "54": 1,
+     "9": 2,
+     "18": 3
+    }
+   ]
+  },
+  "56": {
+   "count": ">=1",
+   "examples": [
+    {
+     "56": 3,
+     "8": 3
+    }
+   ]
+  },
+  "63": {
+   "count": ">=1",
+   "examples": [
+    {
+     "63": 2,
+     "9": 2
+    }
+   ]
+  },
+  "64": {
+   "count": 0,
+   "examples": []
+  },
+  "66": {
+   "count": ">=1",
+   "examples": [
+    {
+     "33": 2,
+     "66": 2,
+     "3": 2
+    }
+   ]
+  },
+  "72": {
+   "count": ">=1",
+   "examples": [
+    {
+     "72": 2,
+     "36": 3
+    }
+   ]
+  },
+  "77": {
+   "count": 0,
+   "examples": []
+  },
+  "81": {
+   "count": ">=1",
+   "examples": [
+    {
+     "81": 1,
+     "27": 1,
+     "9": 2
+    }
+   ]
+  },
+  "84": {
+   "count": ">=1",
+   "examples": [
+    {
+     "84": 3,
+     "12": 3
+    }
+   ]
+  },
+  "88": {
+   "count": ">=1",
+   "examples": [
+    {
+     "88": 2,
+     "8": 1
+    }
+   ]
+  },
+  "96": {
+   "count": ">=1",
+   "examples": [
+    {
+     "96": 1,
+     "32": 1,
+     "48": 1,
+     "16": 1,
+     "24": 1,
+     "8": 1
+    }
+   ]
+  },
+  "98": {
+   "count": ">=1",
+   "examples": [
+    {
+     "49": 1,
+     "98": 1
+    }
+   ]
+  },
+  "99": {
+   "count": ">=1",
+   "examples": [
+    {
+     "99": 1,
+     "33": 1,
+     "3": 2
+    }
+   ]
+  },
+  "108": {
+   "count": ">=1",
+   "examples": [
+    {
+     "108": 1,
+     "27": 1,
+     "36": 1,
+     "9": 3
+    }
+   ]
+  },
+  "112": {
+   "count": ">=1",
+   "examples": [
+    {
+     "112": 1,
+     "56": 1,
+     "28": 1
+    }
+   ]
+  },
+  "126": {
+   "count": ">=1",
+   "examples": [
+    {
+     "63": 1,
+     "126": 1,
+     "9": 2
+    }
+   ]
+  },
+  "128": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "132": {
+   "count": ">=1",
+   "examples": [
+    {
+     "132": 2,
+     "12": 1
+    }
+   ]
+  },
+  "144": {
+   "count": ">=1",
+   "examples": [
+    {
+     "144": 1,
+     "72": 1,
+     "36": 1
+    }
+   ]
+  },
+  "147": {
+   "count": ">=1",
+   "examples": [
+    {
+     "147": 1
+    }
+   ]
+  },
+  "154": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "162": {
+   "count": ">=1",
+   "examples": [
+    {
+     "162": 1,
+     "54": 1,
+     "18": 2
+    }
+   ]
+  },
+  "168": {
+   "count": ">=1",
+   "examples": [
+    {
+     "168": 1,
+     "56": 1,
+     "24": 1,
+     "8": 1
+    }
+   ]
+  },
+  "176": {
+   "count": 0,
+   "examples": []
+  },
+  "189": {
+   "count": 0,
+   "examples": []
+  },
+  "192": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "196": {
+   "count": ">=1",
+   "examples": [
+    {
+     "196": 1
+    }
+   ]
+  },
+  "198": {
+   "count": ">=1",
+   "examples": [
+    {
+     "198": 1,
+     "66": 1,
+     "6": 2
+    }
+   ]
+  },
+  "216": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "224": {
+   "count": 0,
+   "examples": []
+  },
+  "231": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "252": {
+   "count": ">=1",
+   "examples": [
+    {
+     "252": 1,
+     "36": 1
+    }
+   ]
+  },
+  "264": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "288": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "294": {
+   "count": ">=1",
+   "examples": [
+    {
+     "294": 1
+    }
+   ]
+  },
+  "297": {
+   "count": 0,
+   "examples": []
+  },
+  "308": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "324": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "336": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "352": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "378": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "384": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "392": {
+   "count": 0,
+   "examples": []
+  },
+  "396": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "432": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "441": {
+   "count": 0,
+   "examples": []
+  },
+  "448": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "462": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "504": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "528": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "539": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "567": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "576": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "588": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "594": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "616": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "648": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "672": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "693": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "704": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "756": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "784": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "792": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "864": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "882": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "891": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "896": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "924": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1008": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "1056": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1078": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1134": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1152": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1176": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1188": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1232": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1296": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "1323": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1344": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1386": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1408": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1512": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1568": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1584": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1617": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1728": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1764": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1782": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "1848": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2016": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2079": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2112": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2156": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2268": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2352": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2376": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2464": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2592": {
+   "count": "undecided (time limit 60s)",
+   "examples": []
+  },
+  "2646": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2688": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "2772": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3024": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3136": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3168": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3234": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3456": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3528": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3564": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "3696": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4032": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4158": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4224": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4312": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4536": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4704": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4752": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4851": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "4928": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "5292": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "5544": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "6048": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "6237": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "6336": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "6468": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "7056": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "7128": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "7392": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "8064": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "8316": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "8624": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "9072": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "9408": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "9504": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "9702": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "9856": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "10584": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "11088": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "12096": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "12474": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "12672": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "12936": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "14112": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "14256": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "14553": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "14784": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "16632": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "17248": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "18144": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "19008": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "19404": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "21168": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "22176": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "24948": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "25872": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "28224": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "28512": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "29106": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "29568": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "33264": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "34496": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "38808": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "42336": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "44352": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "49896": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "51744": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "58212": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "66528": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "77616": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "99792": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "116424": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "133056": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "155232": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  },
+  "232848": {
+   "count": 0,
+   "examples": [],
+   "reason": "multiple of an impossible order"
+  }
+ }
+}
