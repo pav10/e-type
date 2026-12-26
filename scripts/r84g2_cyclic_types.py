@@ -192,7 +192,7 @@ def main():
         out[n] = {"count": cnt if cnt < cap else ">=%d" % cap, "examples": [{str(k): v for k, v in s.items()} for s in sols[:5]]}
         if cnt == 0:
             impossible.append(n)
-        print(n, out[n]["count"], flush=True)
+        print(n, out[n]["count"], out[n]["examples"][:1], flush=True)
     res = {"cap": cap, "impossible_orders": impossible, "types": out}
     json.dump(res, open("results/r84g2_cyclic_types.json", "w"), indent=1)
     print("impossible orders:", impossible)

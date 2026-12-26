@@ -1672,3 +1672,39 @@ minimum 16 would be a separate job.
 **Expectation.** Stage 1-2 is cheap and decides most triples: either no integral operator exists or Lambda_P is short.
 The method is the user's own (compressed operators), applied uniformly.  It is primarily an exclusion engine; a positive
 outcome needs a datum to survive all five stages.
+
+### 8.46 U3(3): 26 of 48 excluded; theory-first reduction for PSL2(7) (26 Dec 2026)
+
+**U3(3) bundle** (user-supplied, `research/rank84-rank96/r84-nonisotypic/u3-3/lattice-tests/`): involution eigenlattices
+with a quaternion subgroup, an order-8 gluing bound and theta constraints exclude 26 of the 48 mixed U3(3) characters;
+22 remain (`remaining.json`).  Checked here: `bash verify.sh <r84-nonisotypic> python3` reproduces every log and JSON
+(81 s); the GAP check reproduces `gap.log` when GAP autoloads its packages (with `-A` this installation stops for want
+of SmallGrp).  The 22 survivors restrict to 18 PSL2(7) characters over 13 of the 29 triples (t, d, k):
+(0,2,5), (0,4,4), (0,6,3), (1,3,4), (1,5,3), (2,0,5), (2,2,4), (2,4,3), (2,6,2), (3,1,4), (4,0,4), (4,2,3), (4,4,2).
+
+**Decision (user): theoretical reduction before long computations.**  Stages 3-5 of 8.45 are on hold.  Established so far:
+1. *Operator lemma* (8.45).  The spectrum of T = 7 pi_F w|_F on K (x) Q was confirmed numerically in the permutation
+   representation on S/P: eigenvalues 7, -1, +-sqrt(7), +-sqrt(7).  Since S = B u BwB, the operators for all double
+   cosets are y^i T; each is self-adjoint with the same spectrum and T + yT + y^2 T = 0 on the y-moving part.
+2. *Translate bound.*  For x in K outside the chi_1 part, g_1 x - g_2 x is a nonzero vector of L of norm
+   2 (7|x|^2 - (x, y^i T x)), so the integral form q(x) = 7|x|^2 - (x, Tx) on K / N_1 (rank 12 - t, positive definite) has
+   minimum >= 8.  On the y-fixed part this says: the projection of K^y to the chi_7 part has minimum >= 1.
+3. *The family k = 0* (characters (t, 0, t, 12-t, 0), t = 1..6).  Here y = 1 on K and T = 8E - 1: the datum is a primitive
+   sublattice N_1 of rank t of Coxeter-Todd whose glue with its orthogonal complement is a 2-group of exponent <= 8.
+   For t = 1 this is a primitive vector v with (v, K) = Z or 3Z: norm 4 or 8 in K, or norm 12 or 24 in 3K^#; four
+   configurations, and for norm 4 the translate bound holds (projection minimum 3).
+4. *chi_8 part.*  On the y-moving lattice R (rank 2k), y and T generate an order in the quaternion algebra (-3, 7)_Q,
+   which is split (Hilbert symbols trivial at 2, 3, 7, infinity).  So there is no parity obstruction on k, and
+   R (x) Q = (plane) (x) W with W of dimension k.
+5. *Local structure.*  7-adic: determined (projective).  3-adic: 3, 3bar, 6 have defect zero; the principal block
+   {1, 7, 8} has cyclic defect and Brauer tree 1 - 8 - 7, hence finitely many indecomposable lattices.  All remaining
+   freedom is 2-adic (principal 2-block {1, 3, 3bar, 6, 7}, defect group D8) and in the global genus.
+No whole triple has been excluded by pure thought yet.
+
+**Next theoretical steps (each needs at most minutes of computation):**
+A. Classify the Z_2 S-lattices in the rational irreducibles (chi_7: A_7, D_7, E_7 and duals occur; chi_6; 3 + 3bar) and set
+   up the multiplicity-lattice calculus L cap V_chi^m = sum_i X_i (x) H_i; derive the resulting Hermite-type inequalities
+   (minimum <= min(X_i) min(H_i), determinant accounting against the glue bound of `results/r84g2_glue.md`).
+B. Decide by hand or by a search on Coxeter-Todd (rank 12, minutes) for which triples an operator T exists at all.
+C. The S4 analogue for chi_6 (two classes; eigenvalue -1/6 on chi_6, glue exponent | 7).
+D. Only then compute: priority to the 13 triples under the surviving U3(3) characters.

@@ -714,3 +714,21 @@ progress 1 466176 1223302 654 11 6270.96 rate 74.34
 progress 1 470208 1223302 654 11 6331.24 rate 74.27
 progress 1 474432 1223302 654 11 6393.13 rate 74.21
 progress 1 478464 1223303 654 11 6453.49 rate 74.14
+progress 1 482496 1223304 654 11 6513.7 rate 74.07
+progress 1 486528 1223304 654 11 6575.17 rate 73.99
+progress 1 490560 1223304 654 11 6636.69 rate 73.92
+progress 1 494592 1223305 654 11 6698.95 rate 73.83
+progress 1 498624 1223305 654 11 6760.49 rate 73.76
+progress 1 502464 1223305 654 11 6820.86 rate 73.67
+progress 1 506304 1223305 654 11 6881.06 rate 73.58
+progress 1 510336 1223306 654 11 6942.25 rate 73.51
+progress 1 514560 1223306 654 11 7005.01 rate 73.46
+progress 1 518400 1223306 654 11 7066.94 rate 73.36
+progress 1 522432 1223306 654 11 7130.0 rate 73.27
+progress 1 526464 1223306 654 11 7190.45 rate 73.22
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-p8o99nca', '/mp-unyo4q3t', '/mp-qzyc225n', '/mp-r2vjgo70', '/mp-ixw5bnxr', '/mp-6afllq_r'}
+  warnings.warn(
+begin 1 cursor 527232 size 1223306 special 654 minimum shell pairs 11 workers 3
+progress 1 529536 1223306 654 11 63.2 rate 36.45
+progress 1 532800 1223306 654 11 124.53 rate 44.71
+progress 1 536640 1223306 654 11 186.37 rate 50.48
