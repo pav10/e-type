@@ -1747,3 +1747,14 @@ gluing test for the cyclotomic parts of the 2-elements 2a, 4a, 4b, 8a, 2b, 4c, 8
 indicators are +).  **Nothing is excluded: 269 -> 269, 31 rows remain** (plus the 5 isotypic-over-base rows).  Closest
 miss: a rank-16 part that would need Hermite invariant 3.039.  Conclusion: character-and-factor conditions are
 exhausted for U3(3).2 as well; further progress needs lattices (or theta series of the rank 16-20 parts, level 48).
+
+### 8.50 Theta / Hermite on the rank-16 parts: U3(3).2 row 228 excluded (26 Dec 2026)
+
+The closest misses of 8.49 needed a rank-16 lattice of minimum 4 and determinant 81 (Hermite 3.039).  The
+Cohn-Elkies bound (arXiv math/0110009, Table 3, checked against the PDF) gives gamma_16 <= 3.0264, so these parts are
+impossible.  Rerunning the cyclic test with exact/Cohn-Elkies/Blichfeldt constants: **U3(3).2 row 228 is excluded**,
+269 -> 253 radical vectors, **30 mixed rows remain** (+ 5 isotypic-over-base).  Independent theta check for the even case:
+every even 3-elementary rank-16 lattice of determinant 3^4 has N1 = 48 + 9 M1 >= 48 roots (`theta_even16.py`); the odd
+case with oddity 0 dies by a shadow argument; only odd with oddity 4 rests on Cohn-Elkies alone.  All remaining rows
+keep >= 4 bits of slack in every cyclic part, so further theta work on these parts is not expected to pay.  The PSL2(7)
+glue test rerun with Cohn-Elkies constants: unchanged (1 exclusion).  Details: `r84-nonisotypic/u3-3/extension-cyclic/README.md`.

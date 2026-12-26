@@ -10,12 +10,25 @@ For x of order n = 2^k (3-regular) and d | n let X_d = L cap V_d (the Phi_d-part
   n = 4:  s_1 + s_2 = s + 2g,                      g <= min(r_1, r_2, s_1, s_2);
   n = 8:  s' + s_4 = s + 2g1, s_1 + s_2 = s' + 2g2, g1 <= min(r_4, r_1 + r_2, s', s_4), g2 <= min(r_1, r_2, s_1, s_2),
           s' <= 2 (r_1 + r_2)   (s' = 2-exponent of the fixed lattice of x^2).
-Usage: python3 cyclic_test.py   (reads ../extension/restriction-results.json and eigen.log; writes cyclic-results.json)
+Usage: python3 cyclic_test.py [--blichfeldt]   (reads ../extension/restriction-results.json and eigen.log; writes cyclic-results.json)
 """
 import json, math, os
 H = os.path.dirname(os.path.abspath(__file__))
 ex = {1: 1, 2: 2 / 3 ** .5, 3: 2 ** (1 / 3), 4: 2 ** .5, 5: 8 ** .2, 6: (64 / 3) ** (1 / 6), 7: 64 ** (1 / 7), 8: 2}
-gam = lambda n: ex.get(n, (2 / math.pi) * math.gamma(2 + n / 2) ** (2 / n) * 1.000001)
+import sys
+# Cohn-Elkies, "New upper bounds on sphere packings I", Table 3: centre-density bounds (same table and rounding as
+# scripts/aut_types.py: printed value + 1e-5); gamma_n <= 4 delta^(2/n).  Option --blichfeldt restores the old bound.
+CE = {9: 0.05900, 10: 0.05804, 11: 0.05932, 12: 0.06279, 13: 0.06870, 14: 0.07750, 15: 0.08999, 16: 0.10738, 17: 0.13150,
+      18: 0.16503, 19: 0.21202, 20: 0.27855, 21: 0.37389, 22: 0.51231, 23: 0.71601, 25: 1.48001, 26: 2.18614, 27: 3.28537,
+      28: 5.02059, 29: 7.79782, 30: 12.30390, 31: 19.71397, 32: 32.06222, 33: 52.90924, 34: 88.55925, 35: 150.29783,
+      36: 258.54994}
+BLICH = "--blichfeldt" in sys.argv
+def gam(n):
+    if n in ex: return ex[n]
+    if n == 24: return 4.0
+    b = (2 / math.pi) * math.gamma(2 + n / 2) ** (2 / n) * 1.000001
+    if BLICH or n not in CE: return b
+    return min(b, 4 * (CE[n] + 1e-5) ** (2 / n) * 1.000001)
 classes = {}
 L = [l for l in open(os.path.join(H, "eigen.log")).read().splitlines() if l.strip()]
 for i in range(0, len(L), 3):
@@ -72,4 +85,4 @@ for row in res["mixed"]:
     print("row %3d: %2d of %2d radical vectors remain" % (row["index"], len(good), len(row["quotients"])))
 print("radical vectors: %d -> %d; rows with a vector left: %d of %d; first failing class counts: %s" % (
     tot, keep, sum(1 for r in out if r["quotients"]), len(out), dict(sorted(killers.items()))))
-json.dump(out, open(os.path.join(H, "cyclic-results.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(H, "cyclic-results-blichfeldt.json" if BLICH else "cyclic-results.json"), "w"), indent=1)

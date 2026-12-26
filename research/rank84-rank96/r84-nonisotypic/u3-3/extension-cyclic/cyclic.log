@@ -1,12 +1,12 @@
 row  21:  4 of  4 radical vectors remain
-row  22:  5 of  5 radical vectors remain
+row  22:  3 of  5 radical vectors remain
 row  24:  8 of  8 radical vectors remain
-row  25:  8 of  8 radical vectors remain
+row  25:  6 of  8 radical vectors remain
 row  28:  8 of  8 radical vectors remain
-row  29: 35 of 35 radical vectors remain
+row  29: 29 of 35 radical vectors remain
 row  30:  4 of  4 radical vectors remain
-row  31:  8 of  8 radical vectors remain
-row  32:  5 of  5 radical vectors remain
+row  31:  6 of  8 radical vectors remain
+row  32:  3 of  5 radical vectors remain
 row  55:  8 of  8 radical vectors remain
 row  58: 10 of 10 radical vectors remain
 row  60: 34 of 34 radical vectors remain
@@ -26,7 +26,7 @@ row 224:  2 of  2 radical vectors remain
 row 225:  2 of  2 radical vectors remain
 row 226:  2 of  2 radical vectors remain
 row 227:  2 of  2 radical vectors remain
-row 228:  2 of  2 radical vectors remain
+row 228:  0 of  2 radical vectors remain
 row 229:  4 of  4 radical vectors remain
 row 230:  2 of  2 radical vectors remain
-radical vectors: 269 -> 269; rows with a vector left: 31 of 31; first failing class counts: {}
+radical vectors: 269 -> 253; rows with a vector left: 30 of 31; first failing class counts: {5: 2, 6: 14}

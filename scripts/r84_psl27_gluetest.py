@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Lemma G glue test for the 92 PSL2(7) characters (+ 12 chi_7), with the Hermite constant of each isotypic component
-replaced by min(Blichfeldt/exact gamma_{nm}, Gamma_V * gamma_m) (PLAN 8.47).  Reads results/r84_psl27_local.json and
+replaced by min(exact/Cohn-Elkies/Blichfeldt gamma_{nm}, Gamma_V * gamma_m) (PLAN 8.47).  Reads results/r84_psl27_local.json and
 research/rank84-rank96/r84-nonisotypic/psl2-7/candidates.json.  Usage: python3 scripts/r84_psl27_gluetest.py"""
 import json, math, os
 H = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -12,7 +12,15 @@ def find(o):
     for x in (o.values() if isinstance(o, dict) else o if isinstance(o, list) else []): out += find(x)
     return out
 ex = {1: 1, 2: 2 / 3 ** .5, 3: 2 ** (1 / 3), 4: 2 ** .5, 5: 8 ** .2, 6: (64 / 3) ** (1 / 6), 7: 64 ** (1 / 7), 8: 2}
-up = lambda n: ex.get(n, (2 / math.pi) * math.gamma(2 + n / 2) ** (2 / n) * 1.000001)
+CE = {9: 0.05900, 10: 0.05804, 11: 0.05932, 12: 0.06279, 13: 0.06870, 14: 0.07750, 15: 0.08999, 16: 0.10738, 17: 0.13150,
+      18: 0.16503, 19: 0.21202, 20: 0.27855, 21: 0.37389, 22: 0.51231, 23: 0.71601, 25: 1.48001, 26: 2.18614, 27: 3.28537,
+      28: 5.02059, 29: 7.79782, 30: 12.30390, 31: 19.71397, 32: 32.06222, 33: 52.90924, 34: 88.55925, 35: 150.29783,
+      36: 258.54994}   # Cohn-Elkies (math/0110009) Table 3, centre density; +1e-5 as in scripts/aut_types.py
+def up(n):
+    if n in ex: return ex[n]
+    if n == 24: return 4.0
+    b = (2 / math.pi) * math.gamma(2 + n / 2) ** (2 / n) * 1.000001
+    return min(b, 4 * (CE[n] + 1e-5) ** (2 / n) * 1.000001) if n in CE else b
 #           name   dim  168/chi(1)  mod2            mod3            mod7
 comp = [("1", 1, 168, {"1": 1}, {"1": 1}, {"1": 1}),
         ("3+3b", 6, 56, {"3": 1, "3'": 1}, {"3": 1, "3'": 1}, {"3": 2}),
@@ -48,5 +56,5 @@ def test(mult, new):
 cands = sorted(set(tuple(x) for x in find(C)))
 cands = [c for c in cands if c[0] + 6 * c[1] + 6 * c[2] + 7 * c[3] + 8 * c[4] == 84] + [(0, 0, 0, 12, 0)]
 old = [c for c in cands if test(c, False)]; new = [c for c in cands if test(c, True)]
-print("%d characters; excluded by Lemma G with Blichfeldt: %d; with the block-weighted bound as well: %d" % (len(cands), len(old), len(new)))
-for c in new: print("  excluded:", c, "(already by Blichfeldt)" if c in old else "(new)")
+print("%d characters; excluded by Lemma G with exact/Cohn-Elkies/Blichfeldt: %d; with the block-weighted bound as well: %d" % (len(cands), len(old), len(new)))
+for c in new: print("  excluded:", c, "(already by the plain bound)" if c in old else "(new)")
