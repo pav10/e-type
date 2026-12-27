@@ -3731,3 +3731,7 @@ done 80,0 624 orbits new 0 total 174 mass 401533047703/18114969600 open 37421/12
 visiting 87,0 order 12 from 0
 at 87,0 0 tested 5508 t 7137.78
 at 87,0 10 tested 5538 t 7181.0
+visiting 87,0 order 12 from 11
+at 87,0 20 tested 30 t 194.6
+at 87,0 30 tested 60 t 229.06
+at 87,0 40 tested 90 t 273.24

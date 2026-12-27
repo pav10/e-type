@@ -1821,3 +1821,11 @@ surviving triples: Gram PSD, even, rank exactly t + 7d + 8k in every case.  LLL 
 (0,8,2) rank 72, (2,6,2), (0,4,4) x2, (2,2,4), (0,0,6) min 16.  Samples only, so no triple is excluded.  Next: example
 operators for the other 9 triples (complete C(y) lists for exclusions), then stages 3/4 (chi_6 and chi_3 parts, glue,
 3-modularity).
+
+### 8.55 PSL2(7) stages 3/4: theory-first plan (27 Dec 2026)
+
+Planning round; full text in `research/rank84-rank96/r84-nonisotypic/psl2-7-build/PLAN_stage34.md`.  Claims to verify first:
+a datum (y, T) fixes the whole character (a = (t + 5k - v_7(det Lambda_P))/2); a dual test on sqrt3 (Lambda_P* cap
+Lambda_P/3); for t = 0 or d = 0 with a in {0, k} the Aut(K)-involution pairs (both orders of T) are complete.  If
+these hold: (0,6,0,0,6), (0,0,6,0,6), (0,5,0,2,5), (2,5,2,0,5) excluded (53 -> 49).  Then: complete datum lists per
+character, principal-block kills, 2-adic completion of L_17, Q-side genera (W, H), assembly.
