@@ -139,7 +139,16 @@ def enum_TR(R, yR):
             for s in (np.array(w, dtype=np.int64), -np.array(w, dtype=np.int64)):
                 v = s@Snp; cand[int(v@Gnp@v)].append(v)
         CA = {nn: np.array(v, dtype=np.int64) for nn, v in cand.items()}
-        def rec(chosen):
+        # forward checking: level i candidates (images of f_i), pre-filtered by the conditions involving f_i alone;
+        # choosing s_i then filters every later level by the four conditions pairing levels i and l
+        lev = []
+        for i in range(k):
+            fi = F[i]; c = CA.get(7*fn[i])
+            if c is None: lev = None; break
+            cG = c@Gnp; cy2 = c@y2np; cy2G = cy2@Gnp
+            mask = (cG@(fi@ynp) == cy2G@fi) & (np.einsum('ij,ij->i', cG, cy2) == 7*(fi@Gnp@(fi@ynp)))
+            lev.append((c[mask], cG[mask], cy2[mask]))
+        def rec(chosen, cands):
             i = len(chosen)
             if i == k:
                 Ss = np.array(chosen); Tm_rows = np.vstack([Ss, Ss@y2np])   # images of f_i, f_i y
@@ -147,16 +156,20 @@ def enum_TR(R, yR):
                 if (Tm@Gnp == Gnp@Tm.T).all() and (Tm@Tm == 7*np.eye(m, dtype=np.int64)).all() and (ynp@Tm == Tm@y2np).all():
                     sols.append(Tm)
                 return
-            fi = F[i]; c = CA.get(7*fn[i])
-            if c is None: return
-            cG = c@Gnp; cy2G = (c@y2np)@Gnp
-            mask = (cG@(fi@ynp) == cy2G@fi) & (np.einsum('ij,ij->i', cG, c@y2np) == 7*(fi@Gnp@(fi@ynp)))
-            for j in range(i):
-                sj = chosen[j]; fj = F[j]
-                mask &= (cG@sj == 7*(fi@Gnp@fj)) & (cG@(sj@y2np) == 7*(fi@Gnp@(fj@ynp)))
-                mask &= (cG@fj == fi@Gnp@sj) & (cG@(fj@ynp) == fi@Gnp@(sj@y2np))
-            for s in c[mask]: rec(chosen+[s])
-        rec([])
+            c, cG, cy2 = cands[i]
+            fi = F[i]
+            for idx in range(len(c)):
+                s = c[idx]; sG = cG[idx]; sy2 = cy2[idx]
+                nxt = list(cands); ok = True
+                for l in range(i+1, k):
+                    cl, clG, cly2 = cands[l]; fl = F[l]
+                    # conditions of the original rec for the pair (j, i') = (i, l)
+                    msk = ((clG@s == 7*(fl@Gnp@fi)) & (clG@(s@y2np) == 7*(fl@Gnp@(fi@ynp)))
+                           & (clG@fi == fl@Gnp@s) & (clG@(fi@ynp) == fl@Gnp@(s@y2np)))
+                    if not msk.any(): ok = False; break
+                    nxt[l] = (cl[msk], clG[msk], cly2[msk])
+                if ok: rec(chosen+[s], nxt)
+        if lev is not None: rec([], lev)
     return sols, count, len(survivors), minR
 # ---------------------------------------------------------------- glue + q
 def qmin(T):
