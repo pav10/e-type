@@ -75,6 +75,30 @@ This implements B0 of `PLAN_stage34.md`, verified independently here.
   (2,0,4,6,2) and (2,2,2,6,2) from 48, (4,0,6,4,2) from 49, (2,0,6,2,4) from 25 and 52. Data 5, 12 and 22 from the
   table above fail the dual test.
 
+## Stage 1 (first part): complete lists for k = 3 and k = 4 (`../psl2-7-operator/stage1.py`)
+
+* **Method.** For a fixed y in each class with the right k, all glued operators with q ≥ 8 on N and on R are
+  generated with the step-B enumerators. Every class of order 3 in Aut(K) is real, so one y per class covers every
+  datum up to isometry. The operators are then reduced to orbits under C_Aut(K)(y) (`centralizer.g`, now for
+  classes 2–6). The script asserts that the operator set is closed under the generators, and the orbit sizes add up
+  to the totals. Each orbit representative gets q on K, its character (via v₇), and the primal and dual Λ_P tests.
+  Output: `../psl2-7-operator/data_complete/k<k>_c<class>_t<t>.json` (each representative T, orbit size, verdict);
+  logs `log_stage1_k3.txt`, `log_stage1_k4c2.txt`, `log_stage1_k4c5.txt`.
+* **Orbit counts.**
+  - k = 3 (class 6, |C(y)| = 69 984): t = 2 and 3 have 24 and 48 orbits.
+  - k = 4 (class 2, |C(y)| = 7776, and class 5, |C(y)| = 648): 47, 392, 486, 98 and 47 orbits for t = 0..4 in class
+    2, and similarly for class 5.
+* **Excluded** (complete list, every datum has a vector of norm ≤ 14 in Λ_P or on the dual side). Five of the t = 3
+  orbits at k = 3 die only by the dual test.
+  - k = 3: (3,0,6,3,3), (3,2,4,3,3), (3,3,3,3,3), (2,1,4,4,3), (2,2,3,4,3), (2,3,2,4,3). This covers every character
+    of the triples (2,4,3) and (3,3,3).
+  - k = 4: (4,2,6,0,4), (3,1,6,1,4), (3,3,4,1,4), (2,3,3,2,4), (2,4,2,2,4), (1,3,2,3,4).
+* **Surviving k = 4 characters** (number of surviving orbits): (0,2,2,4,4) 25, (2,2,4,2,4) 17, (1,2,3,3,4) 14,
+  (1,1,4,3,4) 6, (0,1,3,4,4) 4, (0,0,4,4,4) 2, (0,4,0,4,4) 2, (2,0,6,2,4) 2.
+* **Counts.** PSL₂(7): 49 → 37. PGL₂(7): 171 → 124. U₃(3): rows 3, 5, 9 and 18 of `remaining.json` restrict to
+  excluded characters, so 14 → 10. U₃(3).2: the mixed rows 55, 58, 60, 61, 99, 103, 105 and 106 lie over them, so
+  21 → 13 (plus the 5 isotypic rows).
+
 ## Next
 
 1. Data for the other 9 surviving triples: (3,9,0), (1,7,2), (3,5,2), (5,3,2), (2,4,3), (1,3,4), (3,1,4), (0,2,5),

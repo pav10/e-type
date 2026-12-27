@@ -1834,3 +1834,8 @@ t+5k-2a (a read off T(R)), v_3 = 6+6j, {2,3,7}-smooth determinants all confirmed
 for a in {0,k}, t = 0 or d = 0 re-derived.  **Excluded: (0,6,0,0,6), (0,0,6,0,6), (0,5,0,2,5), (2,5,2,0,5): PSL2(7)
 53 -> 49; PGL2(7) 184 -> 171**; U3(3), U3(3).2 unchanged.  Complete datum lists with survivors: (0,2,0,8,2), (0,0,2,8,2)
 (datum 50), (0,4,0,4,4), (0,0,4,4,4) (data 29, 53).
+**Stage 1, k = 3 and 4 done** (`psl2-7-operator/stage1.py`; complete lists up to C(y), both k = 4 classes): every datum
+of 12 characters dies at stage 2 (primal or dual vector of norm <= 14): all six of the triples (2,4,3), (3,3,3) and
+(4,2,6,0,4), (3,1,6,1,4), (3,3,4,1,4), (2,3,3,2,4), (2,4,2,2,4), (1,3,2,3,4).  **PSL2(7) 49 -> 37; PGL2(7) 171 -> 124;
+U3(3) 14 -> 10 (rows 3, 5, 9, 18); U3(3).2 21 -> 13 mixed rows** (55, 58, 60, 61, 99, 103, 105, 106).  Eight k = 4
+characters survive with explicit data (e.g. (0,2,2,4,4): 25 orbits).  Next: k = 5, 6, 2, 0.
