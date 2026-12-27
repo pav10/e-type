@@ -2915,3 +2915,4 @@ class 7: |gens| 2
   S2903 (dim 3, orbit 23328): 6 operators, 18 stabiliser elements, 2 H-orbits; records 1907, survivors so far 27 (6897s)
   S2904 (dim 3, orbit 3888): min condition 1, 0 operators (6899s)
   S2905 (dim 3, orbit 11664): min condition 0, 0 operators (6899s)
+  S2906 (dim 3, orbit 1944): 72 operators, 15 stabiliser elements, 8 H-orbits; records 1915, survivors so far 27 (6920s)
