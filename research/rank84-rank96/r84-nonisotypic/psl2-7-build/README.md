@@ -134,9 +134,14 @@ This implements B0 of `PLAN_stage34.md`, verified independently here.
 * **Counts so far.** PSL₂(7): 37 → 29. PGL₂(7): 124 → 106. U₃(3): rows 4 and 7 go, so 10 → 8 (remaining rows 6, 8, 10,
   12, 14, 16, 17, 19). U₃(3).2: the cyclic-extension rows 69, 74, 77, 124, 127 and 128 (over row 4) go. Of the 31
   rows of `cyclic-results.json`, 8 remain (223–230), all over surviving U₃(3) rows.
-* **k = 0 not started.** The four characters (t,0,t,12−t,0), t = 2, 3, 4, 6, need an enumeration of N₁ ⊂ K up to Aut(K).
-  Facts so far: 24·Gram(N₁)⁻¹ is integral, because K is 3-modular. The seed bounds are: t = 4, det N₁ ≤ 3⁶; t = 6,
-  min ≤ 8; t = 2, both basis norms ≤ 32. A design is still needed.
+* **k = 0** (design and status in `PLAN_k0.md`). The data are stratified by the exponent of Γ = K/(N₁ ⊕ N₇).
+  - Exponent 2 (involutions of Aut K, 11 classes): complete. Survivors: t = 2 ×1 and t = 4 ×1. No class has t = 3.
+  - Exponent 4 (Kneser r-neighbours K′ ≅ K, involutions of Aut(K ∩ K′) swapping them): complete for r ≤ 3.
+    - Every t = 3 datum dies.
+    - A new t = 6 datum (q = 12) survives, so (6,0,6,6,0) stays open.
+    - r = 4–6 are running.
+  - Exponent 8: reduced (Lemma B) to exponent ≤ 4 data on 2-neighbours X in the genus of K. Not yet run. This is
+    the only gap in excluding (3,0,3,9,0).
 
 ## Next
 

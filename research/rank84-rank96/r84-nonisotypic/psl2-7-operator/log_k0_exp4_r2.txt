@@ -1,0 +1,10 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+  r=2 W0 lift (0,): K' ≅ K; {'order': 3732480, 'gap': '|P| 3732480\nORDER 3732480 H 622080 classes 8', 'classes': 8}; records 8, survivors 0 (2s)
+  r=2 W0 lift (1,): K' ≅ K; {'order': 3732480, 'gap': '|P| 3732480\nORDER 3732480 H 622080 classes 8', 'classes': 8}; records 16, survivors 0 (4s)
+  r=2 W1 lift (0,): K' ≅ K; {'order': 12288, 'n_swap_inv': 456, 'stab_both': 3072, 'classes': 36, 'closure_s': 0.6}; records 52, survivors 0 (24s)
+  r=2 W3 lift (0,): K' ≅ K; {'order': 93312, 'n_swap_inv': 816, 'stab_both': 7776, 'classes': 12, 'closure_s': 4.3}; records 64, survivors 0 (28s)
+  r=2 W3 lift (1,): K' ≅ K; {'order': 93312, 'n_swap_inv': 816, 'stab_both': 7776, 'classes': 12, 'closure_s': 3.9}; records 76, survivors 0 (32s)
+  r=2 W5 lift (1,): K' ≅ K; {'order': 276480, 'n_swap_inv': 2888, 'stab_both': 138240, 'classes': 16, 'closure_s': 16.0}; records 92, survivors 2 (58s)
+  r=2 W6 lift (1,): K' ≅ K; {'order': 18432, 'n_swap_inv': 840, 'stab_both': 9216, 'classes': 32, 'closure_s': 1.0}; records 124, survivors 3 (75s)
+summary r=2: 9 W, 18 lifts, 7 with K' ≅ K; q>=8 records by (t, survives): {(2, False): 3, (2, True): 2, (4, False): 15, (6, False): 8, (6, True): 1, (8, None): 2}
