@@ -212,9 +212,17 @@ def run_class(xi, log, t=3, rmax=3, rho=3):
     gen = json.load(open(f'{HERE}/data_k0/genus.json'))
     G = np.array(gen[xi]['gram'], dtype=np.int64)
     log(f'class {xi}: roots {gen[xi]["roots"]}, |Aut| {gen[xi]["aut"]}')
-    Ts = x_data(G, log, t, rmax); log(f'  {len(Ts)} t={t} data of exponent <= 4 on X')
-    GK0 = M_(B0.tolist()); recs = []
-    for name, T in Ts:
+    ck = f'{HERE}/data_k0/partial_t{t}_X{xi}.json'
+    if os.path.exists(ck):
+        st = json.load(open(ck)); Ts = [(n, np.array(T, dtype=np.int64)) for n, T in st['Ts']]; recs = st['recs']; done = st['done']
+        log(f'  resumed from checkpoint: {done} of {len(Ts)} X-data done')
+    else:
+        Ts = x_data(G, log, t, rmax); recs = []; done = 0
+        json.dump(dict(Ts=[(n, T.tolist()) for n, T in Ts], recs=recs, done=0), open(ck, 'w'))
+    log(f'  {len(Ts)} t={t} data of exponent <= 4 on X')
+    GK0 = M_(B0.tolist())
+    for di, (name, T) in enumerate(Ts):
+        if di < done: continue
         Gbar = ((T + I)//2) % 2                               # 4E mod 2 (row convention)
         Fb = forbidden(G, T)
         ncand = 0; t0 = time.time()
@@ -257,7 +265,9 @@ def run_class(xi, log, t=3, rmax=3, rho=3):
                 recs.append(rec)
                 if rec.get('new_class') or rec.get('survives'): log(f'    K~ ≅ K: {name} U={U} lift={bits} q={q} exp8={rec["exp8"]} verdict={rec.get("primal_le14")},{rec.get("dual_le14")}')
         log(f'  datum {name}: {len(Fb)} forbidden classes, {ncand} candidates ({time.time()-t0:.0f}s)')
-    json.dump(dict(X=xi, n_xdata=len(Ts), records=recs), open(f'{HERE}/data_k0/exp8_X{xi}.json' if t == 3 else f'{HERE}/data_k0/exp8_t{t}_X{xi}.json', 'w'))
+        st = dict(Ts=[(n, TT.tolist()) for n, TT in Ts], recs=recs, done=di + 1)
+        json.dump(st, open(ck + '.tmp', 'w')); os.replace(ck + '.tmp', ck)
+    json.dump(dict(X=xi, n_xdata=len(Ts), records=recs), open(outf, 'w')); os.remove(ck)
     c = collections.Counter((r['q'] is not None and r['q'] >= 8, r.get('survives'), bool(r.get('new_class'))) for r in recs)
     log(f'summary class {xi}: {len(recs)} K~ ≅ K; (q>=8, survives, new class): {dict(c)}; classes so far {sum(len(v) for v in CACHE.values())}')
 

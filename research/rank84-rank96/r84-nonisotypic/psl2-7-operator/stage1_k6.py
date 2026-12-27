@@ -7,7 +7,7 @@ vectorised breadth-first search over a bitmap indexed by reduced-echelon codes; 
 the Gaussian binomial.  Stage (ii): enum_TR restricted to one representative A per orbit, then reduction of the operators
 found for A by Stab(A) is skipped (they are all tested), q on K, character, primal/dual Lambda_P.
 Output data_complete/k6_c<ci>.json and orbits_k6_c<ci>.json.   Usage: python3 stage1_k6.py ci [dims]"""
-import sys, re, json, time, itertools, collections
+import sys, os, re, json, time, itertools, collections
 import numpy as np
 import operator_search as o
 from operator_search import pari, M, L, lll_basis, YS
@@ -133,8 +133,17 @@ if __name__ == '__main__':
         orbit_info[r] = dict(reps=reps, sizes=sizes)
         for rep, size, sw in zip(reps, sizes, sws): work.append((r, rep, size, sw))
     json.dump(orbit_info, open(f'{o.HERE}/data_complete/orbits_k6_c{CI}.json', 'w'))
-    recs = []; t0 = time.time()
+    recs = []; t0 = time.time(); done = 0
+    ck = f'{o.HERE}/data_complete/partial_k6_c{CI}.json'
+    sig = [[r, np.asarray(rep).tolist(), size] for r, rep, size, sw in work]
+    if os.path.exists(ck):
+        st = json.load(open(ck))
+        if st['sig'] == sig: recs, done = st['recs'], st['done']; log(f'  resumed from checkpoint at S{done}')
+        else: log('  checkpoint does not match the work list; starting over')
     for wi, (r, rep, size, sw) in enumerate(work):
+        if wi < done: continue
+        if wi % 10 == 0 and wi > done:
+            json.dump(dict(sig=sig, recs=recs, done=wi), open(ck + '.tmp', 'w')); os.replace(ck + '.tmp', ck)
         TR, nsub, nsurv, minR = enum_T_for(rep, R, yR, None)
         if not TR:
             log(f'  S{wi} (dim {r}, orbit {size}): min condition {nsurv}, 0 operators ({time.time()-t0:.0f}s)'); continue
