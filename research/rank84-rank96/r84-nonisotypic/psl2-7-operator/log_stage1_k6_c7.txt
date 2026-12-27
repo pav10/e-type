@@ -2911,3 +2911,7 @@ class 7: |gens| 2
   S2899 (dim 3, orbit 7776): 18 operators, 14 stabiliser elements, 2 H-orbits; records 1897, survivors so far 27 (6861s)
   S2900 (dim 3, orbit 7776): 18 operators, 13 stabiliser elements, 2 H-orbits; records 1899, survivors so far 27 (6869s)
   S2901 (dim 3, orbit 7776): 18 operators, 16 stabiliser elements, 2 H-orbits; records 1901, survivors so far 27 (6876s)
+  S2902 (dim 3, orbit 3888): 36 operators, 13 stabiliser elements, 4 H-orbits; records 1905, survivors so far 27 (6889s)
+  S2903 (dim 3, orbit 23328): 6 operators, 18 stabiliser elements, 2 H-orbits; records 1907, survivors so far 27 (6897s)
+  S2904 (dim 3, orbit 3888): min condition 1, 0 operators (6899s)
+  S2905 (dim 3, orbit 11664): min condition 0, 0 operators (6899s)
