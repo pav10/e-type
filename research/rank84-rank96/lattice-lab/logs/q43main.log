@@ -922,3 +922,149 @@ progress 2 89856 1223314 657 11 2211.08 rate 40.64
 progress 2 93696 1223314 657 11 2271.5 rate 41.25
 progress 2 97664 1223314 657 11 2333.1 rate 41.86
 progress 2 101504 1223314 657 11 2393.46 rate 42.41
+progress 2 105472 1223314 657 11 2455.23 rate 42.96
+progress 2 109312 1223314 657 11 2516.55 rate 43.44
+progress 2 113152 1223314 657 11 2576.67 rate 43.91
+progress 2 116992 1223314 657 11 2637.5 rate 44.36
+progress 2 120960 1223314 657 11 2698.43 rate 44.83
+progress 2 124928 1223314 657 11 2758.5 rate 45.29
+progress 2 128896 1223314 657 11 2820.19 rate 45.7
+progress 2 132736 1223314 657 11 2881.9 rate 46.06
+progress 2 136704 1223314 657 11 2942.88 rate 46.45
+progress 2 140800 1223314 657 11 3003.75 rate 46.87
+progress 2 144896 1223314 657 11 3064.76 rate 47.28
+progress 2 148736 1223314 657 11 3125.76 rate 47.58
+progress 2 152704 1223314 657 11 3187.2 rate 47.91
+progress 2 156800 1223314 657 11 3248.86 rate 48.26
+progress 2 160768 1223314 657 11 3309.17 rate 48.58
+progress 2 164736 1223314 657 11 3369.39 rate 48.89
+progress 2 168704 1223314 657 11 3430.88 rate 49.17
+progress 2 172544 1223314 657 11 3491.83 rate 49.41
+progress 2 176512 1223314 657 11 3553.21 rate 49.68
+progress 2 180480 1223314 657 11 3614.35 rate 49.93
+progress 2 184448 1223314 657 11 3674.93 rate 50.19
+progress 2 188416 1223314 657 11 3734.95 rate 50.45
+progress 2 192384 1223314 657 11 3795.59 rate 50.69
+progress 2 196480 1223314 657 11 3856.71 rate 50.94
+progress 2 200576 1223314 657 11 3918.44 rate 51.19
+progress 2 204672 1223314 657 11 3980.01 rate 51.42
+progress 2 208896 1223314 657 11 4041.65 rate 51.69
+progress 2 212864 1223314 657 11 4101.91 rate 51.89
+progress 2 216832 1223314 657 11 4163.27 rate 52.08
+progress 2 220800 1223314 657 11 4224.15 rate 52.27
+progress 2 224896 1223314 657 11 4284.73 rate 52.49
+progress 2 228992 1223314 657 11 4345.94 rate 52.69
+progress 2 232960 1223314 657 11 4406.53 rate 52.87
+progress 2 237056 1223314 657 11 4467.15 rate 53.07
+progress 2 241280 1223314 657 11 4529.04 rate 53.27
+progress 2 245504 1223314 657 11 4590.14 rate 53.49
+progress 2 249600 1223314 657 11 4651.85 rate 53.66
+progress 2 253568 1223314 657 11 4713.54 rate 53.8
+progress 2 255616 1223314 657 11 4775.54 rate 53.53
+progress 2 257792 1223314 657 11 4837.41 rate 53.29
+progress 2 260096 1223314 657 11 4900.11 rate 53.08
+progress 2 262144 1223314 657 11 4960.44 rate 52.85
+progress 2 265088 1223314 657 11 5022.12 rate 52.78
+progress 2 269056 1223314 657 11 5082.28 rate 52.94
+progress 2 273024 1223314 657 11 5143.9 rate 53.08
+progress 2 276992 1223314 657 11 5205.35 rate 53.21
+progress 2 280960 1223314 657 11 5266.75 rate 53.35
+progress 2 284800 1223314 657 11 5326.85 rate 53.46
+progress 2 288768 1223314 657 11 5388.6 rate 53.59
+progress 2 292864 1223314 657 11 5450.04 rate 53.74
+progress 2 296832 1223314 657 11 5510.93 rate 53.86
+progress 2 300800 1223314 657 11 5572.15 rate 53.98
+progress 2 304768 1223314 657 11 5632.71 rate 54.11
+progress 2 308864 1223314 657 11 5693.99 rate 54.24
+progress 2 312960 1223314 657 11 5755.29 rate 54.38
+progress 2 316928 1223314 657 11 5815.33 rate 54.5
+progress 2 320896 1223314 657 11 5876.9 rate 54.6
+progress 2 324864 1223314 657 11 5937.58 rate 54.71
+progress 2 328960 1223314 657 11 5998.62 rate 54.84
+progress 2 332928 1223314 657 11 6058.85 rate 54.95
+Process SpawnPoolWorker-245:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process SpawnPoolWorker-246:
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-2lr7i17u', '/mp-302spp_b', '/mp-yn2fpoht', '/mp-rha3__5b', '/mp-q4vtfco0', '/mp-91v6uz08'}
+  warnings.warn(

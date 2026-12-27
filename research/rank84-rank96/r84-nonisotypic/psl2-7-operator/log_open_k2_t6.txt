@@ -1,0 +1,11 @@
+N: 108 vectors of norm 4, 449388 of norm 64; |C(y)| generators 3
+t=6: side N7, rank 2; 84183 primitive vectors of norm <= 32, 79 C(y)-orbits
+   rep 1/79 (norm 32): 0 T_N so far (3s)
+   rep 11/79 (norm 30): 1 T_N so far (47s)
+   rep 21/79 (norm 24): 2 T_N so far (85s)
+   rep 31/79 (norm 24): 2 T_N so far (114s)
+   rep 41/79 (norm 28): 3 T_N so far (175s)
+   rep 51/79 (norm 30): 4 T_N so far (201s)
+   rep 61/79 (norm 22): 7 T_N so far (272s)
+   rep 71/79 (norm 10): 7 T_N so far (299s)
+t=6: 42 T_N, 42 with q_N >= 8; 156 T_R; 66 glued; q-min values {6: 36, 8: 24, 9: 6}  (574s)
