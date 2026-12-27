@@ -15,3 +15,440 @@ class 0: roots 0, |Aut| 78382080
     K~ ≅ K: exp2 U=[np.int64(1), np.int64(22), np.int64(518)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
     K~ ≅ K: exp2 U=[np.int64(1), np.int64(22), np.int64(1518)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
     K~ ≅ K: exp2 U=[np.int64(1), np.int64(22), np.int64(2508)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(96), np.int64(1442)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(96), np.int64(1442)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(430), np.int64(528)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(430), np.int64(528)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(528)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(528), np.int64(1056)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(528), np.int64(1056)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(528), np.int64(2320)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(528), np.int64(2320)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(17), np.int64(3212)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(17), np.int64(3212)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(21), np.int64(392)] lift=(0, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(21), np.int64(1544)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(21), np.int64(1544)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(21), np.int64(3208)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(21), np.int64(3208)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(220)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(717)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(1049)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(1221)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(1221)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(1544)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(2180)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(2180)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(2456)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(2633)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(3137)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(3137)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(57), np.int64(3724)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(220), np.int64(552)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(229), np.int64(1585)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(229), np.int64(1585)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(229), np.int64(3137)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(229), np.int64(3137)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(516), np.int64(1049)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1049)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1049)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1049)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1049)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1056)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(1056)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(3192)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(3192)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(3192)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(552), np.int64(3192)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(717)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(1049)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(1049), np.int64(2180)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(1049), np.int64(2180)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(1049), np.int64(2180)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(1049), np.int64(2180)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(3137)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(3137)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(6), np.int64(1544), np.int64(2705)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(6), np.int64(1544), np.int64(2705)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(6), np.int64(3225)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(75), np.int64(1571)] lift=(0, 0, 0) q=8 exp8=True verdict=56,LLL
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(226), np.int64(881)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(387), np.int64(3291)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(387), np.int64(3721)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(449), np.int64(1154)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(594)] lift=(0,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(7), np.int64(2522)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(21), np.int64(44), np.int64(1036)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(21), np.int64(387)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(21), np.int64(387), np.int64(1572)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(21), np.int64(1931)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(21), np.int64(3210)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(529), np.int64(1049)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(529), np.int64(1049)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(529), np.int64(2182)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(529), np.int64(2182)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(1544)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(2182)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(57), np.int64(3726)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(552)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(552), np.int64(1056)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(552), np.int64(1056)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {1: 2079, 2: 365211, 3: 7043355}; C-orbits {1: 9, 2: 161, 3: 1122}
+  datum exp2: 0 forbidden classes, 9307 candidates (1354s)
+  datum exp4 r2 W2 (0,): |C| = 128
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(518)] lift=(1, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1548)] lift=(0, 0, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(1442)] lift=(0, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(128), np.int64(1362)] lift=(0, 1, 1) q=8 exp8=True verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(17), np.int64(418)] lift=(1, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(128), np.int64(291), np.int64(3689)] lift=(0, 0, 1) q=8 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 61, 2: 1217, 3: 5235}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 44375 candidates (236s)
+  datum exp4 r2 W2 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(6), np.int64(512)] lift=(0, 0, 1) q=12 exp8=False verdict=0,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(6), np.int64(1346)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(1844)] lift=(0, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(230), np.int64(1034)] lift=(0, 1, 1) q=10 exp8=False verdict=0,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(134), np.int64(1051)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(290)] lift=(1, 0, 0) q=8 exp8=True verdict=56,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(651), np.int64(1035)] lift=(1, 1, 1) q=8 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 29, 2: 381, 3: 1429}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 12223 candidates (105s)
+  datum exp4 r2 W2 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 29, 2: 381, 3: 1429}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 12223 candidates (90s)
+  datum exp4 r2 W2 (0,): |C| = 256
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(0, 1, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(230), np.int64(1546)] lift=(1, 0, 0) q=8 exp8=True verdict=LLL,0
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 46, 2: 799, 3: 3271}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 27812 candidates (151s)
+  datum exp4 r2 W2 (0,): |C| = 128
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(3204)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(3204)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(1844)] lift=(0, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(150), np.int64(1364)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(518)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(518)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(1349)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(1632)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(1858)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(3714)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(10), np.int64(17), np.int64(3714)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(292), np.int64(3204)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(518), np.int64(3204)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(518), np.int64(3204)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(1349), np.int64(2496)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(1358), np.int64(2506)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(3204)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(230), np.int64(1546), np.int64(2674)] lift=(0, 1, 1) q=8 exp8=True verdict=LLL,56
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 70, 2: 1400, 3: 6020}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 51030 candidates (262s)
+  datum exp4 r2 W2 (0,): |C| = 384
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(6), np.int64(1858)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(2690)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(518)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(518)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1024)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1024)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1034)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1034)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1542)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(1542)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(2696)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(2696)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(3214)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(16), np.int64(3214)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(150)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(150)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(140), np.int64(306)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(230), np.int64(1034)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(230), np.int64(2146)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(230), np.int64(3176)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(1034)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(1546)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(1876)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(1876)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(2146)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(2146)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(2670)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(3192)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(246), np.int64(3684)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(322), np.int64(3720)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(452), np.int64(1542)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(452), np.int64(1558)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(512), np.int64(3214)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(512), np.int64(3230)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518), np.int64(1024)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518), np.int64(2180)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518), np.int64(2180)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518), np.int64(3204)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(518), np.int64(3204)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(742), np.int64(3214)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(758), np.int64(3214)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(1024)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(1024), np.int64(2696)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(2696)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(418), np.int64(1776)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(512), np.int64(1347)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(528), np.int64(1347)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(528), np.int64(1362)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(529), np.int64(1347)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1347)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1347), np.int64(2507)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1347), np.int64(3034)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1362), np.int64(2522)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1362), np.int64(3019)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1858), np.int64(2523)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1858), np.int64(2523)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1859), np.int64(2522)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(6), np.int64(1874), np.int64(2522)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(134), np.int64(1051)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(290)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(1034)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(1034)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(1844)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(96), np.int64(150), np.int64(1844)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {1: 80, 2: 9688, 3: 94428}; C-orbits {1: 10, 2: 237, 3: 1257}
+  datum exp4 r2 W2 (0,): 16 forbidden classes, 10540 candidates (67s)
+  datum exp4 r2 W2 (0,): |C| = 256
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(10), np.int64(16)] lift=(0, 1, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(96), np.int64(1844)] lift=(0, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(134), np.int64(1858)] lift=(0, 1, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(1), np.int64(230), np.int64(3176)] lift=(0, 1, 0) q=8 exp8=False verdict=56,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(17), np.int64(230), np.int64(1546)] lift=(1, 0, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W2 (0,) U=[np.int64(230), np.int64(1546), np.int64(2674)] lift=(0, 1, 1) q=8 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 46, 2: 799, 3: 3271}
+  datum exp4 r2 W2 (0,): 0 forbidden classes, 27812 candidates (196s)
+  datum exp4 r2 W3 (0,): |C| = 144
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(1), np.int64(64)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(1), np.int64(64), np.int64(128)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(1), np.int64(64), np.int64(434)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(1), np.int64(64), np.int64(914)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(1854)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(1855)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(2348)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(2349)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(3602)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(128), np.int64(3603)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(306)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(1548)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(1812)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(1812)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(2348)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(129), np.int64(2349)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(307), np.int64(1676)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(307), np.int64(2079)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(430), np.int64(2078)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(434), np.int64(1040)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(435)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(435), np.int64(2079)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(435), np.int64(2079)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(914)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(914), np.int64(3250)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(914), np.int64(3250)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(914), np.int64(3371)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (0,) U=[np.int64(65), np.int64(914), np.int64(3371)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {1: 80, 2: 9688, 3: 94428}; C-orbits {1: 10, 2: 295, 3: 2038}
+  datum exp4 r2 W3 (0,): 16 forbidden classes, 16904 candidates (91s)
+  datum exp4 r2 W3 (1,): |C| = 144
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(1), np.int64(64)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(1), np.int64(64), np.int64(128)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(1), np.int64(64), np.int64(434)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(1), np.int64(64), np.int64(914)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(306)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(1548)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(1813)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(1813)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(2348)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(2349)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(128), np.int64(3602)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(129), np.int64(1854)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(129), np.int64(1855)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(129), np.int64(2348)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(129), np.int64(2349)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(129), np.int64(3603)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(307), np.int64(1677)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(307), np.int64(2079)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(430), np.int64(2078)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(434)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(434), np.int64(2079)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(434), np.int64(2079)] lift=(1, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(435), np.int64(1040)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(915)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(915), np.int64(3251)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(915), np.int64(3251)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(915), np.int64(3370)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W3 (1,) U=[np.int64(64), np.int64(915), np.int64(3370)] lift=(1, 1, 1) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {1: 80, 2: 9688, 3: 94428}; C-orbits {1: 10, 2: 295, 3: 2038}
+  datum exp4 r2 W3 (1,): 16 forbidden classes, 16904 candidates (87s)
+  datum exp4 r2 W7 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(72), np.int64(3628)] lift=(0, 0, 1) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(646), np.int64(2251)] lift=(0, 0, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(72), np.int64(1564)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 26, 2: 328, 3: 1212}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 10378 candidates (84s)
+  datum exp4 r2 W7 (1,): |C| = 768
+    subspaces passing pruning by dim: {1: 40, 2: 5484, 3: 64558}; C-orbits {1: 5, 2: 125, 3: 658}
+  datum exp4 r2 W7 (1,): 32 forbidden classes, 5519 candidates (35s)
+  datum exp4 r2 W7 (1,): |C| = 512
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(512)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(512)] lift=(0, 1, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(656)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(1197)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(1197)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(1593)] lift=(0, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(376), np.int64(2208)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(633), np.int64(1193)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(656), np.int64(3141)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(660), np.int64(2448)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(660), np.int64(3300)] lift=(0, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(660), np.int64(3300)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(16), np.int64(490)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(16), np.int64(1002)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(72), np.int64(144)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(72), np.int64(416)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(362), np.int64(640)] lift=(1, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(128)] lift=(0,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(128), np.int64(1071)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(128), np.int64(1577)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(134), np.int64(1349)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(362), np.int64(646)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(362), np.int64(1071)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(619), np.int64(3298)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(619), np.int64(3298)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(621), np.int64(2471)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(621), np.int64(2471)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(640), np.int64(1193)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(646), np.int64(1193)] lift=(0, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(646), np.int64(1193)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(1002), np.int64(1193)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(1004)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(134), np.int64(619)] lift=(0, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(362), np.int64(1193)] lift=(0, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(1477)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(2465)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(3298)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(646), np.int64(1193)] lift=(0, 0, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(72), np.int64(1564)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(72), np.int64(1674)] lift=(1, 1, 1) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(150)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(277)] lift=(1,) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(349), np.int64(1564)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(349), np.int64(1674)] lift=(1, 1, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(459), np.int64(1620)] lift=(1, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(602), np.int64(2271)] lift=(1, 0, 1) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(656), np.int64(2271)] lift=(1, 0, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(656), np.int64(2434)] lift=(1, 0, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(775), np.int64(1050)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(1674), np.int64(2271)] lift=(1, 0, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(1674), np.int64(2506)] lift=(1, 0, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(72), np.int64(416), np.int64(2082)] lift=(0, 1, 0) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(105), np.int64(150), np.int64(275)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(105), np.int64(275), np.int64(1087)] lift=(0, 0, 1) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(144), np.int64(378), np.int64(1593)] lift=(0, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(144), np.int64(380)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(144), np.int64(380), np.int64(514)] lift=(1, 0, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(144), np.int64(380), np.int64(514)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(144), np.int64(380), np.int64(1081)] lift=(1, 1, 0) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(362), np.int64(640), np.int64(1193)] lift=(0, 0, 0) q=8 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(362), np.int64(1193)] lift=(0,) q=8 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 34, 2: 474, 3: 1811}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 15470 candidates (104s)
+  datum exp4 r2 W7 (1,): |C| = 384
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(16), np.int64(490)] lift=(1, 1, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(88), np.int64(144)] lift=(1, 1, 0) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(134), np.int64(1065)] lift=(1, 0, 0) q=8 exp8=True verdict=0,0
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 29, 2: 444, 3: 1789}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 15229 candidates (113s)
+  datum exp4 r2 W7 (1,): |C| = 9216
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2)] lift=() q=16 exp8=False verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(72), np.int64(1593)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(656), np.int64(2284)] lift=(0, 0, 1) q=12 exp8=False verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(72), np.int64(1676)] lift=(0, 0, 1) q=10 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(134), np.int64(619)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(1477)] lift=(1, 0, 0) q=10 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 10, 2: 85, 3: 249}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 2172 candidates (55s)
+  datum exp4 r2 W7 (1,): |C| = 384
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 33, 2: 503, 3: 1999}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 17031 candidates (108s)
+  datum exp4 r2 W7 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(216), np.int64(1857)] lift=(1, 0, 1) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(72), np.int64(144)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(134), np.int64(619)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(1477)] lift=(1, 0, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(277)] lift=(1,) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(72), np.int64(150), np.int64(1550)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(72), np.int64(434), np.int64(1727)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+t = 4, X-side r <= 3, rho <= 3
+class 0: roots 0, |Aut| 78382080
+  X-data deduplicated: 4 -> 4 Aut(X)-classes
+  resumed from checkpoint: 16 of 20 X-data done
+  20 t=4 data of exponent <= 4 on X
+  datum exp4 r2 W7 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(4)] lift=(0,) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(148), np.int64(1032)] lift=(1, 0, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(216), np.int64(1857)] lift=(1, 0, 1) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(16), np.int64(490)] lift=(1, 1, 1) q=8 exp8=False verdict=56,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(72), np.int64(144)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(6), np.int64(144), np.int64(512)] lift=(1, 1, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(16), np.int64(128)] lift=(0,) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(134), np.int64(619)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(22), np.int64(619), np.int64(1477)] lift=(1, 0, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(33), np.int64(277)] lift=(1,) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(72), np.int64(150), np.int64(1550)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(72), np.int64(434), np.int64(1727)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 23, 2: 303, 3: 1140}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 9749 candidates (97s)
+  datum exp4 r2 W7 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2), np.int64(4), np.int64(512)] lift=(1, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 23, 2: 303, 3: 1140}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 9749 candidates (70s)
+  datum exp4 r2 W7 (1,): |C| = 9216
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(2)] lift=() q=8 exp8=False verdict=LLL,0
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 10, 2: 85, 3: 249}
+  datum exp4 r2 W7 (1,): 0 forbidden classes, 2172 candidates (38s)
+  datum exp4 r2 W8 (1,): |C| = 1152
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(1)] lift=() q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(1), np.int64(6), np.int64(528)] lift=(1, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(1), np.int64(74), np.int64(1594)] lift=(0, 1, 0) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(2), np.int64(4), np.int64(512)] lift=(1, 0, 1) q=8 exp8=False verdict=LLL,LLL
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(6), np.int64(16), np.int64(490)] lift=(1, 1, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(6), np.int64(17), np.int64(419)] lift=(1, 1, 1) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(17), np.int64(3215)] lift=(1,) q=8 exp8=True verdict=0,0
+    subspaces passing pruning by dim: {1: 543, 2: 26011, 3: 148635}; C-orbits {1: 16, 2: 233, 3: 811}
+  datum exp4 r2 W8 (1,): 0 forbidden classes, 6970 candidates (71s)
+summary class 0: 27155 K~ ≅ K; (q>=8, survives, new class): {(False, None, False): 19021, (True, True, True): 9, (True, True, False): 293, (True, False, True): 63, (True, False, False): 7769}; classes so far 21
+class 1: roots 12, |Aut| 2949120
+  |Aut X| = 2949120; ORDER 2949120 involution classes 129 with trace -4: 14; ts orbits [10, 60, 202]

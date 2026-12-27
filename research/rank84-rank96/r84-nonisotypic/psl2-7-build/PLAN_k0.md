@@ -123,8 +123,16 @@ subspaces per datum before reduction. Each K candidate is a cheap root test plus
 * Logs: `log_k0_exp8.txt` (t = 3), `log_k0_exp8_t2.txt`, `log_k0_exp8_t4.txt`, `log_k0_exp8_t6.txt`. Each finished
   genus class writes `data_k0/exp8[_t<t>]_X<i>.json`, and reruns skip classes that are done.
 
-## 5. Consequence for the exclusion programme
+## 5. Consequence
 
-t = 2, 4 and 6 all have stage-2 survivors, so only t = 3 can be excluded at stage 2. Exponents 2 and 4 are now
-complete for t = 3, with nothing surviving. Exponent 8 (§4) is the only open part of the proof that (3,0,3,9,0) is
-excluded.
+* **27 Dec, exponent 8, t = 3: two surviving classes.** Both come from genus class 1 (12 roots), from its first X-datum
+  (an involution of Aut X).
+  - They have q = 14 and q = 11, det N₁ = 128 and 512, and v₇ = 3.
+  - Exact checks pass:
+    - the axioms hold, and t = 3 with exponent 8;
+    - no x has 0 < q(x) ≤ 7: exact qfminim on the rank-9 quotient form, whose minima are 14 and 11;
+    - neither Λ_P nor √3(Λ_P* ∩ ⅓Λ_P) has a vector of norm ≤ 14.
+  - So **(3,0,3,9,0) is not excluded at stage 2**, and all four k = 0 characters (t = 2, 3, 4, 6) go on to stage 3.
+* Class 0 (X ≅ K) gave 54 164 K~ ≅ K with q ≥ 8 in 35 923 cases, forming 26 Aut(K)-classes, all dead.
+* The searches continue to complete the survivor lists (complete for t = 2 and 3; ρ ≤ 3 for t = 4 and 6).
+  `k0_final.py` merges all records into Aut(K)-classes (`data_k0/k0_classes.json`).

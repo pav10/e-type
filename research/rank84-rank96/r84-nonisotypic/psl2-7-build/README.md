@@ -140,8 +140,10 @@ This implements B0 of `PLAN_stage34.md`, verified independently here.
     - Every t = 3 datum dies.
     - A new t = 6 datum (q = 12) survives, so (6,0,6,6,0) stays open.
     - r = 4–6 are running.
-  - Exponent 8: reduced (Lemma B) to exponent ≤ 4 data on 2-neighbours X in the genus of K. Not yet run. This is
-    the only gap in excluding (3,0,3,9,0).
+  - Exponent 8: reduced (Lemma B) to exponent ≤ 4 data on 2-neighbours X in the genus of K (10 classes).
+    - Two t = 3 data (q = 14 and 11) survive. So **(3,0,3,9,0) survives stage 2**, and all four k = 0 characters
+      stay open.
+    - The t = 2 run is complete. The t = 3 run is in progress, and t = 4 and 6 are partial (ρ ≤ 3).
 
 ## Next
 

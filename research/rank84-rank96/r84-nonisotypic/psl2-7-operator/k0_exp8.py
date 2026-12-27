@@ -206,6 +206,18 @@ def classify(T0):
         if pari('(a,b,c,d)->qfisom([a,b],[c,d])')(M_(B0.tolist()), M_(A1.tolist()), M_(B0.tolist()), M_(A.tolist())) != 0:
             return key, j, res
     return key, None, None
+def dedupe_xdata(G, Ts, log):
+    """Aut(X)-classes of the X-data (qfisom on [G, (T+1)G]); exact, so the reduced list is still complete."""
+    V = np.array(L_(pari('(G)->qfminim(G,4,,0)[3]')(M_(G.tolist()))), dtype=np.int64).T
+    buckets = collections.defaultdict(list); out = []
+    for name, T in Ts:
+        A = (T + I)@G
+        key = tuple(sorted(collections.Counter(np.einsum('ij,jk,ik->i', V, A, V).tolist()).items()))
+        if any(pari('(a,b,c,d)->qfisom([a,b],[c,d])')(M_(G.tolist()), M_(A1.tolist()), M_(G.tolist()), M_(A.tolist())) != 0
+               for A1 in buckets[key]): continue
+        buckets[key].append(A); out.append((name, T))
+    log(f'  X-data deduplicated: {len(Ts)} -> {len(out)} Aut(X)-classes')
+    return out
 def run_class(xi, log, t=3, rmax=3, rho=3):
     outf = f'{HERE}/data_k0/exp8_X{xi}.json' if t == 3 else f'{HERE}/data_k0/exp8_t{t}_X{xi}.json'
     if os.path.exists(outf): log(f'class {xi}: {outf} exists, skipped'); return
@@ -215,10 +227,13 @@ def run_class(xi, log, t=3, rmax=3, rho=3):
     ck = f'{HERE}/data_k0/partial_t{t}_X{xi}.json'
     if os.path.exists(ck):
         st = json.load(open(ck)); Ts = [(n, np.array(T, dtype=np.int64)) for n, T in st['Ts']]; recs = st['recs']; done = st['done']
+        if not st.get('deduped'):
+            Ts = Ts[:done] + dedupe_xdata(G, Ts[done:], log)
+            json.dump(dict(Ts=[(n, T.tolist()) for n, T in Ts], recs=recs, done=done, deduped=True), open(ck, 'w'))
         log(f'  resumed from checkpoint: {done} of {len(Ts)} X-data done')
     else:
-        Ts = x_data(G, log, t, rmax); recs = []; done = 0
-        json.dump(dict(Ts=[(n, T.tolist()) for n, T in Ts], recs=recs, done=0), open(ck, 'w'))
+        Ts = dedupe_xdata(G, x_data(G, log, t, rmax), log); recs = []; done = 0
+        json.dump(dict(Ts=[(n, T.tolist()) for n, T in Ts], recs=recs, done=0, deduped=True), open(ck, 'w'))
     log(f'  {len(Ts)} t={t} data of exponent <= 4 on X')
     GK0 = M_(B0.tolist())
     for di, (name, T) in enumerate(Ts):
@@ -265,7 +280,7 @@ def run_class(xi, log, t=3, rmax=3, rho=3):
                 recs.append(rec)
                 if rec.get('new_class') or rec.get('survives'): log(f'    K~ ≅ K: {name} U={U} lift={bits} q={q} exp8={rec["exp8"]} verdict={rec.get("primal_le14")},{rec.get("dual_le14")}')
         log(f'  datum {name}: {len(Fb)} forbidden classes, {ncand} candidates ({time.time()-t0:.0f}s)')
-        st = dict(Ts=[(n, TT.tolist()) for n, TT in Ts], recs=recs, done=di + 1)
+        st = dict(Ts=[(n, TT.tolist()) for n, TT in Ts], recs=recs, done=di + 1, deduped=True)
         json.dump(st, open(ck + '.tmp', 'w')); os.replace(ck + '.tmp', ck)
     json.dump(dict(X=xi, n_xdata=len(Ts), records=recs), open(outf, 'w')); os.remove(ck)
     c = collections.Counter((r['q'] is not None and r['q'] >= 8, r.get('survives'), bool(r.get('new_class'))) for r in recs)
