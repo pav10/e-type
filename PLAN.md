@@ -1791,4 +1791,4 @@ A 4-design moment test (minimal and norm-6 shells of K) excludes nothing.
 **Effect:** PSL2(7) characters 92 -> 78 (14 removed).  U3(3): 22 -> 16 (rows 1, 11, 13, 15, 20, 21 of
 `u3-3/lattice-tests/remaining.json`; fusion-independent).  U3(3).2: 30 mixed rows -> 26 (rows 21, 24, 28, 30).
 Side result: order-43 traversal round 1 finished (1 223 314 classes, 657 flagged, smallest shell 11 pairs, no
-survivor); round 2 started.
+survivor); round 2 finished with no new classes (still 1 223 314, 657 flagged); round 3 started.
