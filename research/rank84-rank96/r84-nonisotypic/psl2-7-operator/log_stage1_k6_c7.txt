@@ -3132,3 +3132,5 @@ class 7: |gens| 2
   S3126 (dim 4, orbit 648): 216 operators, 17 stabiliser elements, 8 H-orbits; records 2345, survivors so far 34 (7788s)
   S3127 (dim 4, orbit 3888): 36 operators, 15 stabiliser elements, 4 H-orbits; records 2349, survivors so far 34 (7797s)
   S3128 (dim 4, orbit 3888): 36 operators, 13 stabiliser elements, 4 H-orbits; records 2353, survivors so far 34 (7806s)
+  S3129 (dim 4, orbit 3888): 36 operators, 18 stabiliser elements, 4 H-orbits; records 2357, survivors so far 34 (7816s)
+  S3130 (dim 4, orbit 3888): 36 operators, 14 stabiliser elements, 4 H-orbits; records 2361, survivors so far 35 (7825s)

@@ -255,3 +255,4 @@ summary r=4: 33 W, 2112 lifts, 198 with K' ≅ K; q>=8 records by (t, survives):
   r=5 W0 lift (0, 1, 1, 1, 0, 0, 1, 1, 0, 1): K' ≅ K; {'order': 1769472, 'gap': '|P| 1769472\nORDER 1769472 H 128 classes 0', 'classes': 0}; records 864, survivors 0 (2992s)
   r=5 W0 lift (0, 1, 1, 1, 1, 1, 0, 0, 0, 1): K' ≅ K; {'order': 1769472, 'gap': '|P| 1769472\nORDER 1769472 H 128 classes 0', 'classes': 0}; records 864, survivors 0 (3039s)
   r=5 W0 lift (0, 1, 1, 1, 1, 1, 1, 0, 0, 0): K' ≅ K; {'order': 1769472, 'gap': '|P| 1769472\nORDER 1769472 H 128 classes 0', 'classes': 0}; records 864, survivors 0 (3083s)
+  r=5 W0 lift (1, 0, 0, 0, 0, 0, 0, 0, 0, 0): K' ≅ K; {'order': 1769472, 'gap': '|P| 1769472\nORDER 1769472 H 768 classes 16', 'classes': 16}; records 880, survivors 0 (3128s)
