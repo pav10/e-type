@@ -18,7 +18,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT/'u3-3/lattice-tests'))
-G = int(sys.argv[1]) if len(sys.argv) > 1 else 4
+_argv = sys.argv[1:]
 sys.argv = [sys.argv[0], str(ROOT/'reference')]
 import quaternion_theta as Q
 from quaternion_theta import p, col, theta_system, congruences
@@ -91,7 +91,7 @@ def passes(rank, a, s, free):
     return any(True for _ in possibilities(rank, a, s, free))
 
 
-def main():
+def main(G):
     group = next(g for g in parse_groups(ROOT/'psl2-7/tables.log') if g[1] == 'L3(2)')
     surv = screen(group)['survivors']
     labels = [1, 2, 4, 5, 6]
@@ -131,4 +131,5 @@ def main():
     (HERE/f'result_G{G}.json').write_text(json.dumps(dict(excluded=out, remaining=keep)) + '\n')
 
 
-main()
+if __name__ == '__main__':
+    main(int(_argv[0]) if _argv else 4)

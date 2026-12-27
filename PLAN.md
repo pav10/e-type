@@ -1804,5 +1804,7 @@ below norm 8, e even; and B* free over Z_2[i] gives s <= min(m,u+) + min(m,u-), 
 to U3(3) directly (class of size 378) removes remaining rows 0 and 2: **U3(3) 16 -> 14**; U3(3).2 mixed rows 22, 25, 29,
 31, 32 lie over row 2: **U3(3).2 26 -> 21 mixed rows** (+5 isotypic).  Checks: the copied routine with order 8
 reproduces the bundle's quaternion lists; no U3(3) survivor restricts to a character the control run excludes; no
-exclusion depends on the rank-36 rule; Hermite input is Blichfeldt (rigorous).  Not done: PGL2(7), dihedral splitting
-of B.
+exclusion depends on the rank-36 rule; Hermite input is Blichfeldt (rigorous).
+**PGL2(7): 223 -> 184** (`pgl27_theta.py`): 35 by restriction (30 step B, 5 involution test), 4 by the inner involution
+with x of order 8, x^4 = z (free C8 action on B, 3-exponent = 0 mod 4, order-8 glue bound); outer involution: none.
+Not done: dihedral splitting of B.

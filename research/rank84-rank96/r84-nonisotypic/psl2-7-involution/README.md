@@ -65,6 +65,21 @@ The full lists are in `result_G4.json` and `log_G4.txt` (with the passing (e, s)
 python3 gauss_theta.py 4   # log_G4.txt, result_G4.json  (about 3 min)
 python3 gauss_theta.py 2   # control: log_G2.txt, result_G2.json
 python3 u33_order4.py      # log_u33_order4.txt
+python3 pgl27_theta.py     # log_pgl27.txt, result_pgl27.json  (needs result_G4.json)
 ```
 
-Not done: the 223 PGL₂(7) characters, and the dihedral splitting of B into B^b ⊕ uB^b, which gives more structure.
+## PGL₂(7): 223 → 184 (`pgl27_theta.py`, `log_pgl27.txt`, `result_pgl27.json`)
+
+* **Restriction.** 35 characters restrict to an excluded PSL₂(7) character: 30 through step B and 5 through the test
+  above.
+* **Inner involution z.** C(z) = D₁₆ contains x of order 8 with x⁴ = z. So B ⊗ ℚ is a ℚ(ζ₈)-space and ⟨x⟩ acts freely:
+  this is the bundle's order-8 test, used here with a cyclic group in place of Q₈. The 3-exponent is ≡ 0 mod 4, because
+  mod 3, x⁴ + 1 = (x² + x + 2)(x² + 2x + 2), and the two factors are swapped by x ↦ x⁻¹. So the 3-discriminant is a sum
+  of two isotropic 𝔽₉-spaces dual to each other. Glue bound with m = rank B / 4, as in the bundle. This excludes 4:
+  two Galois-conjugate pairs over the bases (2,0,2,10,0) and (4,0,4,8,0), where the glue caps 37 and 36 leave only
+  values of s that A cannot meet.
+* **Outer involution.** The plain matched-exponent test excludes nothing.
+
+**184 PGL₂(7) characters remain, over 30 base characters** (including the 5 over 12χ₇).
+
+Not done: the dihedral splitting of B into B^b ⊕ uB^b, which gives more structure.
