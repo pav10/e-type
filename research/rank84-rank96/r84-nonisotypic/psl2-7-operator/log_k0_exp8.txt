@@ -60,3 +60,15 @@ class 0: roots 0, |Aut| 78382080
     subspaces passing pruning by dim: {1: 287, 2: 7707, 3: 27611}; C-orbits {1: 29, 2: 317, 3: 905}
   datum exp4 r3 W6 (1, 1, 1): 0 forbidden classes, 7903 candidates (38s)
   datum exp4 r3 W6 (1, 1, 1): |C| = 384
+    subspaces passing pruning by dim: {1: 287, 2: 7707, 3: 27611}; C-orbits {1: 29, 2: 317, 3: 905}
+  datum exp4 r3 W6 (1, 1, 1): 0 forbidden classes, 7903 candidates (39s)
+  datum exp4 r3 W8 (0, 1, 1): |C| = 192
+    subspaces passing pruning by dim: {1: 287, 2: 7707, 3: 27611}; C-orbits {1: 29, 2: 295, 3: 849}
+  datum exp4 r3 W8 (0, 1, 1): 0 forbidden classes, 7411 candidates (76s)
+  datum exp4 r3 W8 (0, 1, 1): |C| = 192
+    subspaces passing pruning by dim: {2: 5816, 3: 24396, 1: 144}; C-orbits {2: 197, 3: 688, 1: 13}
+  datum exp4 r3 W8 (0, 1, 1): 8 forbidden classes, 5911 candidates (40s)
+  datum exp4 r3 W8 (1, 1, 0): |C| = 192
+    subspaces passing pruning by dim: {1: 287, 2: 7707, 3: 27611}; C-orbits {1: 29, 2: 295, 3: 849}
+  datum exp4 r3 W8 (1, 1, 0): 0 forbidden classes, 7411 candidates (76s)
+  datum exp4 r3 W8 (1, 1, 0): |C| = 192

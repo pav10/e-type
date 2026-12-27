@@ -104,14 +104,14 @@ def forbidden(G, T):
     Q = (7*I - T)@G                                  # q(x) = x Q x^T, PSD rank 9, kernel N1
     assert (Q == Q.T).all()
     K1 = pari('(Q)->matkerint(Q)')(M_(Q.tolist())); N1 = np.array(L_(K1), dtype=np.int64).T     # rows
-    assert len(N1) == 3
+    tt = len(N1); assert tt == int(round((np.trace(T)+12)/8))
     S = complete_basis(N1)                                   # unimodular, first 3 rows = N1 (up to GL3(Z))
-    C = S[3:]; Qc = C@Q@C.T
+    C = S[tt:]; Qc = C@Q@C.T
     V = np.array(L_(pari('(G)->qfminim(G,7,,0)[3]')(M_(Qc.tolist()))), dtype=np.int64)
-    V = V.T if V.size else np.zeros((0, 9), dtype=np.int64)
+    V = V.T if V.size else np.zeros((0, 12 - tt), dtype=np.int64)
     for c in V:
         x = c@C
-        for e in itertools.product((0, 1), repeat=3):
+        for e in itertools.product((0, 1), repeat=tt):
             out.add(tuple((x + np.array(e)@N1) % 2))
     out.discard(tuple([0]*12))
     return np.array(sorted(out), dtype=np.int64).reshape(-1, 12)
