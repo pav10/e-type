@@ -100,3 +100,6 @@ class 7: |gens| 2
   S94 (dim 2, orbit 2916): 36 operators, 23 stabiliser elements, 8 H-orbits; records 192, survivors so far 0 (330s)
   S95 (dim 2, orbit 972): 108 operators, 16 stabiliser elements, 8 H-orbits; records 200, survivors so far 0 (348s)
   S96 (dim 2, orbit 1944): 36 operators, 13 stabiliser elements, 2 H-orbits; records 202, survivors so far 0 (352s)
+  S97 (dim 2, orbit 1944): 72 operators, 14 stabiliser elements, 8 H-orbits; records 210, survivors so far 0 (368s)
+  S98 (dim 2, orbit 1944): 72 operators, 19 stabiliser elements, 8 H-orbits; records 218, survivors so far 0 (379s)
+  S99 (dim 2, orbit 11664): min condition 0, 0 operators (379s)
