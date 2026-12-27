@@ -1811,3 +1811,13 @@ Klein-four splitting of B (B > B^b + uB^b, the three mixed V-eigenlattices isome
 elementary 2-adic glue, Blichfeldt on X and W): **nothing excluded**, all 188 passing (e, s) pairs feasible, slack about
 12 bits in the 2-exponent of X (would need the descent glue rank g <= 7, unbounded).  Determinant arguments on the
 involution pieces are exhausted; what remains is construction or theta series for non-modular genera.
+
+### 8.54 PSL2(7) stage 2: principal-block lattices Lambda_P = Z S . F (27 Dec 2026)
+
+`research/rank84-rank96/r84-nonisotypic/psl2-7-build/` (README there).  Gram of the 24 translates of F = sqrt(7) K from a
+datum (y, T): blocks 7 G Y^i (h in P y^i P) and (Y^-i)^T G T (h in P y^i w P).  On the 50 Aut(K)-involution data for the
+surviving triples: Gram PSD, even, rank exactly t + 7d + 8k in every case.  LLL kills most (vectors of norm 8, 12);
+**9 data in 8 triples have exact minimum >= 16** (qfminim): (2,10,0) min 28 rank 72, (4,8,0) min 24, (6,6,0) min 24,
+(0,8,2) rank 72, (2,6,2), (0,4,4) x2, (2,2,4), (0,0,6) min 16.  Samples only, so no triple is excluded.  Next: example
+operators for the other 9 triples (complete C(y) lists for exclusions), then stages 3/4 (chi_6 and chi_3 parts, glue,
+3-modularity).
