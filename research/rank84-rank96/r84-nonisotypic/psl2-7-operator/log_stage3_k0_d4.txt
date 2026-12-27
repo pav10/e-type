@@ -1,0 +1,2 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+datum 4: t = 6, q = 12, rank 48, log2|D(Lambda_P)| = 84, bound 72

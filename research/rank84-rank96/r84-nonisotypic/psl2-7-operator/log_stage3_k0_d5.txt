@@ -1,0 +1,3 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+datum 5: t = 6, q = 8, rank 48, log2|D(Lambda_P)| = 60, bound 72
+  CANDIDATE: log2|D| = 60, ords Counter({1: 24, 3: 12})

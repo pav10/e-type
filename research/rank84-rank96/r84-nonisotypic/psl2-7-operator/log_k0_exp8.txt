@@ -361,3 +361,10 @@ class 1: roots 12, |Aut| 2949120
     K~ ≅ K: exp2 U=[np.int64(1), np.int64(18), np.int64(172)] lift=(0, 1, 0) q=11 exp8=True verdict=0,LLL
     K~ ≅ K: exp2 U=[np.int64(1), np.int64(190), np.int64(2928)] lift=(0, 1, 1) q=12 exp8=True verdict=0,LLL
     K~ ≅ K: exp2 U=[np.int64(4), np.int64(24), np.int64(171)] lift=(0, 1, 0) q=8 exp8=True verdict=LLL,LLL
+    K~ ≅ K: exp2 U=[np.int64(4), np.int64(171), np.int64(264)] lift=(1, 0, 1) q=10 exp8=True verdict=0,LLL
+    K~ ≅ K: exp2 U=[np.int64(4), np.int64(171), np.int64(1136)] lift=(0, 1, 1) q=8 exp8=True verdict=LLL,LLL
+    K~ ≅ K: exp2 U=[np.int64(4), np.int64(171), np.int64(3440)] lift=(0, 1, 0) q=10 exp8=True verdict=0,LLL
+    K~ ≅ K: exp2 U=[np.int64(5), np.int64(35), np.int64(649)] lift=(0, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp2 U=[np.int64(5), np.int64(66), np.int64(648)] lift=(1, 1, 1) q=11 exp8=True verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(6), np.int64(169), np.int64(307)] lift=(1, 1, 0) q=8 exp8=True verdict=0,LLL
+    K~ ≅ K: exp2 U=[np.int64(6), np.int64(169), np.int64(337)] lift=(0, 1, 1) q=11 exp8=True verdict=0,0

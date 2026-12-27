@@ -7,8 +7,8 @@ import stage1
 B0 = np.array(json.load(open('gram.json')), dtype=np.int64); I = np.eye(12, dtype=np.int64)
 V0 = np.array(L_(pari('(G)->qfminim(G,4,,0)[3]')(M_(B0.tolist()))), dtype=np.int64).T
 recs = []
-for f in ['data_k0/exp2.json'] + sorted(glob.glob('data_k0/exp4_r*.json')) + sorted(glob.glob('data_k0/exp8*_X*.json')):
-    d = json.load(open(f)); rs = d if isinstance(d, list) else d['records']
+for f in ['data_k0/exp2.json'] + sorted(glob.glob('data_k0/exp4_r*.json')) + sorted(glob.glob('data_k0/exp8*_X*.json')) + sorted(glob.glob('data_k0/partial_t*_X*.json')):
+    d = json.load(open(f)); rs = d if isinstance(d, list) else d.get('records', d.get('recs'))
     for r in rs:
         if 'T' in r and r.get('q') is not None and r['q'] >= 8: recs.append((f, r))
 classes = collections.defaultdict(list)       # key -> list of [A, T, t, q, survives, sources]
