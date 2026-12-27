@@ -1839,3 +1839,11 @@ of 12 characters dies at stage 2 (primal or dual vector of norm <= 14): all six 
 (4,2,6,0,4), (3,1,6,1,4), (3,3,4,1,4), (2,3,3,2,4), (2,4,2,2,4), (1,3,2,3,4).  **PSL2(7) 49 -> 37; PGL2(7) 171 -> 124;
 U3(3) 14 -> 10 (rows 3, 5, 9, 18); U3(3).2 21 -> 13 mixed rows** (55, 58, 60, 61, 99, 103, 105, 106).  Eight k = 4
 characters survive with explicit data (e.g. (0,2,2,4,4): 25 orbits).  Next: k = 5, 6, 2, 0.
+**Stage 1, continued.**
+- k = 5 complete (`stage1_k5b.py`, reduced by the stabilisers of the Lagrangian representatives). 7 more characters
+  excluded; only (0,2,3,2,5) and (1,2,4,1,5) survive.
+- k = 2, t = 6: all 5 orbits die, so (6,2,6,2,2) is excluded.
+- k = 6, class 1: 106 subspace orbits (a = 6 − dim A). (0,3,3,0,6) and (0,2,4,0,6) survive.
+- **PSL2(7) 37 -> 29; PGL2(7) 124 -> 106; U3(3) 10 -> 8; U3(3).2: 8 cyclic rows left (223-230).**
+- Running: k = 2 for t = 1-5 (complete seed bounds for t = 2, 4 added to open_k2.py), and k = 6 class 7.
+- k = 0 still needs an enumeration design (the Fable planning call hit its usage limit).
