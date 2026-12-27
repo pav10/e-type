@@ -3037,3 +3037,6 @@ class 7: |gens| 2
   S3031 (dim 3, orbit 11664): min condition 0, 0 operators (7056s)
   S3032 (dim 3, orbit 11664): min condition 0, 0 operators (7056s)
   S3033 (dim 3, orbit 1944): 72 operators, 12 stabiliser elements, 8 H-orbits; records 2085, survivors so far 28 (7078s)
+  S3034 (dim 3, orbit 2916): 48 operators, 12 stabiliser elements, 8 H-orbits; records 2093, survivors so far 28 (7103s)
+  S3035 (dim 3, orbit 5832): min condition 0, 0 operators (7103s)
+  S3036 (dim 3, orbit 5832): min condition 0, 0 operators (7103s)
