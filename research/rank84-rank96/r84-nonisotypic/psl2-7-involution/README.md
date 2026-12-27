@@ -66,6 +66,7 @@ python3 gauss_theta.py 4   # log_G4.txt, result_G4.json  (about 3 min)
 python3 gauss_theta.py 2   # control: log_G2.txt, result_G2.json
 python3 u33_order4.py      # log_u33_order4.txt
 python3 pgl27_theta.py     # log_pgl27.txt, result_pgl27.json  (needs result_G4.json)
+python3 dihedral.py        # log_dihedral.txt  (needs log_G4.txt)
 ```
 
 ## PGL₂(7): 223 → 184 (`pgl27_theta.py`, `log_pgl27.txt`, `result_pgl27.json`)
@@ -82,4 +83,13 @@ python3 pgl27_theta.py     # log_pgl27.txt, result_pgl27.json  (needs result_G4.
 
 **184 PGL₂(7) characters remain, over 30 base characters** (including the 5 over 12χ₇).
 
-Not done: the dihedral splitting of B into B^b ⊕ uB^b, which gives more structure.
+## Klein-four splitting of B: nothing excluded (`dihedral.py`, `log_dihedral.txt`)
+
+Let b be a reflection in C(z) = D₈ and V = ⟨z, b⟩. The normaliser N(V) = S₄ permutes the three involutions of V.
+Hence X₁ = L ∩ (z=+, b=−), X₂ = B^b and X₃ = uB^b are isometric, each of rank r = rank B / 2, and W = L^V has rank
+84 − 3r. At 3 the exponents split exactly (e/2 for each X_i, 42 − 3e/2 for W). At 2 the glue groups are elementary:
+B ⊃ X₂ ⊕ X₃ with rank g, and A ⊃ W ⊕ X₁ with rank g'. With Blichfeldt's Hermite bound on X and W, **all 188 passing
+(e, s) pairs stay feasible; no character is excluded.** The slack is large: for rank B = 40, e = 20, s = 38, X needs
+2-exponent ≥ 27 and the bookkeeping allows up to 39. An exclusion would need g ≤ 7, and nothing bounds g below
+rank X. Sharper Hermite constants gain a few bits at rank 20, not 12. Theta constraints on X would need modular forms
+for a non-modular genus, which are not available.

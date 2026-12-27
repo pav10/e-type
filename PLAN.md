@@ -1807,4 +1807,7 @@ reproduces the bundle's quaternion lists; no U3(3) survivor restricts to a chara
 exclusion depends on the rank-36 rule; Hermite input is Blichfeldt (rigorous).
 **PGL2(7): 223 -> 184** (`pgl27_theta.py`): 35 by restriction (30 step B, 5 involution test), 4 by the inner involution
 with x of order 8, x^4 = z (free C8 action on B, 3-exponent = 0 mod 4, order-8 glue bound); outer involution: none.
-Not done: dihedral splitting of B.
+Klein-four splitting of B (B > B^b + uB^b, the three mixed V-eigenlattices isometric under S4; exact 3-adic split,
+elementary 2-adic glue, Blichfeldt on X and W): **nothing excluded**, all 188 passing (e, s) pairs feasible, slack about
+12 bits in the 2-exponent of X (would need the descent glue rank g <= 7, unbounded).  Determinant arguments on the
+involution pieces are exhausted; what remains is construction or theta series for non-modular genera.
