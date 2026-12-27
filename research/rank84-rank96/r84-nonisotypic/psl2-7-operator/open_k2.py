@@ -127,7 +127,11 @@ def qmin_ok(qb):
     if int(pari.matsize(img)[1]) == 0: return True
     Gm = img.mattranspose()*Qp*img
     return int(pari("(G)->#qfminim(G,7,1,2)[3]")(Gm)) == 0
-CASES = {6: (7, 2, 32), 5: (7, 3, 26), 3: (1, 3, 22)}
+CASES = {6: (7, 2, 32), 5: (7, 3, 26), 3: (1, 3, 22),
+         # stage 1 (complete lists).  t = 4: det pi_7(N) = 3^a7/|Gamma| >= gamma_4^-4 = 1/4, so det N1 = 3^(6-a7)|Gamma|
+         # <= 4*3^6 and min N1^4 <= 4*2916 < 11^4.  t = 2: Gamma has exponent <= 8 in the 2-part of N1*/N1 (rank 2), so
+         # |Gamma| <= 64, det N7 <= 64*3^6 and min N7^6 <= (64/3)*46656 < 10^6, i.e. min N7 <= 8 (10 used for margin).
+         4: (1, 4, 10), 2: (7, 6, 10)}
 def glue_and_q(TNlist):
     """T_N list (std N coords) -> per-t list of q-min of glued operators on K (as in operator_search.run)"""
     yR = pari.matsolve(R.mattranspose(), (R*y).mattranspose()).mattranspose()
