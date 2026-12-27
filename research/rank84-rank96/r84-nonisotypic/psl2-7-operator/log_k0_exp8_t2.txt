@@ -1,0 +1,16 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+t = 2, X-side r <= 2, rho <= 2
+class 0: roots 0, |Aut| 78382080
+  |Aut X| = 78382080; ORDER 78382080 involution classes 11 with trace -6: 1; ts orbits [2, 9]
+  8 t=2 data of exponent <= 4 on X
+Traceback (most recent call last):
+  File "/home/user/e-type/research/rank84-rank96/r84-nonisotypic/psl2-7-operator/k0_exp8.py", line 268, in <module>
+    for xi in [int(a) for a in sys.argv[1:] if not a.startswith('--')]: run_class(xi, log, t, rmax, rho)
+                                                                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/e-type/research/rank84-rank96/r84-nonisotypic/psl2-7-operator/k0_exp8.py", line 217, in run_class
+    Fb = forbidden(G, T)
+  File "/home/user/e-type/research/rank84-rank96/r84-nonisotypic/psl2-7-operator/k0_exp8.py", line 107, in forbidden
+    assert len(N1) == 3
+           ^^^^^^^^^^^^
+AssertionError

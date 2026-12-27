@@ -32,7 +32,7 @@ def short_vectors(G):
         if len(V) and np.linalg.matrix_rank(V.astype(float)) == 12: return np.vstack([V, -V])
         b += 2
 
-def x_side_gap(G, gens):
+def x_side_gap(G, gens, rmax=3, trace=-6):
     """GAP: Aut(X)-orbits of totally singular subspaces (dims 1..3) of X/2X, and Aut(X)-classes of involutions of
     trace -6 (t = 3).  gens: row-action integer matrices."""
     gs = '[' + ','.join(str(g.tolist()) for g in gens) + ']'
@@ -45,7 +45,7 @@ hom:=ActionHomomorphism(H,pts,OnRight);; Hp:=Image(hom);;
 sing:=Filtered([1..Length(pts)],i->q(pts[i])=0);;
 setof:=Wb->Set(List(Filtered(Elements(Subspace(V,Wb)),v->not IsZero(v)),v->Position(pts,v)));;
 reps:=[[]];; allreps:=[];;
-for r in [1..3] do
+for r in [1..@RMAX@] do
   new:=[];; newsets:=[];; newstab:=[];;
   for W in reps do
     if W=[] then S:=Hp; Wset:=[]; else Wset:=setof(W); S:=Stabilizer(Hp,Wset,OnSets); fi;
@@ -63,19 +63,20 @@ od;
 PrintTo("@OUT@/ts.txt", allreps, "\\n");
 G:=Group({gs});; vecs:={vecs};; ph:=ActionHomomorphism(G,vecs,OnRight);; P:=Image(ph);;
 cl:=Filtered(ConjugacyClasses(P), c->Order(Representative(c))=2);;
-inv:=Filtered(List(cl, c->PreImagesRepresentative(ph,Representative(c))), m->TraceMat(m)=-6);;
+inv:=Filtered(List(cl, c->PreImagesRepresentative(ph,Representative(c))), m->TraceMat(m)=@TRACE@);;
 PrintTo("@OUT@/inv.txt", inv, "\\n");
 Print("ORDER ", Size(P), " involution classes ", Length(cl), " with trace -6: ", Length(inv), "\\n");
 """
+    script = script.replace('@RMAX@', str(rmax)).replace('@TRACE@', str(trace))
     d, out = gap_run(script)
     rd = lambda f: json.loads(re.sub(r'\s+', '', open(f'{d}/{f}').read()))
     return rd('ts.txt'), rd('inv.txt'), out.strip()
 
-def x_data(G, log):
+def x_data(G, log, t=3, rmax=3):
     """t = 3 data of exponent <= 4 on X (Gram G): list of T (row convention, T G = G T^T)."""
     A = pari.qfauto(M_(G.tolist())); gens = [np.array(L_(g), dtype=np.int64).T for g in A[1]]
     for g in gens: assert (g@G@g.T == G).all()
-    ts, invs, info = x_side_gap(G, gens); log(f'  |Aut X| = {A[0]}; {info}; ts orbits {[len(x) for x in ts]}')
+    ts, invs, info = x_side_gap(G, gens, rmax, 2*t - 12); log(f'  |Aut X| = {A[0]}; {info}; ts orbits {[len(x) for x in ts]}')
     Ts = []
     for s in invs:
         s = np.array(s, dtype=np.int64); assert (s@G@s.T == G).all() and (s@s == I).all()
@@ -91,7 +92,7 @@ def x_data(G, log):
                 sig, inf = kn.involutions_swapping(Kp2)
                 for s2 in sig:
                     T = 2*s2 + 3*I
-                    if int(round((np.trace(T)+12)/8)) == 3: Ts.append((f'exp4 r{r} W{wi} {bits}', T))
+                    if int(round((np.trace(T)+12)/8)) == t: Ts.append((f'exp4 r{r} W{wi} {bits}', T))
     for _, T in Ts: assert (T@G == G@T.T).all() and ((T-7*I)@(T+I) == 0).all()
     return Ts
 
@@ -133,7 +134,7 @@ def complete_basis(N):
 def to_int(v): return int(''.join(str(int(a)) for a in v), 2)
 def from_int(n): return np.array([(n >> (11-i)) & 1 for i in range(12)], dtype=np.int64)
 
-def subspaces(G, Gbar, Fb, log, Cgens=()):
+def subspaces(G, Gbar, Fb, log, Cgens=(), rho=3):
     """totally singular U ⊂ ker(Gbar) of dim 1..3 avoiding the forbidden classes; yields bases (lists of int points)."""
     pts = np.array([from_int(n) for n in range(1, 4096)])
     ok = ((np.einsum('ij,jk,ik->i', pts, G, pts) % 4) == 0) & (((pts@Gbar) % 2) == 0).all(axis=1)
@@ -176,12 +177,13 @@ def subspaces(G, Gbar, Fb, log, Cgens=()):
             s = Pn[i] ^ Pn[j]
             if s < Pn[i] or s not in pos or s < Pn[j] and False: continue
             if not (Pn[j] < s): continue                       # canonical: p1 < p2 < p1^p2
+            if rho < 2: break
             m2 = mask[i] | mask[j]
             if allok(m2):
                 cnt[2] += 1
                 if new([Pn[i], Pn[j]]): yield [Pn[i], Pn[j]]
             Kk = np.nonzero(orth[i] & orth[j] & (Pn > Pn[j]))[0]
-            if not len(Kk): continue
+            if rho < 3 or not len(Kk): continue
             p3 = Pn[Kk]
             c = (p3 < (p3 ^ Pn[i])) & (p3 < (p3 ^ Pn[j])) & (p3 < (p3 ^ s)) & (Pn[j] < p3)
             Kk = Kk[c]
@@ -204,11 +206,11 @@ def classify(T0):
         if pari('(a,b,c,d)->qfisom([a,b],[c,d])')(M_(B0.tolist()), M_(A1.tolist()), M_(B0.tolist()), M_(A.tolist())) != 0:
             return key, j, res
     return key, None, None
-def run_class(xi, log):
+def run_class(xi, log, t=3, rmax=3, rho=3):
     gen = json.load(open(f'{HERE}/data_k0/genus.json'))
     G = np.array(gen[xi]['gram'], dtype=np.int64)
     log(f'class {xi}: roots {gen[xi]["roots"]}, |Aut| {gen[xi]["aut"]}')
-    Ts = x_data(G, log); log(f'  {len(Ts)} t=3 data of exponent <= 4 on X')
+    Ts = x_data(G, log, t, rmax); log(f'  {len(Ts)} t={t} data of exponent <= 4 on X')
     GK0 = M_(B0.tolist()); recs = []
     for name, T in Ts:
         Gbar = ((T + I)//2) % 2                               # 4E mod 2 (row convention)
@@ -219,7 +221,7 @@ def run_class(xi, log):
         Cgens = [np.array(L_(g), dtype=np.int64).T for g in CA[1]]
         for g in Cgens: assert (g@G@g.T == G).all() and (g@T == T@g).all()
         log(f'  datum {name}: |C| = {CA[0]}')
-        for U in subspaces(G, Gbar, Fb, log, Cgens):
+        for U in subspaces(G, Gbar, Fb, log, Cgens, rho):
             Ub = [from_int(n) for n in U]
             ke.B = G
             for bits, Wp in ke.lifts(Ub):
@@ -253,11 +255,14 @@ def run_class(xi, log):
                 recs.append(rec)
                 if rec.get('new_class') or rec.get('survives'): log(f'    K~ ≅ K: {name} U={U} lift={bits} q={q} exp8={rec["exp8"]} verdict={rec.get("primal_le14")},{rec.get("dual_le14")}')
         log(f'  datum {name}: {len(Fb)} forbidden classes, {ncand} candidates ({time.time()-t0:.0f}s)')
-    json.dump(dict(X=xi, n_xdata=len(Ts), records=recs), open(f'{HERE}/data_k0/exp8_X{xi}.json', 'w'))
+    json.dump(dict(X=xi, n_xdata=len(Ts), records=recs), open(f'{HERE}/data_k0/exp8_X{xi}.json' if t == 3 else f'{HERE}/data_k0/exp8_t{t}_X{xi}.json', 'w'))
     c = collections.Counter((r['q'] is not None and r['q'] >= 8, r.get('survives'), bool(r.get('new_class'))) for r in recs)
     log(f'summary class {xi}: {len(recs)} K~ ≅ K; (q>=8, survives, new class): {dict(c)}; classes so far {sum(len(v) for v in CACHE.values())}')
 
 if __name__ == '__main__':
     stage1.watchdog(9000)
     log = lambda s: print(s, flush=True)
-    for xi in [int(a) for a in sys.argv[1:]]: run_class(xi, log)
+    opts = dict(a[2:].split('=') for a in sys.argv[1:] if a.startswith('--'))
+    t = int(opts.get('t', 3)); rmax = int(opts.get('rmax', min(t, 12 - t, 3))); rho = int(opts.get('rho', min(t, 12 - t, 3)))
+    log(f't = {t}, X-side r <= {rmax}, rho <= {rho}')
+    for xi in [int(a) for a in sys.argv[1:] if not a.startswith('--')]: run_class(xi, log, t, rmax, rho)
