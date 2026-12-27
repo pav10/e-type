@@ -130,6 +130,8 @@ def enum_TR(R, yR):
         if abs(round(np.linalg.det(Z.astype(float)))) == 1: basis = F; break
     assert basis is not None, 'no Z[w]-basis found'
     F = basis; fn = [int(f@Gnp@f) for f in F]
+    Z = np.vstack([F, F@ynp]); Zi = np.round(np.linalg.inv(Z.astype(float))).astype(np.int64)
+    assert (Zi@Z == np.eye(m, dtype=np.int64)).all()
     for S in survivors:
         Snp = np.array(L(S), dtype=np.int64); GS = Snp@Gnp@Snp.T
         cand = collections.defaultdict(list)
@@ -141,8 +143,7 @@ def enum_TR(R, yR):
             i = len(chosen)
             if i == k:
                 Ss = np.array(chosen); Tm_rows = np.vstack([Ss, Ss@y2np])   # images of f_i, f_i y
-                Z = np.vstack([F, F@ynp])
-                Tm = np.array(L(M(Z.tolist())**-1 * M(Tm_rows.tolist())), dtype=np.int64)   # x -> x Tm
+                Tm = Zi@Tm_rows                                                 # x -> x Tm (Z unimodular)
                 if (Tm@Gnp == Gnp@Tm.T).all() and (Tm@Tm == 7*np.eye(m, dtype=np.int64)).all() and (ynp@Tm == Tm@y2np).all():
                     sols.append(Tm)
                 return

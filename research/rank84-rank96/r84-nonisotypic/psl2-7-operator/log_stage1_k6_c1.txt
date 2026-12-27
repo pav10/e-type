@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+class 1: |gens| 2
+   dim 1: 19608 subspaces, 6 orbits, sizes [126, 672, 1296, 3402, 5040, 9072]..[3402, 5040, 9072] (0s)
+   dim 2: 6865251 subspaces, 26 orbits, sizes [1680, 2835, 5040, 20160, 27216, 30240, 45360, 68040]..[544320, 816480, 1632960] (27s)

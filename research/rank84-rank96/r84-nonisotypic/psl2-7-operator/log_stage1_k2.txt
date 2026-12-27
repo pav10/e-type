@@ -90,3 +90,6 @@ t=6: 42 T_N (79 seed orbits), 42 with q_N >= 8, 66 glued, 5 C(y)-orbits with q >
 summary t=6: orbits per character {(6, 2, 6, 2, 2): 1, (6, 1, 7, 2, 2): 3, (6, 0, 8, 2, 2): 1}; surviving {}
 t=2: side N7 rank 6, seeds of norm <= 10: 6 orbits, 6 to search
    seed 1/6: 4588 T_N (326s; total 925s)
+   seed 2/6: 11528 T_N (847s; total 1772s)
+   seed 3/6: 4212 T_N (301s; total 2072s)
+   seed 4/6: 7461 T_N (662s; total 2734s)
