@@ -1792,3 +1792,17 @@ A 4-design moment test (minimal and norm-6 shells of K) excludes nothing.
 `u3-3/lattice-tests/remaining.json`; fusion-independent).  U3(3).2: 30 mixed rows -> 26 (rows 21, 24, 28, 30).
 Side result: order-43 traversal round 1 finished (1 223 314 classes, 657 flagged, smallest shell 11 pairs, no
 survivor); round 2 finished with no new classes (still 1 223 314, 657 flagged); round 3 started.
+
+### 8.53 PSL2(7): involution theta test with an order-4 element; 78 -> 53 (27 Dec 2026)
+
+`research/rank84-rank96/r84-nonisotypic/psl2-7-involution/` (README there).  The U3(3) bundle's involution test,
+adapted: A, B = eigenlattices of z; det B = 2^s 3^e with e read off the mod-3 radical choices of the PSL2(7) screen,
+det A = 2^s 3^(42-e), both must pass the level-12 theta test with the same s (previously only the ranks were used).
+u in C(z) = D8 of order 4 with u^2 = z acts freely on B: theta coefficients divisible by 4, vanishing half-coset shells
+below norm 8, e even; and B* free over Z_2[i] gives s <= min(m,u+) + min(m,u-), m = rank B / 2.
+**Result:** PSL2(7) 78 -> 53 (22 by exponent matching alone, 3 more by the order-4 action).  The order-4 bound applied
+to U3(3) directly (class of size 378) removes remaining rows 0 and 2: **U3(3) 16 -> 14**; U3(3).2 mixed rows 22, 25, 29,
+31, 32 lie over row 2: **U3(3).2 26 -> 21 mixed rows** (+5 isotypic).  Checks: the copied routine with order 8
+reproduces the bundle's quaternion lists; no U3(3) survivor restricts to a character the control run excludes; no
+exclusion depends on the rank-36 rule; Hermite input is Blichfeldt (rigorous).  Not done: PGL2(7), dihedral splitting
+of B.
