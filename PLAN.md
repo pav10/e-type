@@ -1829,3 +1829,8 @@ a datum (y, T) fixes the whole character (a = (t + 5k - v_7(det Lambda_P))/2); a
 Lambda_P/3); for t = 0 or d = 0 with a in {0, k} the Aut(K)-involution pairs (both orders of T) are complete.  If
 these hold: (0,6,0,0,6), (0,0,6,0,6), (0,5,0,2,5), (2,5,2,0,5) excluded (53 -> 49).  Then: complete datum lists per
 character, principal-block kills, 2-adic completion of L_17, Q-side genera (W, H), assembly.
+**Stage 0 done** (`psl2-7-build/invariants.py`, 252 data = 63 Aut pairs x {y, y^-1} x {two orders of T}): rank, v_7 =
+t+5k-2a (a read off T(R)), v_3 = 6+6j, {2,3,7}-smooth determinants all confirmed; dual test proved and applied; completeness
+for a in {0,k}, t = 0 or d = 0 re-derived.  **Excluded: (0,6,0,0,6), (0,0,6,0,6), (0,5,0,2,5), (2,5,2,0,5): PSL2(7)
+53 -> 49; PGL2(7) 184 -> 171**; U3(3), U3(3).2 unchanged.  Complete datum lists with survivors: (0,2,0,8,2), (0,0,2,8,2)
+(datum 50), (0,4,0,4,4), (0,0,4,4,4) (data 29, 53).

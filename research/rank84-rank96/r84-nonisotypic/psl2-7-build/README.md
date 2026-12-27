@@ -41,6 +41,40 @@ So 9 data in 8 triples give principal-block lattices with minimum ≥ 16. These 
 lattices for the PSL₂(7) characters. A killed datum does not exclude its triple, because the data here are only
 samples.
 
+## Stage 0 of the stage 3/4 plan: invariants, dual test, four exclusions (`invariants.py`)
+
+This implements B0 of `PLAN_stage34.md`, verified independently here.
+* **Inputs.** All 63 Aut(K)-involution pairs, with y and y⁻¹ and both orders T₁ = c(3+y) + 1 + y + y² and
+  T₂ = (3+y)c + 1 + y + y²: 252 data in total (`result_invariants.json`, `log_invariants.txt`).
+* **Invariants.** On every datum: rank Λ_P = t + 7d + 8k; det Λ_P involves only the primes 2, 3, 7. With a read off
+  directly from T(R) = (3+y^(±1))R, the formula v₇(det Λ_P) = t + 5k − 2a holds in all 252 cases, and
+  v₃(det Λ_P) = 6 + 6j with j an integer. **So a datum fixes the character (t, a, t+k−a, d, k), not only the triple.**
+  T₁ gives a = 0 and T₂ gives a = k, so the samples in the table above only ever covered a = 0.
+* **Dual test.** The lattice √3(Λ_P* ∩ ⅓Λ_P) lies in √3 L*, so it needs minimum ≥ 16. Proof: let x lie in that
+  lattice and l ∈ L, with V_P-component l_P ∈ π_P(L). Then (x, l) = (x, l_P).
+  - At 3, Λ_P ⊗ ℤ₃ = e_P L₃ = π_P(L) ⊗ ℤ₃. This holds because ℤ₃Sε = Ind_P^S ℤ₃ = P(1) + P(7) generates the
+    principal 3-block, so I·L₃ = e_P L₃. Hence (x, l_P) ∈ ℤ₃.
+  - Away from 3, x ∈ ⅓Λ_P and l_P ∈ L_P^#, so (x, l_P) ∈ ⅓ℤ, which is integral there.
+  - Hence x ∈ L*.
+* **Completeness for a ∈ {0, k} with t = 0 or d = 0** (A7, re-derived here).
+  - If T(R) = (3+y)R, then c = (3+y)⁻¹T is an isometric involution of R with cy = y⁻¹c. Indeed c² = 7/((3+y)(3+y⁻¹))
+    = 1, and (cx, cx) = (x, T²x)/7.
+  - The pair (−1 on N, c) preserves the glue K/(N+R) when t = 0, and (+1, c) does when d = 0: the image of the glue
+    map is y-fixed, and T ≡ (T_N, yc) mod 3. So c ∈ Aut(K).
+  - `aut_pairs.g` lists every class of y and every N(⟨y⟩)-class of involutions inverting y. Conjugating by an element
+    that inverts y turns (y, c) into (y⁻¹, c), and both orientations are run. So the list is complete for these
+    characters.
+* **Result.**
+  - (0,6,0,0,6) and (0,0,6,0,6): all 18 data of each have a vector of norm ≤ 14 in Λ_P or on the dual side.
+    **Excluded.**
+  - (0,5,0,2,5) and (2,5,2,0,5): no involution of Aut(K) inverting the k = 5 element of order 3 acts as ∓1 on N.
+    **Excluded.**
+  - **PSL₂(7): 53 → 49.** PGL₂(7): 184 → 171 (13 restrict to these four). U₃(3) and U₃(3).2 are unchanged.
+* **Survivors** (exact: no vector of norm ≤ 14 on either side). Complete lists: (0,2,0,8,2) and (0,0,2,8,2) from
+  datum 50; (0,4,0,4,4) and (0,0,4,4,4) from data 29 and 53. Samples only: (2,0,2,10,0) from 7, (4,0,4,8,0) from 9,
+  (2,0,4,6,2) and (2,2,2,6,2) from 48, (4,0,6,4,2) from 49, (2,0,6,2,4) from 25 and 52. Data 5, 12 and 22 from the
+  table above fail the dual test.
+
 ## Next
 
 1. Data for the other 9 surviving triples: (3,9,0), (1,7,2), (3,5,2), (5,3,2), (2,4,3), (1,3,4), (3,1,4), (0,2,5),
@@ -54,4 +88,5 @@ samples.
 ```bash
 python3 run_aut.py     # result_aut.json (about 2 min)
 python3 deep.py 22     # one datum; result in deep_22.json (gathered into result_deep.json)
+python3 invariants.py  # stage 0: result_invariants.json, log_invariants.txt (about 15 min)
 ```
