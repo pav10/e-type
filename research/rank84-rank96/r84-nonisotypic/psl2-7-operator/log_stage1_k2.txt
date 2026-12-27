@@ -2,3 +2,7 @@ N: 108 vectors of norm 4, 449388 of norm 64; |C(y)| generators 3
 PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
 |C(y)| = 23328 (1s)
 t=2: side N7 rank 6, seeds of norm <= 10: 6 orbits, 1 to search
+N: 108 vectors of norm 4, 449388 of norm 64; |C(y)| generators 3
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+|C(y)| = 23328 (1s)
+t=2: side N7 rank 6, seeds of norm <= 10: 6 orbits, 1 to search

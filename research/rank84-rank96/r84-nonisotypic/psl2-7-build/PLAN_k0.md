@@ -109,6 +109,20 @@ subspaces per datum before reduction. Each K candidate is a cheap root test plus
   merged by `qfisom([B, (T+1)B], ...)` before the verdict, so each Aut(K)-class is judged once.
 * Class 0 (X ≅ K) has 56 t = 3 X-data, at about 2 min each.
 
+**Scope of the exponent-8 runs** (decided 27 Dec):
+
+* ρ = rank 4Γ, the number of Z/8 factors of Γ. That is because K/ker F̄ ≅ Γ/Γ[4].
+* t = 3 and t = 2: ρ ≤ min(t, d) ≤ 3, and the X-side r ≤ min(t, d). These runs are **complete**.
+* t = 4 and t = 6: rank and Hermite only give ρ ≤ 4:
+  - t = 6: det N₁ ≤ 729·γ₆⁶ = 15 552, so |Γ| ≤ 2¹³;
+  - t = 4: det N₁ ≤ 729·γ₈⁸ = 186 624.
+
+  The runs use ρ ≤ 3 and X-side r ≤ 3 and are **partial**. Every survivor they find is genuine. What is missing is
+  ρ = 4, and X-side r = 4 (t = 4) or r = 4–6 (t = 6) on the 9 classes X ≇ K. Neither t is an exclusion target at
+  stage 2, so this matters only if a later stage needs complete lists.
+* Logs: `log_k0_exp8.txt` (t = 3), `log_k0_exp8_t2.txt`, `log_k0_exp8_t4.txt`, `log_k0_exp8_t6.txt`. Each finished
+  genus class writes `data_k0/exp8[_t<t>]_X<i>.json`, and reruns skip classes that are done.
+
 ## 5. Consequence for the exclusion programme
 
 t = 2, 4 and 6 all have stage-2 survivors, so only t = 3 can be excluded at stage 2. Exponents 2 and 4 are now

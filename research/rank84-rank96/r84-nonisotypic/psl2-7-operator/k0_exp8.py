@@ -65,7 +65,7 @@ G:=Group({gs});; vecs:={vecs};; ph:=ActionHomomorphism(G,vecs,OnRight);; P:=Imag
 cl:=Filtered(ConjugacyClasses(P), c->Order(Representative(c))=2);;
 inv:=Filtered(List(cl, c->PreImagesRepresentative(ph,Representative(c))), m->TraceMat(m)=@TRACE@);;
 PrintTo("@OUT@/inv.txt", inv, "\\n");
-Print("ORDER ", Size(P), " involution classes ", Length(cl), " with trace -6: ", Length(inv), "\\n");
+Print("ORDER ", Size(P), " involution classes ", Length(cl), " with trace @TRACE@: ", Length(inv), "\\n");
 """
     script = script.replace('@RMAX@', str(rmax)).replace('@TRACE@', str(trace))
     d, out = gap_run(script)
@@ -207,6 +207,8 @@ def classify(T0):
             return key, j, res
     return key, None, None
 def run_class(xi, log, t=3, rmax=3, rho=3):
+    outf = f'{HERE}/data_k0/exp8_X{xi}.json' if t == 3 else f'{HERE}/data_k0/exp8_t{t}_X{xi}.json'
+    if os.path.exists(outf): log(f'class {xi}: {outf} exists, skipped'); return
     gen = json.load(open(f'{HERE}/data_k0/genus.json'))
     G = np.array(gen[xi]['gram'], dtype=np.int64)
     log(f'class {xi}: roots {gen[xi]["roots"]}, |Aut| {gen[xi]["aut"]}')

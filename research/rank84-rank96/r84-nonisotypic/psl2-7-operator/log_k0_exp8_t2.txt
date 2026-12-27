@@ -138,3 +138,325 @@ class 0: roots 0, |Aut| 78382080
 summary class 0: 431 K~ ≅ K; (q>=8, survives, new class): {(False, None, False): 66, (True, False, True): 3, (True, True, True): 5, (True, True, False): 99, (True, False, False): 258}; classes so far 8
 class 1: roots 12, |Aut| 2949120
   |Aut X| = 2949120; ORDER 2949120 involution classes 129 with trace -6: 5; ts orbits [10, 60]
+  76 t=2 data of exponent <= 4 on X
+  datum exp2: |C| = 196608
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(677)] lift=(1,) q=14 exp8=True verdict=0,0
+    subspaces passing pruning by dim: {2: 78816, 1: 64}; C-orbits {2: 34, 1: 1}
+  datum exp2: 6 forbidden classes, 69 candidates (13s)
+  datum exp2: |C| = 491520
+    K~ ≅ K: exp2 U=[np.int64(9), np.int64(166)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(163)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(192)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(272)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(272)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(528)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(528)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 78816, 1: 64}; C-orbits {2: 21, 1: 1}
+  datum exp2: 6 forbidden classes, 43 candidates (12s)
+  datum exp2: |C| = 98304
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(190)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(2), np.int64(173)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(163)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(192)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(677)] lift=(1,) q=12 exp8=True verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(172), np.int64(1027)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(272)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(272)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(528)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(528)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(768)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(768)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(864)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(864)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 78816, 1: 64}; C-orbits {2: 44, 1: 1}
+  datum exp2: 6 forbidden classes, 89 candidates (13s)
+  datum exp2: |C| = 196608
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(677)] lift=(1,) q=8 exp8=True verdict=0,0
+    subspaces passing pruning by dim: {2: 78816, 1: 64}; C-orbits {2: 34, 1: 1}
+  datum exp2: 6 forbidden classes, 69 candidates (12s)
+  datum exp2: |C| = 49152
+    K~ ≅ K: exp2 U=[np.int64(1), np.int64(430)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(9), np.int64(166)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(172)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(192)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(31), np.int64(2223)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(45), np.int64(1159)] lift=(1,) q=8 exp8=True verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175)] lift=() q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(768)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(768)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(1904)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp2 U=[np.int64(175), np.int64(1904)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 78816, 1: 64}; C-orbits {2: 77, 1: 2}
+  datum exp2: 6 forbidden classes, 156 candidates (11s)
+  datum exp4 r1 W0 (): |C| = 3072
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(1), np.int64(190)] lift=(1,) q=12 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(8), np.int64(183)] lift=(1,) q=12 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(190), np.int64(273)] lift=(0,) q=8 exp8=True verdict=LLL,LLL
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(190), np.int64(865)] lift=(0,) q=8 exp8=True verdict=LLL,LLL
+    subspaces passing pruning by dim: {2: 19952, 1: 32}; C-orbits {2: 94, 1: 1}
+  datum exp4 r1 W0 (): 6 forbidden classes, 189 candidates (10s)
+  datum exp4 r1 W0 (): |C| = 15360
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(1), np.int64(190)] lift=(1,) q=14 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(9), np.int64(182)] lift=(1,) q=14 exp8=True verdict=0,LLL
+    K~ ≅ K: exp4 r1 W0 () U=[np.int64(190), np.int64(273)] lift=(0,) q=8 exp8=True verdict=LLL,LLL
+    subspaces passing pruning by dim: {2: 19952, 1: 32}; C-orbits {2: 37, 1: 1}
+  datum exp4 r1 W0 (): 6 forbidden classes, 75 candidates (8s)
+  datum exp4 r1 W2 (): |C| = 6144
+    subspaces passing pruning by dim: {2: 20848, 1: 32}; C-orbits {2: 72, 1: 1}
+  datum exp4 r1 W2 (): 6 forbidden classes, 145 candidates (5s)
+  datum exp4 r1 W2 (): |C| = 6144
+    subspaces passing pruning by dim: {2: 20848, 1: 32}; C-orbits {2: 72, 1: 1}
+  datum exp4 r1 W2 (): 6 forbidden classes, 145 candidates (6s)
+  datum exp4 r1 W2 (): |C| = 6144
+    K~ ≅ K: exp4 r1 W2 () U=[np.int64(2), np.int64(173)] lift=(1,) q=8 exp8=True verdict=LLL,0
+    K~ ≅ K: exp4 r1 W2 () U=[np.int64(68), np.int64(191)] lift=(1,) q=8 exp8=True verdict=LLL,LLL
+    subspaces passing pruning by dim: {2: 20848, 1: 32}; C-orbits {2: 72, 1: 1}
+  datum exp4 r1 W2 (): 6 forbidden classes, 145 candidates (7s)
+  datum exp4 r1 W2 (): |C| = 6144
+    K~ ≅ K: exp4 r1 W2 () U=[np.int64(1), np.int64(190)] lift=(1,) q=8 exp8=True verdict=LLL,0
+    K~ ≅ K: exp4 r1 W2 () U=[np.int64(68), np.int64(191)] lift=(1,) q=8 exp8=True verdict=LLL,LLL
+    subspaces passing pruning by dim: {2: 20848, 1: 32}; C-orbits {2: 72, 1: 1}
+  datum exp4 r1 W2 (): 6 forbidden classes, 145 candidates (7s)
+  datum exp4 r1 W5 (): |C| = 3072
+    subspaces passing pruning by dim: {2: 21872, 1: 32}; C-orbits {2: 58, 1: 1}
+  datum exp4 r1 W5 (): 6 forbidden classes, 117 candidates (3s)
+  datum exp4 r1 W5 (): |C| = 15360
+    subspaces passing pruning by dim: {2: 21872, 1: 32}; C-orbits {2: 25, 1: 1}
+  datum exp4 r1 W5 (): 6 forbidden classes, 51 candidates (3s)
+  datum exp4 r1 W8 (): |C| = 49152
+    subspaces passing pruning by dim: {2: 12288}; C-orbits {2: 9}
+  datum exp4 r1 W8 (): 10 forbidden classes, 18 candidates (2s)
+  datum exp4 r1 W8 (): |C| = 49152
+    subspaces passing pruning by dim: {2: 29152, 1: 64}; C-orbits {2: 30, 1: 1}
+  datum exp4 r1 W8 (): 6 forbidden classes, 61 candidates (4s)
+  datum exp4 r1 W8 (): |C| = 24576
+    subspaces passing pruning by dim: {2: 29152, 1: 64}; C-orbits {2: 45, 1: 1}
+  datum exp4 r1 W8 (): 6 forbidden classes, 91 candidates (5s)
+  datum exp4 r1 W8 (): |C| = 24576
+    subspaces passing pruning by dim: {2: 29152, 1: 64}; C-orbits {2: 45, 1: 1}
+  datum exp4 r1 W8 (): 6 forbidden classes, 91 candidates (5s)
+  datum exp4 r1 W8 (): |C| = 24576
+    subspaces passing pruning by dim: {2: 29152, 1: 64}; C-orbits {2: 52, 1: 1}
+  datum exp4 r1 W8 (): 6 forbidden classes, 105 candidates (5s)
+  datum exp4 r1 W8 (): |C| = 24576
+    subspaces passing pruning by dim: {2: 29152, 1: 64}; C-orbits {2: 52, 1: 1}
+  datum exp4 r1 W8 (): 6 forbidden classes, 105 candidates (5s)
+  datum exp4 r2 W0 (0,): |C| = 512
+    subspaces passing pruning by dim: {2: 5368, 1: 16}; C-orbits {2: 100, 1: 1}
+  datum exp4 r2 W0 (0,): 6 forbidden classes, 201 candidates (2s)
+  datum exp4 r2 W1 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W1 (0,) U=[np.int64(1), np.int64(190)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 3264}; C-orbits {2: 63}
+  datum exp4 r2 W1 (0,): 10 forbidden classes, 126 candidates (1s)
+  datum exp4 r2 W1 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W1 (1,) U=[np.int64(8), np.int64(183)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 3264}; C-orbits {2: 63}
+  datum exp4 r2 W1 (1,): 10 forbidden classes, 126 candidates (1s)
+  datum exp4 r2 W4 (1,): |C| = 192
+    K~ ≅ K: exp4 r2 W4 (1,) U=[np.int64(62), np.int64(401)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W4 (1,) U=[np.int64(62), np.int64(413)] lift=(0,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5656, 1: 16}; C-orbits {2: 156, 1: 2}
+  datum exp4 r2 W4 (1,): 6 forbidden classes, 314 candidates (3s)
+  datum exp4 r2 W5 (0,): |C| = 384
+    subspaces passing pruning by dim: {2: 5464, 1: 16}; C-orbits {2: 126, 1: 1}
+  datum exp4 r2 W5 (0,): 6 forbidden classes, 253 candidates (2s)
+  datum exp4 r2 W5 (0,): |C| = 384
+    subspaces passing pruning by dim: {2: 5464, 1: 16}; C-orbits {2: 126, 1: 1}
+  datum exp4 r2 W5 (0,): 6 forbidden classes, 253 candidates (2s)
+  datum exp4 r2 W6 (0,): |C| = 480
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(1), np.int64(190)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(18), np.int64(173)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(111), np.int64(191)] lift=(0,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(191)] lift=() q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(191), np.int64(272)] lift=(1,) q=24 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W6 (0,) U=[np.int64(191), np.int64(625)] lift=(0,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5656, 1: 16}; C-orbits {2: 99, 1: 3}
+  datum exp4 r2 W6 (0,): 6 forbidden classes, 201 candidates (3s)
+  datum exp4 r2 W7 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (0,) U=[np.int64(273), np.int64(1198)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5496, 1: 16}; C-orbits {2: 92, 1: 1}
+  datum exp4 r2 W7 (0,): 10 forbidden classes, 185 candidates (2s)
+  datum exp4 r2 W7 (0,): |C| = 1536
+    subspaces passing pruning by dim: {2: 7536, 1: 32}; C-orbits {2: 75, 1: 1}
+  datum exp4 r2 W7 (0,): 8 forbidden classes, 151 candidates (3s)
+  datum exp4 r2 W7 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W7 (1,) U=[np.int64(1), np.int64(1198)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5496, 1: 16}; C-orbits {2: 92, 1: 1}
+  datum exp4 r2 W7 (1,): 10 forbidden classes, 185 candidates (2s)
+  datum exp4 r2 W7 (1,): |C| = 1536
+    subspaces passing pruning by dim: {2: 7536, 1: 32}; C-orbits {2: 75, 1: 1}
+  datum exp4 r2 W7 (1,): 8 forbidden classes, 151 candidates (2s)
+  datum exp4 r2 W8 (1,): |C| = 6144
+    subspaces passing pruning by dim: {2: 6384, 1: 32}; C-orbits {2: 29, 1: 1}
+  datum exp4 r2 W8 (1,): 6 forbidden classes, 59 candidates (2s)
+  datum exp4 r2 W8 (1,): |C| = 6144
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(1), np.int64(190)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(8), np.int64(183)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(9), np.int64(182)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(31), np.int64(207)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(31), np.int64(710)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(183), np.int64(280)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(190), np.int64(273)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(190), np.int64(2065)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(191)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(191), np.int64(272)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(191), np.int64(272)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(191), np.int64(2064)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W8 (1,) U=[np.int64(191), np.int64(2064)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 6384, 1: 32}; C-orbits {2: 29, 1: 1}
+  datum exp4 r2 W8 (1,): 9 forbidden classes, 59 candidates (2s)
+  datum exp4 r2 W11 (0,): |C| = 256
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(45), np.int64(139)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(45), np.int64(714)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(128), np.int64(559)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(128), np.int64(3135)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(139), np.int64(2087)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(139), np.int64(3108)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(163), np.int64(796)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(163), np.int64(1342)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(173), np.int64(514)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(173), np.int64(866)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(272), np.int64(687)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(272), np.int64(687)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(277), np.int64(682)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(682), np.int64(1517)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(682), np.int64(2359)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(682), np.int64(3535)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(1243)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(1272)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(1277)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(1483)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(1517)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(2049)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(2321)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(2359)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(3535)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W11 (0,) U=[np.int64(687), np.int64(3535)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5528, 1: 16}; C-orbits {2: 127, 1: 1}
+  datum exp4 r2 W11 (0,): 6 forbidden classes, 255 candidates (2s)
+  datum exp4 r2 W12 (1,): |C| = 512
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(1), np.int64(702)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(1), np.int64(942)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(31), np.int64(163)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(31), np.int64(677)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(71), np.int64(139)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(71), np.int64(920)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(71), np.int64(925)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(139), np.int64(1092)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(139), np.int64(2103)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(139), np.int64(3124)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(144), np.int64(559)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(144), np.int64(831)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(272), np.int64(703)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(272), np.int64(703)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(273), np.int64(702)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(273), np.int64(703)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(277), np.int64(698)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(277), np.int64(703)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(343), np.int64(698)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(343), np.int64(703)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(1498)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(1503)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(3258)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(3263)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(3498)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(653), np.int64(3503)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(703)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(703), np.int64(2343)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(703), np.int64(2405)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(703), np.int64(3551)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(703), np.int64(3551)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(920), np.int64(1231)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(920), np.int64(2103)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(920), np.int64(3263)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(925), np.int64(1231)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(925), np.int64(2103)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(925), np.int64(3263)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(943)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(943), np.int64(3279)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W12 (1,) U=[np.int64(943), np.int64(3279)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5624, 1: 16}; C-orbits {2: 119, 1: 2}
+  datum exp4 r2 W12 (1,): 6 forbidden classes, 240 candidates (3s)
+  datum exp4 r2 W18 (1,): |C| = 2048
+    subspaces passing pruning by dim: {2: 7920, 1: 32}; C-orbits {2: 80, 1: 1}
+  datum exp4 r2 W18 (1,): 6 forbidden classes, 161 candidates (3s)
+  datum exp4 r2 W18 (1,): |C| = 2048
+    subspaces passing pruning by dim: {2: 7920, 1: 32}; C-orbits {2: 80, 1: 1}
+  datum exp4 r2 W18 (1,): 6 forbidden classes, 161 candidates (3s)
+  datum exp4 r2 W18 (1,): |C| = 2048
+    subspaces passing pruning by dim: {2: 7920, 1: 32}; C-orbits {2: 93, 1: 1}
+  datum exp4 r2 W18 (1,): 6 forbidden classes, 187 candidates (3s)
+  datum exp4 r2 W18 (1,): |C| = 2048
+    subspaces passing pruning by dim: {2: 7920, 1: 32}; C-orbits {2: 93, 1: 1}
+  datum exp4 r2 W18 (1,): 6 forbidden classes, 187 candidates (3s)
+  datum exp4 r2 W20 (1,): |C| = 512
+    subspaces passing pruning by dim: {2: 6328, 1: 16}; C-orbits {2: 66, 1: 1}
+  datum exp4 r2 W20 (1,): 6 forbidden classes, 133 candidates (2s)
+  datum exp4 r2 W28 (0,): |C| = 1024
+    subspaces passing pruning by dim: {2: 5624, 1: 16}; C-orbits {2: 101, 1: 2}
+  datum exp4 r2 W28 (0,): 6 forbidden classes, 204 candidates (3s)
+  datum exp4 r2 W28 (0,): |C| = 1024
+    subspaces passing pruning by dim: {2: 5624, 1: 16}; C-orbits {2: 101, 1: 2}
+  datum exp4 r2 W28 (0,): 6 forbidden classes, 204 candidates (3s)
+  datum exp4 r2 W28 (0,): |C| = 512
+    K~ ≅ K: exp4 r2 W28 (0,) U=[np.int64(77), np.int64(675)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 5624, 1: 16}; C-orbits {2: 159, 1: 2}
+  datum exp4 r2 W28 (0,): 6 forbidden classes, 320 candidates (4s)
+  datum exp4 r2 W29 (1,): |C| = 384
+    subspaces passing pruning by dim: {2: 5944, 1: 16}; C-orbits {2: 100, 1: 1}
+  datum exp4 r2 W29 (1,): 6 forbidden classes, 201 candidates (2s)
+  datum exp4 r2 W29 (1,): |C| = 384
+    subspaces passing pruning by dim: {2: 5944, 1: 16}; C-orbits {2: 100, 1: 1}
+  datum exp4 r2 W29 (1,): 6 forbidden classes, 201 candidates (2s)
+  datum exp4 r2 W32 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W32 (0,) U=[np.int64(1), np.int64(190)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 6328, 1: 16}; C-orbits {2: 61, 1: 1}
+  datum exp4 r2 W32 (0,): 6 forbidden classes, 123 candidates (1s)
+  datum exp4 r2 W32 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W32 (1,) U=[np.int64(8), np.int64(183)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 6328, 1: 16}; C-orbits {2: 61, 1: 1}
+  datum exp4 r2 W32 (1,): 6 forbidden classes, 123 candidates (1s)
+  datum exp4 r2 W33 (1,): |C| = 49152
+    subspaces passing pruning by dim: {2: 6768, 1: 32}; C-orbits {2: 18, 1: 1}
+  datum exp4 r2 W33 (1,): 12 forbidden classes, 37 candidates (1s)
+  datum exp4 r2 W33 (1,): |C| = 24576
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(1), np.int64(190)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(8), np.int64(183)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(9), np.int64(166)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(68), np.int64(191)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(77), np.int64(182)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(166), np.int64(2169)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(175)] lift=() q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(175), np.int64(272)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(175), np.int64(272)] lift=(1,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(175), np.int64(2560)] lift=(0,) q=16 exp8=False verdict=0,0
+    K~ ≅ K: exp4 r2 W33 (1,) U=[np.int64(175), np.int64(2560)] lift=(1,) q=16 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 6768, 1: 32}; C-orbits {2: 20, 1: 1}
+  datum exp4 r2 W33 (1,): 9 forbidden classes, 41 candidates (2s)
+  datum exp4 r2 W33 (1,): |C| = 49152
+    subspaces passing pruning by dim: {2: 6768, 1: 32}; C-orbits {2: 18, 1: 1}
+  datum exp4 r2 W33 (1,): 6 forbidden classes, 37 candidates (1s)
+  datum exp4 r2 W33 (1,): |C| = 24576
+    subspaces passing pruning by dim: {2: 6768, 1: 32}; C-orbits {2: 25, 1: 1}
+  datum exp4 r2 W33 (1,): 6 forbidden classes, 51 candidates (2s)
+  datum exp4 r2 W34 (0,): |C| = 768
+    K~ ≅ K: exp4 r2 W34 (0,) U=[np.int64(175), np.int64(789)] lift=(0,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 3680}; C-orbits {2: 47}
+  datum exp4 r2 W34 (0,): 10 forbidden classes, 94 candidates (1s)
+  datum exp4 r2 W34 (1,): |C| = 768
+    K~ ≅ K: exp4 r2 W34 (1,) U=[np.int64(175), np.int64(796)] lift=(1,) q=24 exp8=False verdict=0,0
+    subspaces passing pruning by dim: {2: 3680}; C-orbits {2: 47}
+  datum exp4 r2 W34 (1,): 10 forbidden classes, 94 candidates (1s)
+  datum exp4 r2 W35 (1,): |C| = 49152
+    subspaces passing pruning by dim: {2: 6640, 1: 32}; C-orbits {2: 19, 1: 1}
+  datum exp4 r2 W35 (1,): 12 forbidden classes, 39 candidates (2s)
+  datum exp4 r2 W35 (1,): |C| = 24576
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 4000002048
+t = 2, X-side r <= 2, rho <= 2
+class 0: /home/user/e-type/research/rank84-rank96/r84-nonisotypic/psl2-7-operator/data_k0/exp8_t2_X0.json exists, skipped
+class 1: roots 12, |Aut| 2949120
+  |Aut X| = 2949120; ORDER 2949120 involution classes 129 with trace -8: 5; ts orbits [10, 60]
