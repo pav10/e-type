@@ -56,6 +56,18 @@ class Setup:
         assert len(mats) == 168
         self.act = [mats[s] for s in ALL]
         self.y = self.act[ALL.index(lp.Yg)]
+        # centraliser C(Y,T) in Aut(K): acts blockwise on the generators, commutes with S
+        B0 = np.array(json.load(open(f'{HERE}/gram.json')), dtype=np.int64)
+        A = (T.T + np.eye(12, dtype=np.int64))@B0                  # T given in column convention
+        Cq = pari('(a,b)->qfauto([a,b])')(M_(B0.tolist()), M_(A.tolist()))
+        self.Corder = int(Cq[0]); self.Cgens = []
+        for g in Cq[1]:
+            gm = np.array([[int(g[i, j]) for j in range(12)] for i in range(12)], dtype=np.int64)   # column action
+            if not ((gm@Y == Y@gm).all() and (gm@T == T@gm).all()): continue
+            Gd = np.kron(np.eye(24, dtype=np.int64), gm)
+            X = Bi*(img.mattranspose()*(Mp*(M_(Gd.tolist())*img)))
+            assert pari.denominator(X) == 1 and X.mattranspose()*self.B*X == self.B
+            self.Cgens.append(X)
 
 def f2_rref(A):
     """rows of A (numpy uint8) -> (rref rows, pivots)"""
@@ -162,8 +174,18 @@ def key(Xb):
     den = pari.denominator(Xb); H = pari.mathnf(Xb*den)
     return (int(den), str(H))
 
+def orbit_keys(st, Xb):
+    k0 = key(Xb); out = {k0}; fr = [Xb]
+    while fr:
+        nf = []
+        for X in fr:
+            for g in st.Cgens:
+                Z = g*X; k = key(Z)
+                if k not in out: out.add(k); nf.append(Z)
+        fr = nf
+    return out
 def search(st, bound, log, maxnodes=10**6, dump=None):
-    root = Node(st, pari.matid(st.n)); seen = {key(root.Xb)}; stack = [root]
+    root = Node(st, pari.matid(st.n)); seen = orbit_keys(st, root.Xb); stack = [root]
     found = []; stats = collections.Counter(); t0 = time.time()
     while stack and stats['nodes'] < maxnodes:
         nd = stack.pop(); stats['nodes'] += 1
@@ -172,7 +194,7 @@ def search(st, bound, log, maxnodes=10**6, dump=None):
         for w in cands:
             _, Xb = nd.child(w); k = key(Xb)
             if k in seen: stats['dup'] += 1; continue
-            seen.add(k)
+            seen |= orbit_keys(st, Xb)
             ch = Node(st, Xb)
             if ch.G != ch.G.mattranspose() or any(int(ch.G[i, i]) % 2 for i in range(st.n)): stats['odd'] += 1; continue
             if min_le14(ch.G): stats['short'] += 1; continue
@@ -192,6 +214,7 @@ if __name__ == '__main__':
         st = Setup(np.eye(12, dtype=np.int64), T.T.copy())
         root = Node(st, pari.matid(st.n))
         bound = 12*t                        # k = 0: a = 0, b = t
+        log(f'|C(T)| = {st.Corder}, {len(st.Cgens)} generators')
         log(f'datum {a}: t = {t}, q = {c["q"]}, rank {st.n}, log2|D(Lambda_P)| = {root.log2D}, bound {bound}')
         os.makedirs(f'{HERE}/data_stage3', exist_ok=True)
         def dump(found, stats, complete, a=a, c=c):

@@ -1,3 +1,10 @@
 PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+|C(T)| = 288, 3 generators
 datum 5: t = 6, q = 8, rank 48, log2|D(Lambda_P)| = 60, bound 72
   CANDIDATE: log2|D| = 60, ords Counter({1: 24, 3: 12})
+  nodes 1, depth-stack 2, log2|D| 60, {'nodes': 1, 'cands': 126, 'short': 6, 'dup': 118, 'kept': 2} (11s)
+  CANDIDATE: log2|D| = 54, ords Counter({1: 18, 3: 12})
+  CANDIDATE: log2|D| = 48, ords Counter({3: 12, 1: 12})
+  CANDIDATE: log2|D| = 54, ords Counter({1: 18, 3: 12})
+  CANDIDATE: log2|D| = 48, ords Counter({3: 12, 1: 12})
+  done: {'nodes': 5, 'cands': 310, 'short': 53, 'dup': 253, 'kept': 4}, candidates 5 (64s)
