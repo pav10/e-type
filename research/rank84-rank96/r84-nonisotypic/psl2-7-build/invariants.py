@@ -58,25 +58,26 @@ def lag_a(Y, T, k):
     if same_span(TR, (3*I+np.linalg.matrix_power(Y, 2))@R): return 0
     return None
 
-res = []
-for idx, pp in enumerate(P):
-    t, k = pp['t'], pp['k']; d = 12-t-2*k
-    Yc = np.array(pp['y'], dtype=np.int64).T; Cc = np.array(pp['c'], dtype=np.int64).T
-    for orient in (1, -1):
-        Y = Yc if orient == 1 else Yc@Yc
-        for order in (1, 2):
-            T = Cc@(3*I+Y) + I + Y + Y@Y if order == 1 else (3*I+Y)@Cc + I + Y + Y@Y
-            if not (G@T == (G@T).T).all() or not (Y@T@Y == T).all(): continue
-            M = gram_lambda(Y, T)
-            B = lattice(M); n = int(pari.matsize(B)[0]); det = pari.matdet(B)
-            v7, rest = v(det, 7); v3, rest = v(rest, 3); v2, rest = v(rest, 2)
-            a = lag_a(Y, T, k); j = (v3-6)/6
-            ok7 = (a is not None and v7 == t+5*k-2*a)
-            Bl = lll(B); Dl = dual3(B)
-            mp, md = minimum_le14(Bl), minimum_le14(Dl)
-            r = dict(idx=idx, orient=orient, order=order, triple=[t, d, k], rank=n, rank_ok=(n == t+7*d+8*k),
-                     v2=v2, v3=v3, v7=v7, other=int(rest), a=a, v7_formula_ok=ok7, j=j,
-                     char=[t, a, t+k-a, d, k] if a is not None else None,
-                     primal_le14=mp, dual_le14=md, survives=(mp == 0 and md == 0))
-            print(json.dumps(r), flush=True); res.append(r)
-json.dump(res, open('result_invariants.json', 'w'), indent=0)
+if __name__ == '__main__':
+    res = []
+    for idx, pp in enumerate(P):
+        t, k = pp['t'], pp['k']; d = 12-t-2*k
+        Yc = np.array(pp['y'], dtype=np.int64).T; Cc = np.array(pp['c'], dtype=np.int64).T
+        for orient in (1, -1):
+            Y = Yc if orient == 1 else Yc@Yc
+            for order in (1, 2):
+                T = Cc@(3*I+Y) + I + Y + Y@Y if order == 1 else (3*I+Y)@Cc + I + Y + Y@Y
+                if not (G@T == (G@T).T).all() or not (Y@T@Y == T).all(): continue
+                M = gram_lambda(Y, T)
+                B = lattice(M); n = int(pari.matsize(B)[0]); det = pari.matdet(B)
+                v7, rest = v(det, 7); v3, rest = v(rest, 3); v2, rest = v(rest, 2)
+                a = lag_a(Y, T, k); j = (v3-6)/6
+                ok7 = (a is not None and v7 == t+5*k-2*a)
+                Bl = lll(B); Dl = dual3(B)
+                mp, md = minimum_le14(Bl), minimum_le14(Dl)
+                r = dict(idx=idx, orient=orient, order=order, triple=[t, d, k], rank=n, rank_ok=(n == t+7*d+8*k),
+                         v2=v2, v3=v3, v7=v7, other=int(rest), a=a, v7_formula_ok=ok7, j=j,
+                         char=[t, a, t+k-a, d, k] if a is not None else None,
+                         primal_le14=mp, dual_le14=md, survives=(mp == 0 and md == 0))
+                print(json.dumps(r), flush=True); res.append(r)
+    json.dump(res, open('result_invariants.json', 'w'), indent=0)

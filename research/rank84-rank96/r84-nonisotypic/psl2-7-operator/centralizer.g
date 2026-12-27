@@ -5,7 +5,7 @@ G:=Group(List(gens,TransposedMat));;
 orb:=Orbit(G,IdentityMat(12)[1],OnRight);;
 f:=ActionHomomorphism(G,orb,OnRight);; H:=Image(f);;
 perm:=m->PermList(List(orb,v->Position(orb,v*m)));;   # avoids a membership test in the matrix group
-for ci in [3, 4] do
+for ci in [2, 3, 4, 5, 6] do
   y:=ys[ci+1];; C:=Centralizer(H,perm(y));;
   cg:=List(SmallGeneratingSet(C),g->PreImagesRepresentative(f,g));;
   Assert(0,ForAll(cg,g->g*y=y*g and g*B*TransposedMat(g)=B));
