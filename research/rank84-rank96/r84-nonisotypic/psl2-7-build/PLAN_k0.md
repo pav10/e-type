@@ -70,7 +70,7 @@ Aut(K), and σ up to conjugation by that stabiliser.
   at stage 2. It goes forward to stage 3 together with the t = 2 and t = 4 survivors.
 * The sampled 300-frame pilot for t = 3 (`k0_frames.py`, scratch) agrees: no frame survives.
 
-## 4. Exponent 8: reduction to exponent ≤ 4 on a 2-neighbour in the genus of K (proposed, not yet run)
+## 4. Exponent 8: reduction to exponent ≤ 4 on a 2-neighbour in the genus of K (implemented, running)
 
 **Lemma B.** Let F = 8E and let F̄ be F mod 2 on K/2K. Then:
 
@@ -95,6 +95,19 @@ So the exponent-8 data on K are the 2-neighbours (≅ K) of the exponent-≤4 da
 
 Cost estimate: the number of X-data is about the size of §3 (tens per class). Step 3 has at most a few times 10⁵
 subspaces per datum before reduction. Each K candidate is a cheap root test plus one qfisom. That is hours, not days.
+
+**Implementation** (`k0_genus.py`, `k0_exp8.py`, log `log_k0_exp8.txt`):
+
+* genus(K) has 10 classes, closed under all line-neighbours (`data_k0/genus.json`).
+  - Root counts: 0 (K), 12, 36 (A₂⁶), 24, 18, 36, 60, 36, 42, 72 (E₆ ⊕ √3E₆*).
+  - |Aut| = 78 382 080, 2 949 120, 2 149 908 480, 2 654 208, 3 359 232, 63 700 992, 1 061 683 200, 24 883 200,
+    50 803 200, 10 749 542 400.
+* K is the only root-free class. So a root-free 2-neighbour K~ is automatically ≅ K, and qfisom is used only to
+  transport T into the coordinates of `gram.json`.
+* Pruning: no root of X and no x with 0 < q(x) < 8 (mod N₁) may lie in X^U ⊂ K~.
+* Symmetry: U is reduced by the centraliser C = Aut(X) ∩ Aut((T+1)G), found with pari `qfauto([G, A])`. K~-data are
+  merged by `qfisom([B, (T+1)B], ...)` before the verdict, so each Aut(K)-class is judged once.
+* Class 0 (X ≅ K) has 56 t = 3 X-data, at about 2 min each.
 
 ## 5. Consequence for the exclusion programme
 
