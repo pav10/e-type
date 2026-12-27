@@ -1,0 +1,18 @@
+class 2 k=4: 776 T_N, t-distribution {0: 1, 1: 78, 2: 618, 3: 78, 4: 1}  (0s)
+   R: min 4, 3652 Lagrangians, 2572 with min 7*min(R), 90288 operators T_R (97s)
+   q>=8 on N: 107 T_N {0: 1, 1: 42, 2: 48, 3: 15, 4: 1}; q>=8 on R: 90288 T_R
+   glue-compatible pairs per t: {0: 7848, 1: 279504, 2: 231408, 3: 69120, 4: 7848}
+   t=0 d=4: 7848 glued operators (50 q-tested); q-min values {18: 44, 20: 6}
+   t=1 d=3: 279504 glued operators (50 q-tested); q-min values {8: 50}
+   t=2 d=2: 231408 glued operators (50 q-tested); q-min values {9: 47, 12: 3}
+   t=3 d=1: 69120 glued operators (50 q-tested); q-min values {12: 50}
+   t=4 d=0: 7848 glued operators (50 q-tested); q-min values {11: 9, 12: 41}
+class 5 k=4: 1300 T_N, t-distribution {0: 1, 1: 120, 2: 1058, 3: 120, 4: 1}  (0s)
+   R: min 4, 3652 Lagrangians, 2572 with min 7*min(R), 84528 operators T_R (29s)
+   q>=8 on N: 478 T_N {0: 1, 1: 120, 2: 290, 3: 66, 4: 1}; q>=8 on R: 84528 T_R
+   glue-compatible pairs per t: {0: 1332, 1: 32400, 2: 49131, 3: 17496, 4: 1332}
+   t=0 d=4: 1332 glued operators (50 q-tested); q-min values {18: 50}
+   t=1 d=3: 32400 glued operators (50 q-tested); q-min values {11: 12, 12: 38}
+   t=2 d=2: 49131 glued operators (50 q-tested); q-min values {10: 47, 12: 3}
+   t=3 d=1: 17496 glued operators (50 q-tested); q-min values {6: 20, 8: 30}
+   t=4 d=0: 1332 glued operators (127 q-tested); q-min values {6: 126, 8: 1}

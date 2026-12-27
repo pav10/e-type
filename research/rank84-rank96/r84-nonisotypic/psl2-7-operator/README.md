@@ -21,7 +21,7 @@ of that triple.
 | 0 | (0,12,0) (2,10,0) (4,8,0) (6,6,0) | exists | Aut(K) involutions (`aut_involutions.py`); T = −1 for t = 0 |
 | 0 | (3,9,0) (5,7,0) | **open** | not searched (T = 8E − 1 on all of K, rank 12) |
 | 2 | (0,8,2) (2,6,2) (4,4,2) | exists | Aut(K) involutions |
-| 2 | (1,7,2) (3,5,2) (5,3,2) (6,2,2) | see `log_k2.txt` | complete search, pruned by q ≥ 8 (`operator_search.py 2 --prune`) |
+| 2 | (1,7,2) (3,5,2) (5,3,2) (6,2,2) | **open** | row search infeasible: N has rank 8, 449 388 candidate rows of norm 64 and more than 10 s per first row even with q-pruning |
 | 3 | (2,4,3) (3,3,3) | exists | complete search |
 | 3 | **(0,6,3) (1,5,3) (5,1,3) (6,0,3)** | **no integral T at all** | complete search |
 | 3 | **(4,2,3)** | **integral T exist; none has q ≥ 8** | complete search |
@@ -74,7 +74,6 @@ python3 operator_search.py 3            # k = 3, about 6 min: log_k3.txt
 python3 operator_search.py 3 --noq      # integrality only: log_k3_noq.txt
 python3 operator_search.py 4            # both k = 4 classes, about 3 min: log_k4.txt
 python3 k5_orbits.py                    # k = 5, t = 0 and 2, orbit reduction, about 2 min: log_k5_orbits.txt
-python3 operator_search.py 2 --prune    # k = 2, q >= 8 only, long: log_k2.txt
 python3 check_k3.py                     # independent checks: check_k3.log
 python3 aut_involutions.py              # Aut(K) involutions: log_aut.txt
 gap -q -b verify_classes.g < /dev/null  # verify_classes.log
@@ -85,5 +84,9 @@ gap -q -b aut_pairs.g < /dev/null       # aut_pairs_raw.json (GAP line breaks); 
 `gram.json` is the Gram matrix B of `../psl2-7/ct.g`. Python needs numpy and cypari2. Conventions: row vectors,
 x ↦ x·M.
 
-Not covered: the k = 0 triples with odd t (no Aut(K) involution can give them, since those involutions have trace
-≡ 0 mod 4). Also not covered: whether a surviving T comes from an actual lattice L. Step B is a necessary condition only.
+**Open:** k = 0 with t = 3, 5 and k = 2 with t = 1, 3, 5, 6, all outside the 13 priority triples.
+No Aut(K) involution gives them: the Aut(K) involutions have trace ≡ 0 mod 4, which forces t to be even.
+A feasible route is to enumerate the small-rank sublattice N₁ or N₇ instead of rows of T. The glue
+N/(N₁ ⊕ N₇) is a 2-group of exponent at most 8, and q ≥ 8 makes the projection of N onto the χ₇ part have minimum ≥ 1.
+Together these bound det N₇ ≤ 3^{a₇}·γ_d^d·3^{a₇}. For t = 1 the line has norm ≤ 72.
+Also not covered: whether a surviving T comes from an actual lattice L. Step B is a necessary condition only.
