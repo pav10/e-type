@@ -1,0 +1,2 @@
+N: 108 vectors of norm 4, 449388 of norm 64; |C(y)| generators 3
+t=5: 37 representatives cached; 335 T_N, 63 with q_N >= 8; 156 T_R; 594 glued; q-min {6: 168, 8: 390, 9: 36}

@@ -35,3 +35,9 @@ t=5: side N7, rank 3; 36879 primitive vectors of norm <= 26, 44 C(y)-orbits
    rep 25/44: 15 T_N (1076s; total 2000s)
    rep 33/44: 5 T_N (89s; total 2005s)
    rep 34/44: 8 T_N (80s; total 2010s)
+N: 108 vectors of norm 4, 449388 of norm 64; |C(y)| generators 3
+t=5: side N7, rank 3; 36879 primitive vectors of norm <= 26, 44 C(y)-orbits
+   34 representatives cached, 10 to do with 3 workers
+   rep 35/44: 1 T_N (122s; total 122s)
+   rep 36/44: 3 T_N (155s; total 155s)
+   rep 37/44: 24 T_N (530s; total 531s)

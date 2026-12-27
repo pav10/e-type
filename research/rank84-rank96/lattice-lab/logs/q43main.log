@@ -1068,3 +1068,4 @@ Traceback (most recent call last):
 BrokenPipeError: [Errno 32] Broken pipe
 /usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-2lr7i17u', '/mp-302spp_b', '/mp-yn2fpoht', '/mp-rha3__5b', '/mp-q4vtfco0', '/mp-91v6uz08'}
   warnings.warn(
+begin 2 cursor 333568 size 1223314 special 657 minimum shell pairs 11 workers 3

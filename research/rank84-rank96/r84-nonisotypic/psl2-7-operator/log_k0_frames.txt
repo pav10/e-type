@@ -1,0 +1,3 @@
+756 minimal vectors
+t=3: 2430 orthogonal frames through a fixed minimal vector; tested 2430; q-min distribution {8: 810, 14: 1620}; example (0, 243, 261)
+t=5: 10935 orthogonal frames through a fixed minimal vector; tested 4000; q-min distribution {6: 2956, 8: 1044}; example (0, 243, 261, 295, 347)

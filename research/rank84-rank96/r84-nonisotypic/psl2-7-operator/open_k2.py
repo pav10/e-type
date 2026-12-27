@@ -114,10 +114,19 @@ def search(w, side, r, tgt):
             newrow = [int(x) for x in Qr[idx, :i+1]]
             for j in range(i): Qnew[j].append(newrow[j])
             Qnew.append(newrow)
+            if PRUNEMIN and i >= 2:   # q >= 8 on the whole span of e_0..e_i (q = Q on side 7, 8G' - Q on side 1)
+                qb = np.array(Qnew, dtype=np.int64) if side == 7 else 8*Gp[:i+1, :i+1] - np.array(Qnew, dtype=np.int64)
+                if not qmin_ok(qb): continue
             rec(rows+[row], Qnew, S + ([i] if sig[idx] > 0 else []))
     Q0 = [[int(4*Gp[0][0] - (r0@Gp)[0]) if side == 7 else int(4*Gp[0][0] + (r0@Gp)[0])]]
     rec([r0], Q0, [0])
     return out
+PRUNEMIN = '--prunemin' in sys.argv
+def qmin_ok(qb):
+    Qp = M(qb.tolist()); KT = pari.qflllgram(Qp, 4); img = KT[1]
+    if int(pari.matsize(img)[1]) == 0: return True
+    Gm = img.mattranspose()*Qp*img
+    return int(pari("(G)->#qfminim(G,7,1,2)[3]")(Gm)) == 0
 CASES = {6: (7, 2, 32), 5: (7, 3, 26), 3: (1, 3, 22)}
 def glue_and_q(TNlist):
     """T_N list (std N coords) -> per-t list of q-min of glued operators on K (as in operator_search.run)"""

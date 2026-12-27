@@ -1780,9 +1780,11 @@ K/(N+R) (3-elementary); q computed on K.
 **Result:** k = 3 kills (0,6,3), (1,5,3), (5,1,3), (6,0,3) (no integral T at all) and (4,2,3) (integral T exist,
 none with q >= 8).  Every k = 4, 5, 6 triple and (2,4,3), (3,3,3) has an operator with q >= 8; so do the even-t
 k = 0 triples and (0,8,2), (2,6,2), (4,4,2) (built from Aut(K) involutions c inverting y: T = c(3+y) + 1+y+y^2).
-Open (non-priority): k = 0 with t = 3, 5; k = 2 with t = 1, 3, 5, 6 -- row backtracking is infeasible there (rank-8 N:
-449 388 norm-64 rows, > 10 s per first row); next route: enumerate the small-rank N_1 / N_7 with the glue and q bounds.
-All 13 priority triples (under the U3(3) survivors) are decided.
+Follow-up (27 Dec): the remaining six triples all carry operators with q >= 8.  k = 2, t = 1, 3, 5, 6: search seeded by a
+short vector of the small eigenlattice (norm bounds 72 / 22 / 26 / 32 from the 2-group glue and q >= 8), up to C(y),
+with rank pruning (`open_k2.py`, `glue_cache.py`).  k = 0, t = 3, 5: N_1 spanned by 3 or 5 orthogonal minimal vectors,
+for which 8E = sum 2(., v_i) v_i is integral (`k0_frames.py`).  **Step B is complete: exactly the five k = 3 triples
+are excluded.**
 Checks: a direct T_R search gives the same 6048 operators for k = 3; an independent mod-3 hash of C^-1 D C gives
 integral glued operators only for t = 2, 3, 4; for t = 4 every gluing T_N has an explicit n with 0 < q(n) <= 6.
 A 4-design moment test (minimal and norm-6 shells of K) excludes nothing.
