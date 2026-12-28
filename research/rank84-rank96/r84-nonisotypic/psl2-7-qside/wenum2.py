@@ -31,7 +31,10 @@ def extend_np(args):
     d = int(pari.matdet(Gp)); adj = tonp(pari.matadjoint(Gp))
     S = pari.matsnf(Gp, 1); U = S[0]; Dm = S[2]
     ds = [int(Dm[i, i]) for i in range(k1)]
-    Ui = tonp(U**-1)
+    Uim = U**-1
+    # columns of U^-1 matter only modulo G Z^k (x = G^-1 z mod Z^k): reduce them to keep int64 safe
+    Uim = Uim - Gp*pari.round(Gp**-1*Uim)
+    Ui = tonp(Uim)
     # all c in prod [0, d_i)
     grids = np.meshgrid(*[np.arange(x, dtype=np.int64) for x in ds], indexing='ij')
     C = np.stack([g.reshape(-1) for g in grids], axis=1)
@@ -156,13 +159,22 @@ def run(D, m=8, n=6, workers=4, log=print, stream=False):
                     for it in res: st.add(it)
                 level = st.items; json.dump(level, open(ck(k), 'w'))
                 log(f'  rank {k}: {len(level)} classes ({time.time()-t0:.0f}s)')
-            st = Store(m); t0 = time.time(); nc = 0
-            jobs = [(G, lo[n-1], hi[n-1], lo[n], hi[n], n, m, D) for G in level]
-            for i, res in enumerate(pool.imap_unordered(stream_last2, jobs, chunksize=1)):
+            st = Store(m); t0 = time.time(); nc = 0; start = 0
+            pf = ck(n) + '.partial'
+            if os.path.exists(pf):
+                pd = json.load(open(pf))
+                if pd.get('ordered'):
+                    start = pd['done']
+                    for Gl in pd['items']:
+                        R = tomat(Gl); st.add(((int(pari.matdet(R)), str(pari.matsnf(R)), str(pari.qfrep(R, m + 4))), Gl))
+                    log(f'  resumed stream at {start} with {len(st.items)} classes')
+            jobs = [(G, lo[n-1], hi[n-1], lo[n], hi[n], n, m, D) for G in level[start:]]
+            for i0, res in enumerate(pool.imap(stream_last2, jobs, chunksize=1)):
+                i = i0 + start
                 for it in res: nc += 1; st.add(it)
                 if (i + 1) % 500 == 0:
                     log(f'    stream: {i+1}/{len(level)} rank-{n-2} parents, {nc} cand, {len(st.items)} rank-{n} classes ({time.time()-t0:.0f}s)')
-                    json.dump(dict(done=i + 1, items=st.items), open(ck(n) + '.partial', 'w'))
+                    json.dump(dict(done=i + 1, ordered=True, items=st.items), open(pf + '.tmp', 'w')); os.replace(pf + '.tmp', pf)
             log(f'  rank {n}: {len(st.items)} classes ({time.time()-t0:.0f}s)')
             return st.items
         for k in range(k0, n + 1):

@@ -1,0 +1,32 @@
+available e: {9: 0, 10: 3, 11: 12, 12: 254, 13: 1740}
+l = 8, k = 1: from ('W', 9), 0 admissible pairs; matches so far 0
+l = 8, k = 2: from ('W', 10), 16 admissible pairs; matches so far 12
+l = 8, k = 3: from ('W', 11), 0 admissible pairs; matches so far 12
+l = 8, k = 4: from ('M', 10), 16 admissible pairs; matches so far 24
+l = 8, k = 5: from ('M', 9), 0 admissible pairs; matches so far 24
+l = 9, k = 0: from ('W', 9), 0 admissible pairs; matches so far 24
+l = 9, k = 1: from ('W', 10), 21 admissible pairs; matches so far 60
+l = 9, k = 2: from ('W', 11), 24 admissible pairs; matches so far 60
+l = 9, k = 3: from ('W', 12), 730 admissible pairs; matches so far 204
+l = 9, k = 4: from ('M', 11), 16 admissible pairs; matches so far 204
+l = 9, k = 5: from ('M', 10), 23 admissible pairs; matches so far 240
+l = 9, k = 6: from ('M', 9), 0 admissible pairs; matches so far 240
+l = 10, k = 0: from ('W', 10), 1 admissible pairs; matches so far 242
+l = 10, k = 1: from ('W', 11), 6 admissible pairs; matches so far 282
+l = 10, k = 2: from ('W', 12), 1745 admissible pairs; matches so far 7760
+l = 10, k = 3: from ('W', 13), 1482 admissible pairs; matches so far 13550
+l = 10, k = 4: from ('M', 12), 2356 admissible pairs; matches so far 21028
+l = 10, k = 5: from ('M', 11), 40 admissible pairs; matches so far 21068
+l = 10, k = 6: from ('M', 10), 2 admissible pairs; matches so far 21070
+l = 11, k = 0: from ('W', 11), 0 admissible pairs; matches so far 21070
+l = 11, k = 1: from ('W', 12), 507 admissible pairs; matches so far 24542
+l = 11, k = 2: from ('W', 13), 2604 admissible pairs; matches so far 32270
+l = 11, k = 4: from ('M', 13), 13590 admissible pairs; matches so far 39998
+l = 11, k = 5: from ('M', 12), 1113 admissible pairs; matches so far 43470
+l = 11, k = 6: from ('M', 11), 6 admissible pairs; matches so far 43470
+l = 12, k = 0: from ('W', 12), 18 admissible pairs; matches so far 43559
+l = 12, k = 1: from ('W', 13), 350 admissible pairs; matches so far 44105
+l = 12, k = 5: from ('M', 13), 5198 admissible pairs; matches so far 44651
+l = 12, k = 6: from ('M', 12), 94 admissible pairs; matches so far 44740
+uncovered (l, k): [(8, 0), (8, 6), (11, 3), (12, 2), (12, 3), (12, 4)]
+L_P candidates with a Q-side match: 87 [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (4, 7), (4, 9), (4, 10), (4, 11), (4, 12), (4, 13), (4, 14), (4, 15), (4, 16), (4, 17), (4, 18), (4, 20), (4, 21), (4, 22), (4, 23), (4, 24), (4, 25), (4, 26), (4, 27), (4, 28), (4, 29), (4, 30), (4, 31), (4, 32), (4, 33), (4, 34), (4, 35), (4, 36), (4, 37), (4, 39), (4, 41), (4, 42), (4, 43), (4, 45), (4, 46), (4, 47), (4, 48), (4, 49), (4, 50), (4, 51), (4, 52), (4, 53), (4, 54), (4, 56), (4, 57), (4, 58), (4, 59), (4, 60), (4, 61), (4, 62), (4, 63), (4, 64), (4, 65), (4, 67), (4, 68), (4, 69), (4, 70), (4, 71), (4, 72), (4, 73), (4, 74), (4, 75), (4, 76), (4, 77), (4, 78), (4, 79), (4, 80), (4, 81), (4, 82), (4, 83), (4, 84), (4, 85), (4, 86), (4, 87), (4, 89), (5, 0), (5, 1), (5, 2), (5, 3), (5, 4)]
