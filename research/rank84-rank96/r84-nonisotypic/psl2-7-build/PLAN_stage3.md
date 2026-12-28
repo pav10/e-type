@@ -212,6 +212,41 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   Next: identify S on both sides (PSL₂(7) from `lambda_p` with GL₃(2) on the Fano points, up to the outer
   automorphism), compute Hom_S(D(L_P)₂, D(L_Q)₂), and run the 2-only coset test.
 
+## 5f. 2-glue (`psl2-7-qside/glue2.py`, `glue2_search.py`)
+
+* **One group S on both sides.** The Q side is rebuilt inside the same S as `lambda_p` (PSL₂(7) on P¹(F₇)), acting
+  by conjugation on the 7 subgroups of one class of S₄. The two classes are the two identifications (outer
+  automorphism). X′ is recomputed as the unique index-8 S-sublattice over 2A₆. The word map is checked to be a
+  homomorphism.
+* **Hom_S by Morita.** Hom_S(D_P, D_Q) = Hom_Hecke(D_P^y, D_Q^y), with Hecke operators u·s over the 20 double cosets.
+  The congruences are solved by a Smith reduction over ℤ/8 (numpy); PARI's `matsolvemod` ran out of stack even on
+  the reduced system.
+  - On (5,0), match 0: D_P^y ≅ D_Q^y ≅ (ℤ/8)⁴(ℤ/2)⁸, and |Hom_S| = 2³⁶ for both S₄ classes.
+* **Short vectors on both 2-duals.**
+  - Q (rank 36): 504 vectors of norm < 2, 1.45·10⁶ of norm < 4, 5.9·10⁷ of norm < 5.
+  - P (rank 48): 672, 3.0·10⁶ and 1.6·10⁸ respectively.
+
+  So 2-coset minima are small, and the 2-glue (not the 7-glue) is the constraint that matters.
+* **Search (`glue2_search.py`).** Minimal steps (stage-3 machinery) on L_P ⊕ L_Q.
+  - The P-component of each step is prescribed. This is complete, because every 2-glue is the graph of an
+    S-equivariant anti-isometry X̃, so it contains (a, X̃a) for any chosen a.
+  - The step branches only over Q-images: at most 2⁶.
+  - Further conditions: graph check, and LLL screen for norm ≤ 14.
+  - `Node.op` is replaced by (V⁻¹XV)[idx, idx] mod 2, which is exact and agrees with the original.
+* **First level, (5,0) match 0.**
+  - S₄ class 1: the prescribed P-eigenvector has no Q-partner with the same Hecke eigenvalues, so this
+    identification is **dead at once**.
+  - S₄ class 0: 64 candidates, of which 63 are graph-type, and **all 63 pass** (LLL minimum 16).
+
+  Early steps barely prune. At about 90 s per node (eigenspaces 68 s, rank-84 SNF 20 s), a depth-20 lattice search
+  is not viable.
+* **Next (design).** Work in the finite module, not the lattice.
+  - Find a small set of generators of D_P^y as a Hecke module, and enumerate their images in D_Q^y subject to the
+    linear (annihilator) and quadratic (b(v, sw), q(v)) conditions.
+  - That lists all S-anti-isometries, probably 2^15–2^25 of them, reduced up to C(T)×Aut(W,M).
+  - Screen each complete L₂ = L_P ⊕ L_Q + graph by LLL.
+  - Only the survivors go on to the 7-glue, where the mixed (2,7) classes give strong pruning.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
