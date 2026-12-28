@@ -1,0 +1,83 @@
+# Stage 3–5 design (28 Dec 2026)
+
+Character convention (checked by rank): (t, a, b, d, k) are the multiplicities of 1, 3+3̄ (the rational 6-dim
+module), 6, 7 and 8, so t + 6a + 6b + 7d + 8k = 84 and t + d + 2k = 12. Example: (6,0,6,6,0) has V_P = V₁⁶ ⊕ V₇⁶
+(rank 48) and V_Q = V₆⁶ (rank 36).
+
+## 1. What stage 3 must produce
+
+L_P = L ∩ V_P is an S-stable even overlattice of Λ_P of 2-power index with εL_P = F, minimum ≥ 16 and
+log₂|D(L_P)₂| ≤ 18a + 12b (PLAN_stage34 A3, A8). The 2-discriminant D(L_P)₂, with its S-action and form, has to be
+matched by the Q side (Γ₂).
+
+## 2. Two exact reductions (proved)
+
+**R1 (only 3 and 3̄).** 7 is a unit at 2, so ε = N_P/7 is an idempotent of ℤ₂S and εL_P = F. Hence ε kills
+D = (Λ_P*/Λ_P)₂ and every glue module, so their composition factors are only 3 and 3̄ (1 and 8 have P-fixed vectors).
+
+**R2 (Morita).**
+* h = u(1−ε) with u = (1+y+y²)/3 is an idempotent orthogonal to ε, and ε + h generates the principal 2-block
+  (P(1), P(3), P(3̄)).
+* Hence L_P ↔ H′ = L_P ∩ hV: a rank-2d lattice, 2-adically a module over the Hecke field ℚ(√−7) (2 = p·p̄), with
+  L_P = Λ_P + ℤS·H′.
+* A minimal step is H′ → H′ + ℤw with w ∈ H′/2 a joint Hecke eigenvector, isotropic in the S-sense, with εS·w ⊂ F.
+  Each step multiplies [L_P : Λ_P] by 2³.
+* Implementations:
+  - `stage3.py`: steps on (D^y)[2] in the full rank, centraliser orbit reduction;
+  - `stage3b.py`: the Morita form.
+
+  Both give the same list on datum 5 (5 candidates). Datum 4 (90) is being rechecked.
+
+## 3. Feasibility (measured, plus a counting argument)
+
+* **Measured.**
+  - At the root nearly every Hecke eigenline is admissible: 126 at t = 4 and 6, and 254 at t = 3.
+  - About 10–25 % of the children get a vector of norm ≤ 14.
+  - In rank 2d the slice H′ never violates minimum 16; all pruning comes from the full L_P.
+  - Depth needed: (log₂|D(Λ_P)| − bound)/6 steps, which is 2 for t = 6, 6–12 for t = 4, 14 for t = 3 and 20 for t = 2.
+* **Count.** A final L_P for t = 3 has rank 66 and det ≤ 2³⁶·3⁴²·7³. Minimum 16 only means a Hermite invariant of
+  about 5, far below the extremal range in dimension 66. So L_P is not rigid, and the number of admissible L_P (all
+  orders of glue, divided by C(T)) is expected to be astronomically large for t ≤ 4.
+* **Decision.**
+  - Complete stage-3 lists are made for t = 6 only: **done, 90 + 5 L_P up to C(T)**.
+  - For t ≤ 4, stage 3 is not used for exclusion. If t = 6 fails, it is used later as a guided (beam) search with
+    the Q-side invariants fixed first.
+
+## 4. Stage 4 for (6,0,6,6,0): the Q side is a rank-6 classification
+
+* **V_Q = V₆ ⊗ W.** Here W = ℚ⁶ and End_S(V₆) = ℚ. V₆ is realised on A₆ = {x ∈ ℤ⁷ : Σx = 0}, with PSL₂(7) acting
+  2-transitively on the 7 points; the permutation character is 1 + 6.
+* **S-lattice types of V₆ at 2, 3 and 7.** These are finitely many up to scaling, because the reductions are
+  multiplicity-free (mod 2: 3 + 3̄; mod 7: 1 + 5). Hence (A9, to be verified as C10–C13):
+
+      L_Q = A₆ ⊗ W + X′ ⊗ W⁽²⁾ + A₆* ⊗ (W ∩ 7W^∨),
+
+  where W is a rank-6 ℤ-lattice and W⁽²⁾, W ∩ 7W^∨ are its 2- and 7-adic modifications.
+* **Conditions.**
+  - min(A₆) = 2, so min(W) ≥ 8 (and ≥ 4 on W⁽²⁾, ≥ 19 on W ∩ 7W^∨, per A9).
+  - det: L has no 3-glue between P and Q, so L_Q ⊗ ℤ₃ is 3-modular with det 3¹⁸.
+  - D(L_Q)₇ ≅ −D(L_P)₇, with Γ₇ = 1⁶, the 7-glue between L₁ and the 6-part. D(L_Q)₂ ≅ −D(L_P)₂ as S-modules with
+    forms.
+* **So W lives in a few genera of rank 6, minimum ≥ 8, bounded det** (computed from the L_P candidates). Those genera
+  are enumerated by Kneser neighbours, `qfisom` and a mass check. This is small.
+
+## 5. Stage 5: assembly
+
+For each pair (L_P, L_Q) and each S-equivariant anti-isometry Γ₂: D(L_P)₂ → D(L_Q)₂ and Γ₇ (up to the centralisers):
+
+1. Form L = L_P + L_Q + graph(Γ).
+2. Check that L is even with det 3⁴².
+3. Check min L ≥ 16 and min √3L* ≥ 16 (LLL, then qfminim; BKZ if needed).
+
+The number of glue maps is |Aut| of the discriminant data modulo C(T) × Aut(W). It is expected to be small, because
+the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
+
+## 6. Steps, in order
+
+1. **(now)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
+   by computing the S-sublattices of A₆*/7A₆ and A₆*/2A₆.
+2. For the 95 t = 6 candidates: compute D(L_P)₂ and D(L_P)₇ as S-modules with forms, and group them by invariants.
+3. From step 2, derive the genus or genera of W, and enumerate W with min ≥ 8 (rank 6).
+4. Assembly and minimum checks.
+5. If (6,0,6,6,0) gives no lattice, repeat for the next character with the smallest Q side, using a guided stage-3
+   search.

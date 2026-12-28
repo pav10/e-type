@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+datum 4: t = 6, q = 12, rank 48, |C(T)| = 6912, bound 72
+  rank hV = 12, det H0 = [2, 28; 3, 18; 7, 6]
+  nodes 1, stack 8, steps 0, {'nodes': 1, 'cands': 126, 'kept': 8, 'dup': 118} (17s)
