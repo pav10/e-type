@@ -1,0 +1,7 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+D = 13824, m = 8: windows 1:[8,8.8], 2:[48,57.5], 3:[256,308.5], 4:[1024,1313.0], 5:[4096,4699.4], 6:[12288,13824.0]
+  rank 2: 3 classes (0s)
+  rank 3: 5 classes (0s)
+  rank 4: 6 classes (0s)
+  rank 5: 1 classes (0s)
+  rank 6: 0 classes (0s)

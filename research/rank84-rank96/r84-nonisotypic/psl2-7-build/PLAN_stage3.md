@@ -93,6 +93,41 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   matches the pattern of D(L_P)₂ for **all 95 t = 6 candidates**. So nothing is excluded at this level; the real
   test is the genus of W with min ≥ 8.
 
+## 5b. W enumeration (`psl2-7-qside/wenum.py`, `wfilter.py`, `data_wenum/`)
+
+* **Method.** All integral rank-n lattices with min ≥ m and det = D, by a dual-shortest flag.
+  - L_{k−1} = L_k ∩ u^⊥, with u shortest in L_k^#. So d_{k−1} ≤ γ_k·d_k^{(k−1)/k}, and d_{k−1} ≥ m^{k−1}/γ_{k−1}^{k−1}.
+  - L_k = L_{k−1} + ℤ(x + y), with x ∈ L_{k−1}^#/L_{k−1} and |y|² = d_k/d_{k−1}.
+  - Deduplication by invariants and `qfisom`.
+* **Validation.**
+  - Reproduces E₆ (6, 2, 3), D₄, E₈ and D₆ as the unique classes.
+  - Agrees with brute-force Minkowski enumeration on rank 3 for D ∈ {30, 54, 100, 108, 128} and m ∈ {3, 4}.
+* **Determinant windows are tight.** Minimum 8 forces each rank-k sublattice of the flag into a narrow range of
+  determinants:
+
+  | rank k | 1 | 2 | 3 | 4 | 5 |
+  |---|---|---|---|---|---|
+  | det window, e = 9 | [8, 8.8] | [48, 57.5] | [256, 308] | [1024, 1313] | [4096, 4699] |
+
+* **e = 9 (det 13824): no lattice at all.** There is no rank-6 lattice with min 8 and det 2⁹·27. This kills:
+  - v₂(det W) = 9;
+  - the k = 0 and k = 6 options for log₂|D(L_P)| = 54;
+  - k = 1 and k = 5 for log₂|D(L_P)| = 48.
+* **e = 10 (det 27648): 82 classes, of which 3 survive the 3-adic conditions.** The conditions are D(W)₃ = (ℤ/3)³ and
+  min √3·W^(3) ≥ 8, the latter from min √3L* ≥ 16. The three survivors have D(W)₂ = (2)²(16)², (32)² and (2)⁴(8)², all
+  even.
+  - For both k = 0 (A₆⊗W) and k = 6 (X′⊗M, √2M = W) the discriminant patterns of L_Q are {1:12, 4:12}, {5:12} and
+    {1:24, 3:12}.
+  - Only {1:24, 3:12} occurs among the L_P: one candidate of datum 4 and one of datum 5.
+  - **So for log₂|D(L_P)| = 60 with k ∈ {0, 6}, exactly 2 L_P × 1 W × 2 shapes remain for assembly.**
+* **Still open.** Every case with 1 ≤ k ≤ 5 needs W or √2M with e ≥ 11 (in pairs such as (10,12), (11,11),
+  (12,12), …), and so do log₂|D(L_P)| ∈ {66, 72} with k = 0 (e = 11, 12).
+  - e = 11 runs: 24270 rank-4 classes, rank 5 in progress.
+  - e ≥ 12 needs a numpy or C version of `extend` (the class loop over L^#/L).
+* **Assembly needs a 7-glue.** Besides the 2-glue, the assembly includes an anti-isometry
+  D(L_P)₇ = 7⁶ → (A₆*/A₆)⊗W/7W between two trivial S-modules. This is not a small group, so it should be treated as
+  a rank-12 genus problem: an overlattice of L₁ ⊕ √(6/7)·W.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
