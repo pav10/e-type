@@ -185,6 +185,33 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   2. Then for each surviving T, choose the S-equivariant 2-glue (Aut_S D(L_Q)₂ ≅ O of the multiplicity form, which
      is small) and test min L ≥ 16 and min √3L* ≥ 16.
 
+## 5e. 7-glue: exact coset test (`psl2-7-qside/assemble7.py`)
+
+* **Exact condition.** L contains the whole coset (c + L_P) + (φc + L_Q) for each 7-glue class with trivial 2-part. So
+  for all c ≠ 0, with N_X the coset minimum in L_X + (L_X^#)₇:
+  - N_P(c) + N_Q(φc) ≥ 16, and
+  - q_P(c) + q_Q(φc) ≡ 0 (mod 2).
+
+  This is stronger than the T = L^H version (§5d), which only sees H-fixed vectors.
+* **Q side.** Every nonzero class has N_Q ≥ 48/7, attained by (e/7)⊗w with |w|² = 8. So only P-cosets with
+  N_P < 64/7 constrain: 2–6·10⁴ of the 117,648 cosets. The Q side has about 500–760 cosets below 16.
+* **Hall test** (threshold bipartite graph per q-class; linearity of φ ignored). It always holds, with slack about 10⁴.
+* **Expected number of violated pairs for a uniformly random anti-isometry**, sampled on 6 candidates (match 0 each):
+
+  | candidate | (5,0) | (5,1) | (5,2) | (5,4) | (4,2) | (4,43) | (4,80) |
+  |---|---|---|---|---|---|---|---|
+  | E | 4.5 | 7.3 | 13.0 | 13.0 | 12.3 | 12.3 | 12.3 |
+
+  So between e^−13 ≈ 2·10⁻⁶ and e^−4.5 ≈ 1 % of φ pass. Since |O₆(7)| ≈ 10¹³, the 7-glue leaves roughly 10⁷–10¹¹
+  choices per pair, even modulo C(T)×Aut(W) of order ≤ 10⁴.
+* **Conclusion.** The 7-glue cannot rule out a pair, and cannot be searched exhaustively. The decisive filter has to
+  come from the 2-glue first:
+  - The 2-glue is S-equivariant (Aut_S of the multiplicity form, small), so it has few choices.
+  - The 2-only classes then give the same exact coset test with almost no freedom.
+  - Mixed (2,7) classes give |D₂|·|D₇| further conditions on φ.
+  Next: identify S on both sides (PSL₂(7) from `lambda_p` with GL₃(2) on the Fano points, up to the outer
+  automorphism), compute Hom_S(D(L_P)₂, D(L_Q)₂), and run the 2-only coset test.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
