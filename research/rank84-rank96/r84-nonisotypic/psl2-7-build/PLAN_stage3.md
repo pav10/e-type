@@ -128,6 +128,40 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   D(L_P)₇ = 7⁶ → (A₆*/A₆)⊗W/7W between two trivial S-modules. This is not a small group, so it should be treated as
   a rank-12 genus problem: an overlattice of L₁ ⊕ √(6/7)·W.
 
+## 5c. Fast enumerator and Q-side pairing (`wenum2.py`, `qpairs.py`)
+
+* **`wenum2.py`.** Same flag, with these changes:
+  - numpy class loop;
+  - an exact canonicity filter: the parent must come from a shortest dual vector;
+  - a streaming mode for the last two ranks;
+  - multiprocessing and checkpoints;
+  - `--qside` filters applied inside the workers.
+* **Exact divisibility pruning.** If exp D(W) | N, then a primitive corank-r sublattice has det ∈ (D/N^r)ℤ, because
+  det L = det W · det(L^⊥ ∩ W^#). With N = 96 = 2⁵·3 (below) and e = 12, d₅ ≡ 0 mod 1152 and d₄ ≡ 0 mod 12.
+* **Validation.** Same counts as `wenum.py` on (2000, 6, 4), (27648, 8, 6) and the rank-3 tests. (7000, 6, 5) gives
+  4139 with every new-version setting; the old version timed out on it, so it is only a self-consistency check.
+* **Exponent bound (proved).** exp D(L_P)₂ ≤ 8 for every candidate, so 8L_Q^# ⊂ L_Q. With A₆⊗2M ⊂ A₆⊗W ⊂ L_Q ⊂ A₆⊗M,
+  this gives:
+  - exp D(W)₂ ≤ 2⁵ (and ≤ 2³ when k = 0);
+  - exp D(√2M)₂ ≤ 2⁴.
+
+| e (det 2^e·27) | all classes, min ≥ 8 | after 3-adic, dual and exponent filters | time |
+|---|---|---|---|
+| 9 | 0 | 0 | — |
+| 10 | 82 | 3 | 6 s |
+| 11 | 51,759 | 12 | 14 min unfiltered; 14 s filtered |
+| 12 | — | 254 | 5 min |
+| 13 | — | running | — |
+
+* **Pairing (`qpairs.py`).** For each shape (ℓ, k), with ℓ = log₂|D(L_P)|/6, it starts from whichever of W
+  (e = ℓ + k) or √2M (e = ℓ − k + 6) is enumerated.
+  - It builds the partner (M = W + ½S with S ⊂ rad(W/2W), or W ⊂ M of codimension k with β(W, M) ⊂ ℤ).
+  - It filters both lattices, checks that L_Q is even, and compares the discriminant pattern of L_Q with every L_P.
+* **Result with e ≤ 12: 22,402 matches (not reduced up to Aut), covering 87 of the 95 L_P.**
+  - So the discriminant pattern does not select much; the real filter is assembly (full discriminant forms,
+    2- and 7-glue, minimum).
+  - Uncovered shapes: (10,3), (11,2), (11,3), (11,4), (12,1), …, (12,5). These need e = 13, 14 and 15.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
