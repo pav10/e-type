@@ -72,11 +72,32 @@ For each pair (L_P, L_Q) and each S-equivariant anti-isometry Γ₂: D(L_P)₂ �
 The number of glue maps is |Aut| of the discriminant data modulo C(T) × Aut(W). It is expected to be small, because
 the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
 
+## 5a. Results of steps 1–2 (`psl2-7-qside/`)
+
+* **S-lattice types of V₆ are chains** (`v6_types.py`).
+  - p = 3: A₆/3A₆ is irreducible.
+  - p = 7: one proper submodule, of dimension 1.
+  - p = 2: A₆/2A₆ is uniserial 3 → 3̄. The only proper submodule is X′/2A₆ (the simplex code), where X′ is the
+    index-8 sublattice: min X′ = 4, and 2-adically X′ is √2·unimodular.
+* **No 3-glue and no 7-twist.** 6 has 3-defect zero and 7 has 7-defect zero.
+  - So L_Q⊗ℤ₃ = A₆⊗W₃, and W is 3-modular of determinant 3³ at 3.
+  - 7: D(L_Q)₇ = (A₆*/A₆)⊗W/7W is the trivial module of order 7⁶, and it matches D(L_P)₇ = 7⁶ (in the L₁ part).
+    So 7 ∤ det W.
+* **Normal form.** L_Q = A₆⊗W + X′⊗M, where (W, M) are rank-6 lattices in (ℚ⁶, β) with 2M ⊂ W ⊂ M and
+  [M:W] = 2^k. Conditions:
+  - β is integral on W, and β(M,M) ⊂ ½ℤ;
+  - min W ≥ 8 and min M ≥ 4 (Kitaoka, rank 6 < 44, so min A₆⊗W = 2·min W);
+  - log₂|D(L_Q)₂| = 6·v₂(det W) − 6k must equal log₂|D(L_P)₂|.
+* **Hermite bounds.** v₂(det W) ≥ 9 and v₂(det W) − 2k ≥ 3.
+* **Coarse 2-adic shape test** (`qside_ords.py`, diagonal 2-adic W, all twists J). The exponent pattern of D(L_Q)₂
+  matches the pattern of D(L_P)₂ for **all 95 t = 6 candidates**. So nothing is excluded at this level; the real
+  test is the genus of W with min ≥ 8.
+
 ## 6. Steps, in order
 
-1. **(now)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
+1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
    by computing the S-sublattices of A₆*/7A₆ and A₆*/2A₆.
-2. For the 95 t = 6 candidates: compute D(L_P)₂ and D(L_P)₇ as S-modules with forms, and group them by invariants.
+2. **(coarse part done, §5a; next: the full quadratic S-module)** For the 95 t = 6 candidates: compute D(L_P)₂ and D(L_P)₇ as S-modules with forms, and group them by invariants.
 3. From step 2, derive the genus or genera of W, and enumerate W with min ≥ 8 (rank 6).
 4. Assembly and minimum checks.
 5. If (6,0,6,6,0) gives no lattice, repeat for the next character with the smallest Q side, using a guided stage-3
