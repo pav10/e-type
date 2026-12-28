@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+|C(T)| = 24, 4 generators
+datum 30: t = 4, q = 8, rank 60, log2|D(Lambda_P)| = 84, bound 48
+  nodes 1, depth-stack 10, log2|D| 84, {'nodes': 1, 'cands': 126, 'kept': 10, 'short': 10, 'dup': 106} (32s)

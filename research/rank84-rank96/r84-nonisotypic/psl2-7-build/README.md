@@ -145,6 +145,33 @@ This implements B0 of `PLAN_stage34.md`, verified independently here.
       stay open.
     - The t = 2 run is complete. The t = 3 run is in progress, and t = 4 and 6 are partial (ρ ≤ 3).
 
+## Stage 3 (pilot, k = 0): overlattices L_P of Λ_P (`stage3.py`, `data_stage3/`)
+
+* **Reduction.** 7 is a unit at 2, so ε = N_P/7 ∈ ℤ₂S is an idempotent and εL_P = F = √7K is fixed by the datum.
+  - So εD = 0 for D = (Λ_P*/Λ_P)₂. All composition factors of D, and of every glue module, are 3 or 3̄: the
+    F₂S-simples 1 and 8 have P-fixed vectors, so they cannot occur.
+  - h = (1+y+y²)/3·(1−ε) is a full idempotent for such modules. So S-submodules of D correspond to Hecke-submodules
+    of D^y. The Hecke algebra is spanned by the 20 double cosets ⟨y⟩s⟨y⟩.
+  - A minimal step L′ → L′ + ℤS·v uses a joint Hecke eigenvector v ∈ (D^y)[2] with q(v) = 0 and b(v, sv) = 0.
+    Pruning: even and minimum ≥ 16. Report L′ when log₂|D(L′)| ≤ 18a + 12b (A8).
+  - Search: depth-first, deduplicated by HNF up to the centraliser C(T) = Stab_{Aut K}(T), which acts on Λ_P and
+    commutes with S.
+* **k = 0 survivor classes** (`k0_final.py` → `data_k0/k0_classes.json`): t = 2: 21, t = 3: 2, t = 4: 8, t = 6: 2.
+* **t = 6: complete.** Datum 4 (q = 12, |C(T)| = 6912) has 90 candidate L_P up to C(T); datum 5 (q = 8, |C(T)| = 288)
+  has 5.
+* **Branching.**
+  - Each node has a socle (D^y)[2] that splits into a 3-part and a 3̄-part (for the t = 3 datum, 7 + 7 dimensions).
+  - At the root nearly every line is isotropic: 254 of 254 for t = 3, and 126 for t = 4 and t = 6.
+  - Roughly 10–25 % of the children have a vector of norm ≤ 14.
+* **Depth needed.** Index ≥ 2^((log₂|D(Λ_P)| − bound)/2):
+  - t = 6: 6 bits, 2 Hecke steps;
+  - t = 4: 18–36 bits, 6–12 steps;
+  - t = 3: 42 bits, 14 steps;
+  - t = 2: 60 bits, 20 steps.
+  At about 2 s per child, plain depth-first search is infeasible beyond t = 6. A rank-d reformulation (multiplicity
+  lattices N_h over the S-lattice types of V₇, A9) or a direct construction of the maximal isotropic submodules is
+  needed.
+
 ## Next
 
 1. Data for the other 9 surviving triples: (3,9,0), (1,7,2), (3,5,2), (5,3,2), (2,4,3), (1,3,4), (3,1,4), (0,2,5),
