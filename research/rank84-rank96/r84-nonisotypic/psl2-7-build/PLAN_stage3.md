@@ -285,6 +285,39 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
 * Data: `data_assembly/sigs_P.json`, `sigs_P_unmatched.json`, `sigs_Q.json` (hash per Q side and class),
   `sigscreen.json`.
 
+## 5h. Local closure for t = 6 (`psl2-7-qside/locsig.py`)
+
+* **Why local suffices.** The −Q signature depends only on the 2-adic pair (M ⊗ ℤ₂, β, W ⊗ ℤ₂) and the S₄ class.
+  So it is enough to run over 2-adic types, with no minimum condition (a superset of all global L_Q, any e).
+  Brute force over Jordan forms × subspaces would be 277,420 forms and 2.9·10⁸ (form, T) pairs (`locenum.py`),
+  which is too many.
+* **A tempting shortcut that is false.** Claim: "A6 ⊗ ℤ₂ = U ⊕ U′ via ℤ[(1+√−7)/2], so D_Q depends only on the
+  group M^#/W." This is false: A6 ⊗ ℤ₂ is uniserial (§5a), the commutant is ℤ[√−7], and the global data has up
+  to 60 classes per ords pattern.
+* **Additivity (proved).** An orthogonal splitting of the pair (W ⊂ M) gives an S-stable splitting of L_Q. So
+  D_Q^y = ⊕ D_i^y, the signature is additive, and the multiset of a sum is the convolution of the pieces'
+  multisets.
+  - Checked: direct = convolution on 3 random rank-6 sums and 6 pairs. One further sum fell outside the screen's
+    range (exponent 16, D^y above the 2²⁴ cap).
+* **Pieces.**
+  - Rank 1: 2^a⟨u⟩, with W = 2M or W = M.
+  - Rank 2: 2^aH and 2^aA with any T; 2^a⟨u⟩ ⊥ 2^b⟨v⟩ with T = ⟨e₁ + e₂⟩.
+  - Scales a, b ≤ 4. 49 distinct even pieces per class; none gives an odd L_Q.
+  - Dynamic programming to rank 6, pruning exponent > 3 and log₂|D| > 72: 6,745 states.
+* **Result.** For each S₄ class there are **3,676 local −Q classes** on L_P patterns, and **none equals any of the
+  34 P classes**.
+* **The one assumption: rank ≤ 2 decomposition of pairs.**
+  - Proved when the scale-≥1 part is a single Jordan constituent (split off an F₂-vector or plane adapted to T,
+    and lift).
+  - For mixed scales, tested two ways:
+    1. All **464** classes from the global screen are reproduced (0 missing, both classes).
+    2. **160/160** random rank-6 pairs with T mixing scales and lying on L_P patterns have their directly
+       computed signature inside the local set.
+* **Conclusion.** Character t = 6 (V₁⁶ ⊕ V₇⁶ | V₆⁶) admits **no** even 3-modular rank-84 lattice with this S-action
+  and min 16: no S-equivariant 2-glue exists between any admissible L_P and any L_Q. This is unconditional for
+  W with e ≤ 13. For e = 14–15 it rests on the rank ≤ 2 decomposition, which is verified as above but not
+  proved for mixed scales.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
