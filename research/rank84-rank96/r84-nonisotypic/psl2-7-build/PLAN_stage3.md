@@ -306,17 +306,42 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   - Dynamic programming to rank 6, pruning exponent > 3 and log₂|D| > 72: 6,745 states.
 * **Result.** For each S₄ class there are **3,676 local −Q classes** on L_P patterns, and **none equals any of the
   34 P classes**.
-* **The one assumption: rank ≤ 2 decomposition of pairs.**
-  - Proved when the scale-≥1 part is a single Jordan constituent (split off an F₂-vector or plane adapted to T,
-    and lift).
-  - For mixed scales, tested two ways:
-    1. All **464** classes from the global screen are reproduced (0 missing, both classes).
-    2. **160/160** random rank-6 pairs with T mixing scales and lying on L_P patterns have their directly
-       computed signature inside the local set.
-* **Conclusion.** Character t = 6 (V₁⁶ ⊕ V₇⁶ | V₆⁶) admits **no** even 3-modular rank-84 lattice with this S-action
-  and min 16: no S-equivariant 2-glue exists between any admissible L_P and any L_Q. This is unconditional for
-  W with e ≤ 13. For e = 14–15 it rests on the rank ≤ 2 decomposition, which is verified as above but not
-  proved for mixed scales.
+* **Decomposition theorem (proved, `pairsplit.py`).** Every pair over ℤ₂ (M, γ = 2β integral, 2M ⊂ W ⊂ M,
+  T = W/2M ⊂ rad(γ mod 2)) is an orthogonal sum of the pieces above. No mixed-scale piece is needed.
+
+  *Proof.* Let 2^s be the smallest scale of M, V = M/2M, and B = (γ/2^s) mod 2, so B ≠ 0.
+  1. **Splitting step.** If K ⊂ M has rank ≤ 2 and B|K̄ is nondegenerate, then K is 2^s-modular, so M = K ⊥ K^⊥.
+     The projection π_K reduces mod 2 to the B-orthogonal projection π̄ onto K̄, which depends only on K̄.
+     Since 2M ⊂ W, the condition W = (W ∩ K) ⊥ (W ∩ K^⊥) is equivalent to π̄(T) ⊂ T, i.e.
+     T = (T ∩ K̄) ⊕ (T ∩ K̄^⊥).
+  2. **Lemma: such a K̄ exists.**
+     - (i) Some t ∈ T has B(t,t) = 1: take K̄ = ⟨t⟩.
+     - (ii) T is isotropic but B|_T ≠ 0: take t, t′ ∈ T with B(t,t′) = 1, and K̄ = ⟨t, t′⟩ ⊂ T.
+     - (iii) B|_T = 0 and some t ∈ T has B(t, ·) ≠ 0: take v with B(t,v) = 1 and K̄ = ⟨t, v⟩. Then
+       π̄(x) = B(x,v)·t for x ∈ T.
+     - (iv) B(T, V) = 0: any nondegenerate K̄ works, since π̄(T) = 0. This is always the case when s = 0,
+       because T ⊂ rad.
+  3. **Recursion.** K^⊥ is again such a pair of smaller rank: its T-part is T ∩ K̄^⊥, and its scales are ≥ s.
+  4. **Piece types.**
+     - Rank 1: 2^s⟨u⟩ with T-part 0, or K̄ when s ≥ 1.
+     - Even planes (cases ii, iii with B(v,v) = 0, and iv): 2^sH or 2^sA with any T-part.
+     - Odd planes arise only in case (iii) with B(v,v) = 1. Then T ∩ K̄ = ⟨t⟩ with t the isotropic vector of
+       I₂ ≅ ⟨u⟩ ⊥ ⟨v⟩, i.e. T = ⟨e₁ + e₂⟩.
+     - Scales are ≤ 4 by exp D(√2M) ≤ 2⁴. ∎
+
+  *Machine check of the proof.* The algorithm implementing it, with exact 2-adic verification of
+  modularity, projection integrality and π_K(W) ⊂ W at every step, was run on 300 random rank-6 pairs disguised
+  by random unimodular changes of basis. Results:
+  - Lemma cases used: (i) 387, (ii) 76, (iii) 111, (iv) 876.
+  - Pieces: 1,100 rank-1, 323 even planes, 27 odd planes with the isotropic line, and nothing else.
+
+  Earlier empirical checks agree with this: all 464 global classes are reproduced, and 160/160 random
+  mixed-scale pairs land in the local set.
+* **Conclusion (unconditional).** Character t = 6 (V₁⁶ ⊕ V₇⁶ | V₆⁶) admits **no** even 3-modular rank-84 lattice
+  with this PSL₂(7) action and min 16. For any admissible L_P (all 95) and any L_Q, at any determinant, no
+  S-equivariant 2-glue exists, under either identification of S.
+  - This rests on: the completeness of the 95 L_P (stage 3), the normal form L_Q = A6⊗W + X′⊗M (§5a), the
+    exponent bounds, and the invariant together with its exact computation (validated as above).
 
 ## 6. Steps, in order
 
