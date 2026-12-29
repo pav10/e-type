@@ -1,0 +1,29 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Q 100/2058 (557s)
+Q 200/2058 (1030s)
+Q 300/2058 (1532s)
+Q 400/2058 (2072s)
+Q 500/2058 (2651s)
+Q 600/2058 (3137s)
+Q 700/2058 (3625s)
+Q 800/2058 (4236s)
+Q 900/2058 (4753s)
+Q 1000/2058 (5222s)
+Q 1100/2058 (5688s)
+Q 1200/2058 (6172s)
+Q 1300/2058 (6700s)
+Q 1400/2058 (7170s)
+Q 1500/2058 (7615s)
+Q 1600/2058 (8044s)
+Q 1700/2058 (8492s)
+Q 1800/2058 (8869s)
+Q 1900/2058 (10081s)
+Q 2000/2058 (11888s)
+pairs x classes: 89480; survive signature screen: 0 on 0 L_P

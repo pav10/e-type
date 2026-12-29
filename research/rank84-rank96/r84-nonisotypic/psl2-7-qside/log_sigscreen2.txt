@@ -1,0 +1,46 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Q 100/5858 (132s)
+Q 200/5858 (249s)
+Q 300/5858 (372s)
+Q 400/5858 (492s)
+Q 500/5858 (621s)
+Q 600/5858 (746s)
+Q 700/5858 (871s)
+Q 800/5858 (990s)
+Q 900/5858 (1145s)
+Q 1000/5858 (1301s)
+Q 1100/5858 (1462s)
+Q 1200/5858 (1617s)
+Q 1300/5858 (1780s)
+Q 1400/5858 (1953s)
+Q 1500/5858 (2108s)
+Q 1600/5858 (2259s)
+Q 1700/5858 (2420s)
+Q 1800/5858 (2578s)
+Q 1900/5858 (2724s)
+Q 2000/5858 (2877s)
+Q 2100/5858 (3044s)
+Q 2200/5858 (3225s)
+Q 2300/5858 (3399s)
+Q 2400/5858 (3570s)
+Q 2500/5858 (3743s)
+Q 2600/5858 (3927s)
+Q 2700/5858 (4109s)
+Q 2800/5858 (4277s)
+Q 2900/5858 (4461s)
+Q 3000/5858 (4638s)
+Q 3100/5858 (4802s)
+Q 3200/5858 (4972s)
+Q 3300/5858 (5156s)
+Q 3400/5858 (5545s)
+Q 3500/5858 (6206s)
+Q 3600/5858 (6824s)
+Q 3700/5858 (7401s)
+Q 3800/5858 (7992s)

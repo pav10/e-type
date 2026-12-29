@@ -1,0 +1,6 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 4000000000 bytes, maximum size set to 4000002048
+  D_P^y = [8, 8, 8, 8, 2, 2, 2, 2, 2, 2, 2, 2]: 6 Hecke generators; D_Q^y = [8, 8, 8, 8, 2, 2, 2, 2, 2, 2, 2, 2]
+   generator 1: 0 self-consistent images (of 1048576)
+   after generator 1: 0 partial anti-isometries
+(5,0) match 0 S4-class 0: 0 S-anti-isometries (18s)

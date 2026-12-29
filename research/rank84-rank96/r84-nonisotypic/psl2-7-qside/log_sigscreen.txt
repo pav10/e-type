@@ -1,0 +1,100 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+
+P 5,2: 18 signatures
+P 5,4: 18 signatures
+P 5,3: 18 signatures
+P 5,1: 18 signatures
+P 5,0: 18 signatures
+P 4,52: 18 signatures
+P 4,2: 24 signatures
+P 4,7: 32 signatures
+P 4,12: 24 signatures
+P 4,10: 24 signatures
+P 4,24: 32 signatures
+P 4,16: 24 signatures
+P 4,25: 32 signatures
+P 4,43: 24 signatures
+P 4,46: 24 signatures
+P 4,45: 24 signatures
+P 4,47: 24 signatures
+P 4,58: 32 signatures
+P 4,78: 32 signatures
+P 4,80: 32 signatures
+P 4,81: 32 signatures
+P 4,5: 32 signatures
+P 4,6: 32 signatures
+P 4,21: 32 signatures
+P 4,57: 32 signatures
+P 4,50: 24 signatures
+P 4,63: 32 signatures
+P 4,51: 24 signatures
+P 4,72: 24 signatures
+P 4,29: 24 signatures
+P 4,73: 24 signatures
+P 4,48: 24 signatures
+P 4,54: 14 signatures
+P 4,28: 32 signatures
+P 4,71: 24 signatures
+P 4,49: 24 signatures
+P 4,30: 32 signatures
+P 4,39: 24 signatures
+P 4,42: 24 signatures
+P 4,65: 32 signatures
+P 4,69: 32 signatures
+P 4,77: 32 signatures
+P 4,82: 32 signatures
+P 4,79: 32 signatures
+P 4,83: 32 signatures
+P 4,53: 24 signatures
+P 4,75: 24 signatures
+P 4,27: 32 signatures
+P 4,64: 32 signatures
+P 4,1: 32 signatures
+P 4,4: 32 signatures
+P 4,9: 32 signatures
+P 4,11: 32 signatures
+P 4,13: 32 signatures
+P 4,15: 32 signatures
+P 4,17: 32 signatures
+P 4,18: 32 signatures
+P 4,20: 32 signatures
+P 4,22: 32 signatures
+P 4,23: 32 signatures
+P 4,26: 32 signatures
+P 4,32: 32 signatures
+P 4,35: 32 signatures
+P 4,34: 32 signatures
+P 4,37: 32 signatures
+P 4,56: 32 signatures
+P 4,61: 32 signatures
+P 4,59: 32 signatures
+P 4,60: 32 signatures
+P 4,62: 32 signatures
+P 4,68: 32 signatures
+P 4,86: 32 signatures
+P 4,67: 32 signatures
+P 4,41: 24 signatures
+P 4,76: 32 signatures
+P 4,74: 32 signatures
+P 4,89: 24 signatures
+P 4,70: 32 signatures
+P 4,0: 32 signatures
+P 4,14: 32 signatures
+P 4,3: 32 signatures
+P 4,31: 32 signatures
+P 4,33: 32 signatures
+P 4,36: 32 signatures
+P 4,84: 32 signatures
+P 4,85: 32 signatures
+P 4,87: 32 signatures
+Q 100/6358 (1470s)
+Q 200/6358 (2140s)
+Q 300/6358 (3327s)
+Q 400/6358 (4386s)
+Q 500/6358 (5443s)

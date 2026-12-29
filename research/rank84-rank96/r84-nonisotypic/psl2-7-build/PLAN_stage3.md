@@ -247,6 +247,44 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
   - Screen each complete L₂ = L_P ⊕ L_Q + graph by LLL.
   - Only the survivors go on to the 7-glue, where the mixed (2,7) classes give strong pruning.
 
+## 5g. 2-adic signature invariant (`psl2-7-qside/sigscreen.py`, `antiiso.py`)
+
+* **Invariant.** The 2-glue is the graph of an S-equivariant anti-isometry X: D(L_P)₂ → D(L_Q)₂. Both are full,
+  since |D_P|₂ = |D_Q|₂ and L is 2-unimodular. X maps y-fixed elements to y-fixed elements, and
+  q(Xv) = −q(v) and b(Xv, s·Xv) = −b(v, s·v) for all s ∈ S. Since b(v, s·v) depends only on ⟨y⟩s⟨y⟩, the
+  **signature** of v is sig(v) = (16q(v) mod 32, 16b(v, s·v) mod 16 for s ∈ DREPS). Its multiset over D^y must be
+  the same for D_P and for −D_Q.
+* **Implementation.** All of D^y is enumerated in chunks of 2²⁰ (|D^y| = 2²⁰ for (5,0)). The forms are
+  16b(v, A_s v) = vᵀB₁₆A_s v mod 16, with no reduction needed because b(v, d_j g_j) ∈ ℤ, and B₁₆ is reduced mod 32.
+  Matmuls are in float64 and exact, since all entries are < 32.
+* **Validation.**
+  - The values agree with a direct lattice computation (lift v to L^#, check y·v − v ∈ L, use the true group
+    elements) on 60 of 60 random elements.
+  - A float overflow in the first version changed one P hash (86 of 87 unchanged); fixed by reducing B₁₆ mod 32.
+* **(5,0) match 0.**
+  - P has 18 signature classes; −Q has 30, for both S₄ classes. 14 of the P signatures never occur on −Q.
+  - The difference is at the double cosets of 23, 26, 29, 64, 65 and 77: there b(v, s·v) ∈ ½ℤ on P, while Q
+    also takes ¼ and ¾.
+  - The 2-torsion and 4-torsion subgroups do *not* separate the two sides; only the full D^y does.
+  - For datum 4 the "P stays in ½ℤ" pattern fails, so there is no one-line theorem: the screen is the proof.
+* **Result (complete for e ≤ 13).** The screen covers all 44,740 matches × 2 S₄ identifications = **89,480**,
+  over 6,358 distinct Q sides, none deferred as too large, in about 3.5 h on 4 cores.
+  **0 survive.**
+  - The −Q sides give 464 signature classes.
+  - All 95 L_P, including the 8 still unmatched, give 34 classes.
+  - **The two sets are disjoint.** So no L_P can be 2-glued S-equivariantly to any L_Q from the e ≤ 13
+    enumeration, under either identification.
+* **What is still open for t = 6.**
+  - Q sides whose W has e = 14 or 15. These are needed for the 8 unmatched L_P, and also for the matched ones
+    through other (e, k) with the same |D_Q|₂.
+  - The signature depends only on the 2-adic data (W ⊗ ℤ₂ ⊂ M ⊗ ℤ₂, β) and on the S₄ class, not on the global
+    W. So a **local enumeration** of 2-adic pairs settles the whole character: rank-6 Jordan forms under the
+    exponent bounds, × subspaces W/2M ⊂ M/2M with β(W, M) ⊂ ℤ, × 2 classes. It is finite, needs no minimum
+    condition, and gives a superset of all global L_Q.
+  - If none of these local classes is among the 34 P classes, t = 6 is dead.
+* Data: `data_assembly/sigs_P.json`, `sigs_P_unmatched.json`, `sigs_Q.json` (hash per Q side and class),
+  `sigscreen.json`.
+
 ## 6. Steps, in order
 
 1. **(done, §5a)** Verify the V₆ lattice types at 2, 3 and 7 explicitly (A₆, A₆*, X′, …), and the L_Q normal form (C10–C13),
