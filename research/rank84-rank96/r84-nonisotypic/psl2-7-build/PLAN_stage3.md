@@ -337,11 +337,19 @@ the glue modules are sums of the simples 3, 3̄ (2) and 1 (7).
 
   Earlier empirical checks agree with this: all 464 global classes are reproduced, and 160/160 random
   mixed-scale pairs land in the local set.
-* **Conclusion (unconditional).** Character t = 6 (V₁⁶ ⊕ V₇⁶ | V₆⁶) admits **no** even 3-modular rank-84 lattice
-  with this PSL₂(7) action and min 16. For any admissible L_P (all 95) and any L_Q, at any determinant, no
-  S-equivariant 2-glue exists, under either identification of S.
-  - This rests on: the completeness of the 95 L_P (stage 3), the normal form L_Q = A6⊗W + X′⊗M (§5a), the
-    exponent bounds, and the invariant together with its exact computation (validated as above).
+* **Conclusion: correction (30 Dec).**
+  - **What was wrong.** The signature screen was complete only relative to the 95 L_P. Those come from the
+    t = 6 datum list, which is **incomplete**: the exponent-8 runs for t = 6 covered only ρ ≤ 3 (PLAN_k0). So
+    "unconditional" was wrong.
+  - **What replaces it** (PLAN_nonEtype §1):
+    1. **Theorem E2.** For a = 0, D(L_Q)₂ is 2-elementary. This is verified exactly by `psl2-7-qside/glue_exponent.py`.
+    2. **Hermite.** E2 forces e − k ≤ 6, while Hermite forces e ≥ 9 and e ≥ 2k + 3. Together these leave only
+       k = 3, e = 9.
+    3. **Emptiness.** No rank-6 W with min 8 and det 2⁹·27 exists (§5b).
+  - So t = 6 is excluded with **no datum list and no L_P list**.
+  - The same argument excludes t = 2, 3 and 4.
+  - The signature machinery (§5g, §5h) stays valid as a tool, but it is no longer needed for k = 0.
+  - E2 also shows that none of the 95 stored L_P, whose D₂ has exponent 8, can occur at all.
 
 ## 6. Steps, in order
 

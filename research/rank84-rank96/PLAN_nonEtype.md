@@ -1,0 +1,131 @@
+# PLAN_nonEtype — a certifiable non-E-type lattice of rank < 100 (30 Dec 2026)
+
+Goal: a lattice X of rank n < 100 with min(X)·min(X*) > n, constructed so that the minima are **proved** by
+algebra plus small computations — never "a Gram matrix whose minimum takes months to confirm". Planning round
+by the planning model; verification notes added by the session.
+
+## 0. Headline
+
+1. **Theorem E2 (verified).** For characters with a = 0, the χ₆ part has 2-elementary 2-glue. With Hermite's
+   bound this excludes all four k = 0 PSL₂(7) characters (t = 2, 3, 4, 6), with no datum list and no stage-3 list.
+2. **Correction.** The earlier "t = 6 closed unconditionally" relied on the incomplete t = 6 datum list
+   (ρ ≤ 3 only). E2 replaces that argument.
+3. **PSL₂(7) should be finished as an exclusion theorem, not used to construct.** A rank-84 lattice with
+   |S| = 168 cannot be certified on 4 cores / 15 GB (§3).
+4. **Best target by certifiability: extremal 5-modular, n = 64, min 18.** Certificate design T (§2.1) needs
+   rigorous enumeration only to norm 8–10, plus exhibited counts of short vectors.
+5. **Honest prior.** Every witness below rank 100 is a packing-density record by 6–25 %. No route is above a few
+   percent. The plan makes every failure a theorem and every success cheap to certify.
+
+## 1. Theorem E2 and the k = 0 characters
+
+**E2.** Let L be a ℤS-lattice, unimodular at 2, with character (t, 0, b, d, k), and L_Q = L ∩ V₆ᵇ. Then
+2·L_Q^# ⊂ L_Q at 2. Hence D(L_Q)₂ ≅ Γ₂ ≅ D(L_P)₂ is 2-elementary, and |Γ₂| ≤ 2^{6b}.
+
+*Proof.* There is z ∈ ℤ₍₂₎S with ρ₆(z) = 2, ρ₇(z) = 0 and ρ₁(z) = 0; χ₈ has 2-defect zero, so multiplying by
+the principal-block idempotent also kills V₈. Then z·l = 2π_Q(l) ∈ L ∩ V_Q = L_Q, and π_Q(L) = L_Q^# at 2. ∎
+
+*Verification (session).* `r84-nonisotypic/psl2-7-qside/glue_exponent.py`, exact, both S₄ classes:
+(2·I₆, 0, 0) is in the ℤ₍₂₎-span of {(ρ₆(g), ρ₇(g), 1)} (coefficient denominator 7), and (I₆, 0, 0) is not
+(denominator 14). Planner's control: permutation lattices give exponent 2 when a = 0, and ℤ/4 once χ₃ is present.
+
+**Corollary.** For k = 0 the characters are (t, 0, t, 12 − t, 0) and r = t. Write L_Q = A₆⊗W + X′⊗M with
+2M ⊂ W ⊂ M, [M:W] = 2^k, e = v₂(det W). Then:
+- |D(L_Q)₂| = 2^{6e−6k}, so E2 gives **e − k ≤ r**;
+- the odd part of det W is 3^{b₁}, with b₁ ≤ r/2 by the symmetry L ↦ √3L*, and 7 ∤ det W;
+- Hermite applies with min W ≥ 8 and min_β M ≥ 4.
+
+| t | constraints | verdict |
+|---|---|---|
+| 2 | e ≥ 4 and e ≥ 2k + 2, but e ≤ k + 2 | excluded |
+| 3 | e ≥ 7, but e ≤ 6 | excluded |
+| 4 | e ≥ 7 ⇒ k ≥ 3, but e ≥ 2k + 3 and e ≤ k + 4 ⇒ k ≤ 1 | excluded |
+| 6 | only k = 3, e = 9 remains; no rank-6 W with min 8 and det 2⁹·27 exists (wenum, §5b of PLAN_stage3) | excluded |
+
+The session rechecked the arithmetic by hand.
+
+**Still to re-verify before writing up:**
+- the normal form and the order formula (PLAN_stage3 §5a);
+- the 7-adic argument for 7 ∤ det W;
+- an independent rerun showing that e = 9 is empty.
+
+## 2. Target choice by certifiability
+
+**Design T ("theta plus counts").** Write θ_L = θ_ext + Σ aᵢfᵢ, with aᵢ = #{norm 2i} ≥ 0. Rigorous
+enumeration fixes a₁ = … = a_j = 0. Exhibited counts N_j, obtained cheaply with group orbits, give one-sided
+bounds that close the LP. The radius still needing rigorous enumeration is in the "Norm needed" column (float
+LP; exact certificate is step A1).
+
+| Target | Norm needed | Feasibility on 4 cores |
+|---|---|---|
+| n = 64, ℓ = 5, min 18 | 10 (with N₁₈), 8 (with N₁₈₋₂₂) | **feasible**: rank-64 enumeration near GH, hours to days |
+| n = 72, ℓ = 5, min 20 | 10–12 | borderline, core-months |
+| n = 84, ℓ = 3, min 16 | 8–10 | no: about 10¹⁵ nodes |
+| n = 96, ℓ = 1, min 10 | 4–6 | no |
+| n = 56 or 72, ℓ = 23 | — | no certificate: the theta test is vacuous |
+
+Counts need |G| ≳ 10³ to hold the orbit representatives of 2.1·10¹⁰ minimal vectors.
+
+**Other certificate types.**
+- Ideal and Hermitian norm bounds are capped (dead ends 5, 8).
+- Construction D loses determinant. For 7 copies of K₁₂ it gives det 2⁶⁰·3⁴²; route C is a one-day kill test.
+- Mordell–Weil lattices: no certificate for min(L*).
+- Glue cosets: rank-72 closest-vector problems, so not a certificate.
+
+## 3. The PSL₂(7) programme
+
+- **Certification is infeasible.** Direct enumeration to norm 14 in rank 84 is out of reach by more than 2³⁰.
+  Design T would need core-years plus about 7·10⁸ orbits.
+- **Value as exclusion: high and cheap.** E2 and the glue-exponent table turn each character into a Hermite or
+  small-enumeration problem on multiplicity lattices.
+- **Steps.**
+  - P1: write up the k = 0 exclusion.
+  - P2: k > 0 characters. For a = 0, E2 holds with b = t + k and 7ᵏ | det W, which gives finite W lists
+    (wenum2). For a > 0, the χ₃ part has glue exponent 4, and 8 jointly with χ₆.
+  - P3: the same for U₃(3) and PGL₂(7).
+  - Then stop.
+
+## 4. Routes, ranked by (chance) × (certifiability)
+
+| Route | What it is | Certificate | Chance | If it fails |
+|---|---|---|---|---|
+| **A** | n = 64, ℓ = 5: classification of G-lattices by multiplicity lattices, for non-isotypic characters of groups with \|G\| ≥ 10³ | design T | ≤ 2 % | theorem: no extremal lattice with these symmetries |
+| B | n = 64, order 17: Hermitian neighbour hill-climb (mass 10⁴⁰) | design T, marginal (\|G\| = 34) | < 1 % | — |
+| C | provable-distance constructions (Construction D, Turyn-type) | free | < 1 % | one-day theorem that the family is capped |
+| D | n = 72, ℓ = 5, by A's method | design T, borderline | < 1 % | exclusions |
+
+**Start with A.**
+
+## 5. Route A: what to prove before searching
+
+- **A-T1.** Exact certificate lemma: a₁ = … = a₅ = 0 together with N₁₈ ≥ 21 281 280 000 ⇒ min 18.
+- **A-T2.** Glue-exponent theorem for any (G, p), giving |Γ_p| ≤ p^{c·rank}.
+- **A-T3.** Normal form Σ X_h ⊗ N_h. Multiplicity lattices have small rank, so Kitaoka gives
+  min(X ⊗ N) = min X · min N.
+- **A-T4.** Kills by Hermite, the split-vector bound, and design restrictions.
+- **A-T5.** Dual symmetry L ↦ √5L*.
+
+## 6. Steps (all checkpointed per item)
+
+| Step | Script | What it does | Cost |
+|---|---|---|---|
+| P1 | `glue_exponent.py` (done: the E2 check) | E2 | done |
+| P1b | `k0_exclusion.py` | Hermite table + wenum rerun | 1 min |
+| P1c | `check_95.py` | the old L_P list against E2 | 10 min |
+| P2 | `kpos_qside.py` | k > 0 characters | hours |
+| A1 | `theta_certificate.py` | exact Farkas certificates; validate on K₁₂, Leech, P₄₈, Γ₇₂ | minutes |
+| A2 | `enum_calibrate.py` | node counts at norms 8 and 10 in rank 64 | 1 day |
+| A3 | `glue_exp_generic` | exponent tables for groups with \|G\| ≥ 10³ from `results/r64g_*` | minutes |
+| A4 | `mult_lattice_screen.py` | dead / finite list per character | hours |
+| A5 | `mult_lattice_build.py` | candidates + LLL/BKZ kill | hours to days |
+| A6 | `certify64.py` | enumeration to norm 8–10, orbit counts, certificate, dual | days |
+| C1 | `constrD_bound.py` | route C cap | 1 day |
+
+**Stop rule.** If A4 kills every character with |G| ≥ 10³, record the theorem and run C1. Route B only if A2
+shows the norm-10 enumeration takes under a week.
+
+## 7. Flags
+
+- The design-T radii come from a float LP; exact certificates are step A1.
+- Enumeration costs are estimates until A2 measures them.
+- Exhibiting all 2.1·10¹⁰ minimal vectors by orbit closure is untested.
