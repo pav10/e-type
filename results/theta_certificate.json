@@ -1,0 +1,1306 @@
+{
+ "64_5_32_18_18": [
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  }
+ ],
+ "64_5_32_18_18_modular": [
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    18,
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  }
+ ],
+ "72_5_36_20_20": [
+  {
+   "J": 9,
+   "enum_norm": 18,
+   "exhibited_norms": [],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 9,
+   "enum_norm": 18,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 9,
+   "enum_norm": 18,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 9,
+   "enum_norm": 18,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 8,
+   "enum_norm": 16,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "not certified",
+   "free": 13,
+   "targets": 14
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 15,
+   "targets": 16
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    20
+   ],
+   "status": "not certified",
+   "free": 15,
+   "targets": 16
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    20,
+    22
+   ],
+   "status": "not certified",
+   "free": 15,
+   "targets": 16
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    20,
+    22,
+    24
+   ],
+   "status": "not certified",
+   "free": 15,
+   "targets": 16
+  }
+ ],
+ "84_3_42_16_16": [
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 7,
+   "enum_norm": 14,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 0
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 6,
+   "enum_norm": 12,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 1,
+   "targets": 2
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 5,
+   "enum_norm": 10,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 3,
+   "targets": 4
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "not certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 4,
+   "enum_norm": 8,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "certified",
+   "free": 5,
+   "targets": 6
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 3,
+   "enum_norm": 6,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 7,
+   "targets": 8
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 2,
+   "enum_norm": 4,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 9,
+   "targets": 10
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    16
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    16,
+    18
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  },
+  {
+   "J": 1,
+   "enum_norm": 2,
+   "exhibited_norms": [
+    16,
+    18,
+    20
+   ],
+   "status": "not certified",
+   "free": 11,
+   "targets": 12
+  }
+ ]
+}
