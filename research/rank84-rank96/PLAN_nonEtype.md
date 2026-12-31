@@ -181,3 +181,31 @@ Full table: results/a4_screen.md. Code: gap/a3_chars64.g, gap/a3_cexp.g, gap/a3_
 - **What is left is structural.** 2 590 of the survivors contain 1-dimensional constituents, i.e. a part on which a large perfect normal subgroup acts trivially.
   - Their glue exponents need module-level bounds, such as coinvariants H_0(N, ·), or explicit groups with abelian subgroups (a Klein four-group would give c = 4).
   - About 108 survivors (15 isotypic) need multiplicity-lattice classification or explicit construction (A5).
+
+
+## A5a (31 Dec 2026): the 136 survivors without 1-dimensional constituents
+
+Code: gap/a5_iso.g, gap/a5_fusrun.g, gap/a5_e8span.g, scripts/a5_iso_screen.py. Data: routeA/a5_{iso,fus}.txt.gz, routeA/a5_left136.json.
+
+- **Theorem M (multiplicity lattices).**
+  - Setting: H ≤ Aut(L), and W is a rational constituent of V|_H with Schur index 1 and End field K.
+  - Hypothesis: the image of ℤ_pH on W is End_{O_p}(X_p) for every p ("W globally irreducible").
+  - Conclusion: by Morita, L ∩ V_S = X ⊗_O N on the W-isotypic component, where N has O-rank m.
+  - Split vectors then give min(L_S)·min(L_S^#) ≤ (R/[K:K₀]²)·γ'(X)²·γ'(N)², with R = |d_K| for K imaginary quadratic.
+  - The component lemma supplies the lower bound 64.8/c_S².
+- **Sufficient condition from characters** (fails at ramified primes):
+  - at unramified p: the Galois conjugates of ψ stay irreducible mod p and pairwise distinct;
+  - at ramified p: O_p must lie in the image, which the central characters can certify.
+  - For 2.U4(2) the central characters only reach ℤ + 30·O. So the condition is instead proved exactly by gap/a5_e8span.g:
+    - 2.U4(2) is the derived group of C_{W(E8)}(ω);
+    - the ℤ-span of its 51 840 matrices on E8 equals End_{ℤ[ω]}(E8), with index 1.
+- **Corollary (E8 family).** Suppose some 2.U4(2) ≤ Aut(L) acts on a component through m copies of its faithful rational 8, and the component has glue exponent c. Then γ_{2m}²·c² ≥ 21.6.
+  - This kills all 32 survivors of (3×2.U4(2)):2, 2×2.U4(2).2, 2.U4(2).2 and 2.(A4×U4(2)). Either m = 8 with c = 1, or m = 4 with c = 2 from the central involution.
+- **Left: 104 characters.**
+  - **Quaternionic or absolutely irreducible single modules:**
+    - the 64 of 2^{1+6}_-.U4(2)(.2) and 3×…;
+    - the 2×32 of 2.M12 and of 2.(A6×A6).2²;
+    - the 2.M12.2 variants.
+    - Under global irreducibility each is one lattice up to similarity, so one explicit γ' computation each (an upper bound by BKZ suffices).
+  - **Small "almost trivial" parts:** (3×U4(2)):2 (48), (D10×2.(A5×A5).2).2 (30), 2^{4+6}:(A5×3):2 and 3^4.A6.D8 (60 + 2×2), 2^{1+6}_-.2^4.A5.
+    - These are rank-2 or rank-4 pieces on which a large perfect subgroup acts trivially. The obstruction is the same as for the 2 590 survivors with 1-dimensional constituents: the glue exponent of the fixed part.
