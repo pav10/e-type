@@ -129,3 +129,35 @@ shows the norm-10 enumeration takes under a week.
 - The design-T radii come from a float LP; exact certificates are step A1.
 - Enumeration costs are estimates until A2 measures them.
 - Exhibiting all 2.1·10¹⁰ minimal vectors by orbit closure is untested.
+
+
+## A1/A2 results (31 Dec 2026)
+
+**A1 (scripts/theta_certificate.py, results/theta_certificate.json), exact, Farkas-verified.**
+- Validation: the extremal theta series is unique and reproduces the kissing numbers 21 281 280 000 (64/5), 119 421 161 244 (84/3), 756 (K12).
+- Certificate C(J; counts): if L and L' have no vectors of norm <= 2J (rigorous enumeration) and the exhibited counts hold, then min L = min L' = 18.
+
+| target | enumerate to norm | counts to exhibit at norm |
+|---|---|---|
+| 64/5 min 18 | 16 | none |
+| | 10-14 | 18 |
+| | 8 | 18, 20, 22 |
+| | <= 6 | not enough |
+| 72/5 min 20 | 12 | 20 |
+| | 10 | 20, 22 |
+| 84/3 min 16 | 14 | none |
+| | 10 | 16 |
+| | 8 | 16, 18, 20 |
+
+- Modularity (L ≅ L', so a_j = b_j) does not lower any radius, but it halves the work: only L needs enumerating.
+
+**A2 (scripts/enum_calibrate.py, scripts/enum_rate.py, results/enum_calibrate.json).**
+- Rigorous fplll enumeration on a random genus member (BKZ-30) took 17 s to norm 6 and 689 s to norm 8.
+- These agree with the Gaussian-heuristic node estimate (about 1e8 nodes/s on one core).
+- Extrapolated single-core times: norm 10 about 4.7 h (about 1.2 h on 4 cores), norm 12 about 3.4 days.
+
+**Consequence for route A.** A candidate is certifiable in a few hours if we either
+- enumerate to norm 10 and exhibit the 21 281 280 000 minimal vectors as orbits, which needs |Aut| >= 10^5 or so, so that the orbit-stabiliser count is a short list; or
+- enumerate to norm 8 and exhibit the counts at norms 18, 20 and 22 (6.7e12 at norm 22), which needs a large group.
+
+So the group requirement in A4 is not only heuristic: it is what makes the certificate cheap.

@@ -1,0 +1,6 @@
+{"lattice": "64/5 genus member: 8 x (A4 + sqrt5*A4^*), 150 random 2-neighbour steps (seed 1), LLL + BKZ-30 (fplll, Gram interface)",
+ "measured": {"norm6": {"seconds": 17.4, "nodes": 859819340, "GH_estimate_both_signs": 1.68e9},
+              "norm8": {"seconds": 688.5, "GH_estimate_both_signs": 7.27e10}},
+ "rate_estimate_nodes_per_second_both_signs": 1.0e8,
+ "extrapolated": {"norm10": {"GH_estimate": 1.77e12, "seconds_single_core": 17000}, "norm12": {"GH_estimate": 3.0e13, "seconds_single_core": 290000}},
+ "note": "Extremal lattice has min 18 so its BKZ profile is at least as good; automorphisms reduce further."}
