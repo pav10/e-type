@@ -182,3 +182,37 @@ Since Γ ∩ W_107 = 0, Γ is the graph of φ ∈ Hom_G(U, W_107) for a submodul
 - 2×2.M12: 1.
 
 Files: `gap/a6_d10_mod5.g` (test), `gap/a6_d10_mod5_run.g` (driver), `gap/a6_d10_mod5_control.g`, `scripts/a6_d10_mod5_prep.py`, `results/a6_d10_mod5.txt`.
+
+## (3×U4(2)):2 family: coupled 2-/3-adic gluing (31 Dec 2026) — 8 → 0
+
+**The 8 characters.** All are 20 + 15 + 15 + 10 + 2·2, with c = 36, 24, 24, 72, 72. All c are prime to 5, so the glue lives at 2 and 3 only. V_S may be the isotypic 2·irr 3.
+
+**Data.**
+- Lattices and the full Brauer layers of D_{i,p} = L_i^#/L_i (p = 2, 3) for irr 10–13, 15, 16, with sign twists applied explicitly (`gap/a6_u42_glue.g`).
+- Composition factors are identified with library Brauer characters by their values on p-regular classes.
+- Checks: every module reproduces the library decomposition matrix (10 mod 3 = [2, 7], 11 mod 3 = [1, 8], 12 mod 3 = [4, 6], …).
+
+**Test** (`scripts/a6_u42_glue.py`). A Lagrangian Γ_p with Γ_p ∩ D_i = 0 and π_i(Γ_p) = D_i needs, for each type t:
+- Σ_i B_i[t] even;
+- 2B_i[t] ≤ Σ_j B_j[t].
+
+The 10-dim constituent (irr 7/8) and the 2·irr 3 are unknowns, bounded by v_p(c)·Br(ψ mod p).
+
+**Result: 0 of 8,192 admissible tuples (1 024 per character) is locally glueable.**
+
+The obstruction is plain type uniqueness, present in every admissible lattice:
+- irr 10/11:
+  - D_2 ⊇ the 8- and 6-dim mod-2 factors;
+  - D_3 = the 14-dim mod-3 factor.
+- irr 12/13: D_2 ⊇ the 14-dim mod-2 factor.
+- irr 15/16: D_3 ⊇ mod-3 factor 5.
+
+None of these factors occurs in any other constituent of these characters. A factor unique to component i cannot lie in a Γ with Γ ∩ D_i = 0 that maps onto D_i.
+
+**The (3×U4(2)):2 family (48 characters) is eliminated.**
+
+**Overall: the 136 group goes 89 → 49 → 29 → 19 → 11.** What is left:
+- 2^{1+6}_-.2^4.A5: 5;
+- 2.(A6×A6).2²: 3;
+- 3^4.A6.D8: 2;
+- 2×2.M12: 1.

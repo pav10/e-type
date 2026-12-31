@@ -245,3 +245,10 @@ See results/a6_lattice_graph.md.
 - None of the remaining 10 D10 characters admits a glue; the obstruction is isotropy, a square-class condition over F_5.
 - The D10 family is eliminated. 136 group: 29 → 19.
 - Same method next for (3×U4(2)):2 (8 left) and the remaining small families.
+
+## A6d (31 Dec 2026): (3×U4(2)):2 coupled gluing
+
+- Exact Brauer layers of the discriminant modules at 2 and 3.
+- Every admissible component lattice carries a mod-p factor that occurs in no other constituent, so no Lagrangian glue exists.
+- The family is eliminated. 136 group: 19 → 11.
+- Remaining: 2^{1+6}_-.2^4.A5 (5), 2.(A6×A6).2² (3), 3^4.A6.D8 (2), 2×2.M12 (1).
