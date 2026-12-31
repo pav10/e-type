@@ -209,3 +209,13 @@ Code: gap/a5_iso.g, gap/a5_fusrun.g, gap/a5_e8span.g, scripts/a5_iso_screen.py. 
     - Under global irreducibility each is one lattice up to similarity, so one explicit γ' computation each (an upper bound by BKZ suffices).
   - **Small "almost trivial" parts:** (3×U4(2)):2 (48), (D10×2.(A5×A5).2).2 (30), 2^{4+6}:(A5×3):2 and 3^4.A6.D8 (60 + 2×2), 2^{1+6}_-.2^4.A5.
     - These are rank-2 or rank-4 pieces on which a large perfect subgroup acts trivially. The obstruction is the same as for the 2 590 survivors with 1-dimensional constituents: the glue exponent of the fixed part.
+
+## A5b (31 Dec 2026): mod-5 form obstructions
+
+See results/a5_mod5.md.
+- **Theorem Q (orthogonal submodule).** The quotients L/5L^# and L^#/L are 32-dimensional orthogonal F_5 G-modules. So symplectic simples occur with even multiplicity, non-self-dual simples pair with their duals, and the Brauer characters are Frobenius-stable.
+- **Q+ (plus type, forced by the genus).**
+- **Clifford–Frobenius.** Kills the 2^{1+6}_-.U4(2) family.
+- **Symplectic single modules.** Kills the 2.(A6×A6).2² indicator −1 cases.
+- **Result:** 104 → 89.
+- **Next tool:** a lattice-graph bound for multi-component cases. It depends only on c_5 = 1, using L^# ∩ V_S = (L_S at p ≠ 5, L_S^# at 5).
