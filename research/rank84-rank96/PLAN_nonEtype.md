@@ -232,3 +232,9 @@ See results/a6_lattice_graph.md.
   - Extend to c_5 > 1, where M'_5 runs over the intermediate 5-adic lattices; this is needed for the D10 family.
   - Build explicit groups for 2^{1+6}_-.2^4.A5 and 2.(A6×A6).2².
   - Apply the 2- and 3-modular existence test to the 2 590 survivors with 1-dimensional constituents.
+
+## A6b (31 Dec 2026): D10 coupled gluing
+
+- (D10×2.(A5×A5).2).2 is realised explicitly (icosians × ℚ(ζ5)), with all constituent lattices built.
+- Local glue analysis: 2-adic composition-factor argument (16 kills) plus 5-adic factor-level conditions (4 kills). 30 → 10.
+- 136 group: 49 → 29. See results/a6_lattice_graph.md.

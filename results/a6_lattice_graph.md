@@ -109,3 +109,38 @@ If no pair (N, λ) passes, the character is impossible.
 - The single-component bound is structurally too weak here: with c_5 = 5, the 5-glue lets the dual side be large.
 - Killing (or building) these needs the coupled 5-adic glue between components.
 - That coupling is a finite, explicit problem, because every component's lattice is now known up to the listed classes and scalars.
+
+## D10 family: coupled local gluing (31 Dec 2026) — 30 → 10
+
+**Setting.**
+- L ⊇ ⊕ L_i, and the glue Γ = ⊕_p Γ_p ⊂ ⊕ D_i with D_i = L_i^#/L_i.
+- Every Γ_p is G-invariant, isotropic, and has Γ_p ∩ D_i = 0 (this is L ∩ V_i = L_i).
+- For p ≠ 5: Γ_p is Lagrangian and π_i(Γ_p) = D_{i,p}.
+- For p = 5: Γ_5 is elementary (c_5 = 5 kills π_i(Γ)), and Γ⊥/Γ ≅ F_5^32.
+
+**Module data** (from the explicit modules, MeatAxe):
+- Mod 2: every constituent is irreducible, with types A = {67, 68, 26, 27}, B = {69, 70}, C = {103, 105}, D = {104, 106}, E = {107}.
+- Mod 3: all 11 constituents are irreducible and pairwise distinct.
+- Mod 5: there are 8 absolutely irreducible 4-dimensional factors, with duals 3↔4 and 5↔6. Every constituent is multiplicity-free.
+- Every admissible L_i is p-modular or unimodular at 2 and 3, so D_{i,p} ∈ {0, L_i^#/pL_i^#}.
+
+**Argument.**
+1. **3-adic:** all D_{i,3} = 0. A type unique to component i would have to embed in ⊕_{j≠i} D_j.
+2. **2-adic:** D_{26,2} and D_{27,2} are ≅ A for every admissible lattice. So A must also occur in another component's D_2, and the characters with 69/70 (type B) die. That is 16 characters.
+3. **5-adic** (necessary, factor level). Write ε_i for the factors of E_i = π_i(Γ) and γ for the factors of Γ. Then:
+   - Y_i ⊆ ε_i ⊆ X_i*, where X = factors of D/5D, Y = factors of 5D, and D[5] ≅ (D/5D)^*;
+   - ε_i ≤ γ ≤ Σ_{j≠i} ε_j;
+   - dim Γ = (Σ dim D_i − 32)/2;
+   - Br(L^#/L) = Σ Br(D_i) − γ − γ*, with each factor counted between 0 and 2 times.
+
+   This kills 1566, 1573, 1578 and 1586.
+
+**Checks.** The factor sets agree with the Smith invariants (4|X| = a+b, 4|Y| = b) on all 564 admissible lattices.
+
+**Left (10):** 1564, 1565, 1571, 1572, 1579, 1580, 1585, 1587, 1588, 1593.
+
+**Next.** Module-level 5-adic test: actual submodules E_i between 5D_i and D_i[5], G-maps between them, and isotropy over F_5 (square-class conditions).
+
+Files: `gap/a6_d10_glue5.g`, `scripts/a6_d10_adm.py`, `scripts/a6_d10_glue.py`, `routeA/a6_d10_{mods.g,xy.txt,adm.json}`.
+
+**Overall: the 136 group goes 89 → 49 → 29.**
