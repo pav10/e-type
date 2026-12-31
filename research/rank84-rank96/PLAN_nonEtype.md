@@ -238,3 +238,10 @@ See results/a6_lattice_graph.md.
 - (D10×2.(A5×A5).2).2 is realised explicitly (icosians × ℚ(ζ5)), with all constituent lattices built.
 - Local glue analysis: 2-adic composition-factor argument (16 kills) plus 5-adic factor-level conditions (4 kills). 30 → 10.
 - 136 group: 49 → 29. See results/a6_lattice_graph.md.
+
+## A6c (31 Dec 2026): D10 module-level 5-glue
+
+- Exhaustive module-level 5-adic gluing test, with a positive control (N⊗ℤ²).
+- None of the remaining 10 D10 characters admits a glue; the obstruction is isotropy, a square-class condition over F_5.
+- The D10 family is eliminated. 136 group: 29 → 19.
+- Same method next for (3×U4(2)):2 (8 left) and the remaining small families.

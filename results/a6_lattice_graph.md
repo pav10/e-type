@@ -144,3 +144,41 @@ If no pair (N, λ) passes, the character is impossible.
 Files: `gap/a6_d10_glue5.g`, `scripts/a6_d10_adm.py`, `scripts/a6_d10_glue.py`, `routeA/a6_d10_{mods.g,xy.txt,adm.json}`.
 
 **Overall: the 136 group goes 89 → 49 → 29.**
+
+## D10 family: module-level 5-adic gluing (31 Dec 2026) — 10 → 0
+
+**Exact formulation.** For each component, with L_i = (ℤ^d, λFN):
+- W_i = D_i[5] = (L+5L^#)^#/L and V_i = D_i/5D_i;
+- the perfect pairing P_i(w, v) = 5·wAvᵀ mod 5;
+- μ_i: V_i → W_i, multiplication by 5 (its image is 5D_i);
+- the form on W_i, b_i(w, w') = P_i(w, ι w').
+
+The 5-glue Γ ⊂ ⊕W_i exists if and only if there is a G-submodule Γ with:
+- Γ ∩ W_i = 0 for every i;
+- Γ isotropic;
+- μ(Γ^{⊥'}) ⊆ Γ (equivalent to Γ⊥/Γ elementary);
+- Σ dim D_i − 2 dim Γ = 32.
+
+Since Γ ∩ W_107 = 0, Γ is the graph of φ ∈ Hom_G(U, W_107) for a submodule U ⊂ ⊕_{j≠107} W_j.
+
+**Search.** Exhaustive: all submodules U (MeatAxe), full Hom bases, every coefficient vector, over every admissible tuple left by the 2- and 3-adic filters (128 or 256 per character).
+
+**Positive control.** L = N ⊗ ℤ² ⊃ N(5) ⊕ N(5), whose glue is the graph of φ with φ² = −1, for 8 cases (67, 26, 106 at several scalings).
+- The glue is found every time.
+- A wrong target is rejected every time.
+
+**Result: none of the 10 is glueable.**
+- Failure stages, e.g. for 1564: no U of the right dimension (80 tuples), U misses 5D_j (32), Hom = 0 (100), and every remaining φ (2 780) is not isotropic.
+- The final obstruction is always isotropy, i.e. a square-class condition on the invariant forms over F_5.
+- Two independent runs (different MeatAxe randomness) agree.
+
+**The whole D10 family (30 characters) is impossible.**
+
+**Overall: the 136 group goes 89 → 49 → 29 → 19.** What is left:
+- (3×U4(2)):2: 8;
+- 2^{1+6}_-.2^4.A5: 5;
+- 2.(A6×A6).2²: 3;
+- 3^4.A6.D8: 2;
+- 2×2.M12: 1.
+
+Files: `gap/a6_d10_mod5.g` (test), `gap/a6_d10_mod5_run.g` (driver), `gap/a6_d10_mod5_control.g`, `scripts/a6_d10_mod5_prep.py`, `results/a6_d10_mod5.txt`.
