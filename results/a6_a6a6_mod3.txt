@@ -1,0 +1,12 @@
+twisted_iso_table := [ [ false, false, false, false, false, false ], 
+  [ false, false, false, false, false, false ], 
+  [ false, false, false, false, false, false ], 
+  [ false, false, false, false, false, false ], 
+  [ false, false, false, false, false, false ], 
+  [ false, false, false, false, false, false ] ];
+untwisted_iso_table := [ [ true, false, false, false, false, false ], 
+  [ false, true, false, false, false, false ], 
+  [ false, false, true, false, false, false ], 
+  [ false, false, false, true, false, false ], 
+  [ false, false, false, false, true, false ], 
+  [ false, false, false, false, false, true ] ];

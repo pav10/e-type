@@ -258,3 +258,11 @@ See results/a6_lattice_graph.md.
 - Built explicitly. Suz's extension is the Sp4(3)-twisted one.
 - Theorem G on the 32 (c = 2) kills 4 of 5, with no admissible lattice. 4612 (2·32, isotypic) remains.
 - 136 group: 11 → 7.
+
+## A6f (31 Dec 2026): 2.(A6xA6).2^2
+
+- G is built in Spin(12).
+- 4521 = 24 + 25 survives Theorem G but dies by local glue: no 5-glue (distinct irreducible reductions); 2-depth ≤ 1 (no isomorphism mod 4 with the ε-twist); no 3-glue (no class reduces mod 3 to an ε-twisted class).
+- 3080 ~ 4522 (isotypic) remain.
+- 136 group: 7 → 6.
+- Next: an isotypic (M_2(Q)) method for 3080/4522 and 4612, or the 3^4.A6.D8 / 2x2.M12 families.

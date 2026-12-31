@@ -247,3 +247,35 @@ None of these factors occurs in any other constituent of these characters. A fac
 - 3^4.A6.D8: 2;
 - 2×2.M12: 1;
 - 2^{1+6}_-.2^4.A5: 1 (4612).
+
+## 2.(A6×A6).2² (31 Dec 2026): 3 → 2, and 4521 eliminated by local glue
+
+**Group.**
+- G is the preimage in Spin(12) of the stabiliser (A6×A6):2² < A12 of a 6|6 partition.
+- It is built on the 32-dimensional half-spin module of Cl(12) over F_17 (`gap/a6_a6a6_build.g`). The table matches the library's.
+- The faithful rational 32s (irr 24 and 25 = 24⊗ε) each occur once in the coset module of an index-1440 subgroup.
+
+**The characters.**
+- 3080 = 2·24 and 4522 = 2·25 are isotypic. Twisting by ε maps one to the other, so they are a single case. Theorem G does not apply.
+- 4521 = 24 + 25, with glue exponent c = 5400 = 2³3³5² on each component.
+
+**Theorem G does not kill 4521.** Every one of the 6 lattice classes (local counts 1, 6, 1 at p = 2, 3, 5) admits scalings with min L_S = min M′ = 20.
+
+**Local glue analysis** (`scripts/a6_a6a6_glue.py`, `gap/a6_a6a6_mod3.g`). All steps are exact.
+
+1. **p = 5.** There is one lattice class, so 24 mod 5 and 25 mod 5 are irreducible, and they differ on 5-regular classes. Hence there is no 5-glue. Also D_{i,5} = N/5^kN is homogeneous. Then |L^#/L| = 5³² forces D_{A,5} = (Z/5)³² and D_{B,5} = 0. The dual condition becomes exact: L^#∩V_A = L_A + (L_A^#)_5 must have min ≥ 18/5. This is stronger than G′, and it kills, for example, D = (Z/5)³² with min 20 (min M′ = 4/5).
+   - Twisting L by ε swaps 24 and 25, so we may take A = 24.
+   - The 25-lattices are the 24-lattices with action ερ.
+   - After all this, 1158 configurations remain.
+2. **p = 2.** There is one class, so D_{i,2} = N/2^kN. Hom_G(N/4N, N^ε/4N) is cyclic and contains no map that is invertible mod 2. Since a p ≠ 5 glue is the graph of a G-isomorphism D_{A,p} → D_{B,p}, **the 2-adic depth is ≤ 1**.
+3. **p = 3.** If D_3 has 32 cyclic factors, then N ⊆ 3N^# locally and D_3/3D_3 ≅ N^#/3N^#, the mod-3 reduction of a lattice class. **None of the six classes reduces mod 3 to an ε-twist of any class.** The untwisted table is the identity, and ε swaps two of the four 8-dimensional factors.
+4. **Combining.** All 232 configurations of 2-depth ≤ 1 have 32 cyclic 3-factors and die by step 3. All others have 2-depth ≥ 2 and die by step 2. In particular, the 48 3-unimodular configurations have 2-depth ≥ 3.
+
+**4521 is impossible.**
+
+**136 group: 89 → 49 → 29 → 19 → 11 → 7 → 6.** What is left:
+- isotypic: 3080 ~ 4522 (2·32 of 2.(A6×A6).2²) and 4612 (2·32 of 2^{1+6}_-.2^4.A5);
+- 3^4.A6.D8: 2;
+- 2×2.M12: 1.
+
+The two isotypic families need an M_2(ℚ) treatment. Steps 2 and 3 do not transfer, since there is no ε-twist between equal constituents.
