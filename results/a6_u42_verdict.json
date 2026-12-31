@@ -1,0 +1,1774 @@
+{
+"killed": [
+407,
+419,
+547,
+559,
+934,
+946,
+1074,
+1086,
+1243,
+1250,
+1254,
+1255,
+1259,
+1284,
+1291,
+1295,
+1299,
+1300,
+1325,
+1332,
+1336,
+1337,
+1341,
+1366,
+1373,
+1377,
+1381,
+1382,
+1417,
+1421,
+1438,
+1442,
+1477,
+1481,
+1498,
+1502,
+1529,
+1537,
+1548,
+1556
+],
+"verdicts": {
+"403": [
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"407": [
+[
+16,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"415": [
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"419": [
+[
+16,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"543": [
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"547": [
+[
+16,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"555": [
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"559": [
+[
+16,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"934": [
+[
+15,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"938": [
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"946": [
+[
+15,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"950": [
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+12,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"1074": [
+[
+15,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"1078": [
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+10,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"1086": [
+[
+15,
+20,
+9,
+4,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"1090": [
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+13,
+15,
+24,
+6,
+"alive",
+[
+"lambda=1/93312 min=32 minM'=32"
+]
+],
+[
+11,
+15,
+24,
+12,
+"alive",
+[
+"lambda=1/1119744 min=30 minM'=30"
+]
+]
+],
+"1243": [
+[
+17,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1250": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1254": [
+[
+17,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1255": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+72,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1259": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+3,
+2,
+144,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1284": [
+[
+17,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1291": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1295": [
+[
+17,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1299": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+3,
+2,
+144,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1300": [
+[
+17,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+72,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1325": [
+[
+18,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1332": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1336": [
+[
+18,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1337": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+72,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1341": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+3,
+2,
+144,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1366": [
+[
+18,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1373": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1377": [
+[
+18,
+20,
+9,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1381": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+8,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+3,
+2,
+144,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1382": [
+[
+18,
+20,
+3,
+12,
+"KILL",
+[
+"empty p-adic range at [2, 3]",
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+],
+[
+9,
+12,
+12,
+6,
+"KILL",
+[
+"empty p-adic range at [3]",
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+72,
+2,
+"alive",
+[
+"lambda=1/167961600 min=24 minM'=24"
+]
+]
+],
+"1417": [
+[
+19,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+4,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1421": [
+[
+19,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+5,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1438": [
+[
+19,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+4,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1442": [
+[
+19,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+5,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1477": [
+[
+20,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+4,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1481": [
+[
+20,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+16,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+5,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1498": [
+[
+20,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+4,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1502": [
+[
+20,
+24,
+9,
+16,
+"KILL",
+[
+"empty p-adic range at [2]"
+]
+],
+[
+15,
+20,
+36,
+4,
+"alive",
+[
+"lambda=1/559872 min=18 minM'=18"
+]
+],
+[
+9,
+12,
+36,
+6,
+"alive",
+[
+"lambda=1/777600 min=32 minM'=32"
+]
+],
+[
+5,
+6,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+3,
+2,
+9,
+2,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+]
+],
+"1529": [
+[
+23,
+30,
+3,
+34,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1537": [
+[
+23,
+30,
+3,
+34,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1548": [
+[
+24,
+30,
+3,
+34,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+16,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+],
+"1556": [
+[
+24,
+30,
+3,
+34,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+15,
+20,
+4,
+4,
+"KILL",
+[
+"empty p-adic range at [3]"
+]
+]
+]
+}
+}

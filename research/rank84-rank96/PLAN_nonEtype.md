@@ -219,3 +219,16 @@ See results/a5_mod5.md.
 - **Symplectic single modules.** Kills the 2.(A6×A6).2² indicator −1 cases.
 - **Result:** 104 → 89.
 - **Next tool:** a lattice-graph bound for multi-component cases. It depends only on c_5 = 1, using L^# ∩ V_S = (L_S at p ≠ 5, L_S^# at 5).
+
+## A6 (31 Dec 2026): lattice-graph bound
+
+See results/a6_lattice_graph.md.
+- **Theorem G.** For a multiplicity-one, absolutely irreducible component V_S with c_5 = 1:
+  - L_S = (N, λF), with N from the finite H-lattice graph and λ restricted by v_p(c) and by integrality and evenness;
+  - min L_S ≥ 18 and min(L_S + 5-part of L_S^#) ≥ 18/5;
+  - in particular, if c_p = 1 for some p ≠ 5, a p-modular invariant lattice must exist.
+- **Result.** (3×U4(2)):2 goes from 48 to 8, so the 136 group goes from 89 to 49.
+- **Next.**
+  - Extend to c_5 > 1, where M'_5 runs over the intermediate 5-adic lattices; this is needed for the D10 family.
+  - Build explicit groups for 2^{1+6}_-.2^4.A5 and 2.(A6×A6).2².
+  - Apply the 2- and 3-modular existence test to the 2 590 survivors with 1-dimensional constituents.
