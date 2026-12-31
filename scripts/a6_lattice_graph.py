@@ -57,7 +57,7 @@ def evaluate(rec):
     for vals in itertools.product(*[range(rng[p][0], rng[p][1]+1) for p in ps]):
         lam = Fr(1)
         for p, v in zip(ps, vals): lam *= Fr(p)**v
-        v5 = dict(zip(ps, vals))[5]
+        v5 = (e, dict(zip(ps, vals))[5])
         if v5 not in Mmin: continue
         if any((lam*FN[i][j]).denominator != 1 for i in range(n) for j in range(n)): continue
         if any((lam*FN[i][i]) % 2 for i in range(n)): continue
@@ -99,26 +99,29 @@ def minima(rec):
         FN = frmat(rec['FN']); n = len(FN)
         mN, wN = exact_min(FN)
         Mm = {}
-        for v5, B in rec['Mp']:
+        for ent in rec['Mp']:
+            e, v5, B = ent if len(ent) == 3 else (0,) + tuple(ent)
             B = [r for r in frmat(B) if any(r)]; assert len(B) == n
-            Mm[int(v5)] = exact_min(matmul(matmul(B, FN), tr(B)))[0]
+            Mm[(int(e), int(v5))] = exact_min(matmul(matmul(B, FN), tr(B)))[0]
         _cache[key] = (FN, mN, Mm)
     return _cache[key]
 
 def lattice_survives(rec, c):
-    """True iff some admissible lambda satisfies all conditions of Theorem G (c_5 must be 1)."""
-    assert c % 5 != 0
+    """True iff some admissible lambda satisfies all conditions of Theorem G.  For e = v_5(c) > 0 the dual condition
+    is applied to L_S + 5^e L_S^# (contained in L^# cap V_S), and v_5(lambda) <= 1 + e + v_5(FN^-1)."""
     FN, mN, Mm = minima(rec); n = len(FN)
+    e = vp(c, 5)
+    if not any(k[0] == e for k in Mm): raise ValueError('no export for e=%d' % e)
     rng = {}
     for p, a, b in rec['vs']:
         p, a, b = int(p), int(a), int(b)
-        rng[p] = (-a, 1 + b) if p == 5 else (-a, vp(c, p) + b)
+        rng[p] = (-a, 1 + e + b) if p == 5 else (-a, vp(c, p) + b)
     ps = sorted(rng)
     if any(rng[p][0] > rng[p][1] for p in ps): return False, 'empty p-adic range at ' + str([p for p in ps if rng[p][0] > rng[p][1]])
     for vals in itertools.product(*[range(rng[p][0], rng[p][1] + 1) for p in ps]):
         lam = Fr(1)
         for p, v in zip(ps, vals): lam *= Fr(p) ** v
-        v5 = dict(zip(ps, vals))[5]
+        v5 = (e, dict(zip(ps, vals))[5])
         if any((lam * x).denominator != 1 for r in FN for x in r): continue
         if any((lam * FN[i][i]) % 2 for i in range(n)): continue
         if lam * mN >= 18 and lam * Mm[v5] >= Fr(18, 5):
@@ -136,7 +139,7 @@ def run_family(lat_path, c_path, prefix, out_json):
         verdict = []
         for k, c, d, m in zip(cons, cs, degs, mults):
             tag = prefix + str(k)
-            if m != 1 or tag not in recs or c % 5 == 0: continue
+            if m != 1 or tag not in recs or vp(c, 5) > 1: continue
             surv = [lattice_survives(r, c) for r in recs[tag]]
             killed = not any(s for s, _ in surv)
             verdict.append([k, d, c, len(surv), 'KILL' if killed else 'alive',
@@ -152,5 +155,8 @@ if __name__ == '__main__':
     if sys.argv[1] == '--u42':
         R = 'research/rank84-rank96/routeA/'
         run_family(R + 'a6_u42_lattices.jsonl.gz', R + 'a6_u42_c.txt', 'u42_', 'results/a6_u42_verdict.json')
+    elif sys.argv[1] == '--d10':
+        R = 'research/rank84-rank96/routeA/'
+        run_family(R + 'a6_d10_lattices.jsonl.gz', R + 'a6_d10_c.txt', 'd10_', 'results/a6_d10_verdict.json')
     else:
         main_old()

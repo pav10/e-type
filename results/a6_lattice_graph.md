@@ -74,3 +74,38 @@ If no pair (N, λ) passes, the character is impossible.
 - 3^4.A6.D8 (2), 2×2.M12 (1) and 2.(A6×A6).2² (3).
 
 **Subgroup sweep with Theorem Q (`a5_qsub` over the A4 survivors):** finished. It added no kills beyond direct Q.
+
+## Extension to v_5(c) = e > 0, and the D10 family (31 Dec 2026)
+
+**Theorem G′.**
+- M' = L^# ∩ V_S contains L_S, and it also contains c·π_S(L^#) = c·L_S^#. Hence M' ⊇ L_S + 5^e·L_S^# at 5.
+- min is antitone, so survival needs λ·min_F(N + 5^e·λ^{-1}N^#) ≥ 18/5.
+- From 5M' ⊂ L_S: v_5(λ) ≤ 1 + e + v_5(FN^{-1}).
+- For e = 0 this is Theorem G. The u42 verdict is unchanged: 40/48.
+
+**The group.**
+- (D10×2.(A5×A5).2).2 is realised as the index-2 subgroup of (5:4 on ℚ(ζ5)) × (W(H4)·⟨Galois twist⟩ on the icosian ring), of order 288 000.
+- `TransformingPermutationsCharacterTables` matches it with the library table.
+
+**Modules.**
+- All 11 constituents (32; 16 ×4; 8 ×6) are built as ℤG-lattices:
+  - R8 (icosians) for 67/68;
+  - R4⊗R8 for 103/104;
+  - index-120 coset modules for 69/70;
+  - products of built constituents for 105/106, 26/27 and 107.
+- Isotypic parts are cut out by kernels of small class sums.
+- Invariant lattices (all homothety classes): 2 for each 8, 4 for each 16, 20 for the 32. Only the 5-adic graph is non-trivial.
+
+**Result: 0 of 30 killed.**
+- The witnesses are not marginal:
+
+  | constituent | λ | min L_S | min M' |
+  |---|---|---|---|
+  | 107 | 3 | 48 | 24 |
+  | 16s | 5 | 40 | 4 |
+  | 67–70 (5·icosian E8) | 5 | 20 | 4 |
+  | 26/27 | 10 | 20 | 20 |
+
+- The single-component bound is structurally too weak here: with c_5 = 5, the 5-glue lets the dual side be large.
+- Killing (or building) these needs the coupled 5-adic glue between components.
+- That coupling is a finite, explicit problem, because every component's lattice is now known up to the listed classes and scalars.
