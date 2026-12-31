@@ -252,3 +252,9 @@ See results/a6_lattice_graph.md.
 - Every admissible component lattice carries a mod-p factor that occurs in no other constituent, so no Lagrangian glue exists.
 - The family is eliminated. 136 group: 19 → 11.
 - Remaining: 2^{1+6}_-.2^4.A5 (5), 2.(A6×A6).2² (3), 3^4.A6.D8 (2), 2×2.M12 (1).
+
+## A6e (31 Dec 2026): 2^{1+6}_-.2^4.A5
+
+- Built explicitly. Suz's extension is the Sp4(3)-twisted one.
+- Theorem G on the 32 (c = 2) kills 4 of 5, with no admissible lattice. 4612 (2·32, isotypic) remains.
+- 136 group: 11 → 7.

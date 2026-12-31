@@ -1,0 +1,142 @@
+{
+"killed": [
+4604,
+4605,
+4610,
+4611
+],
+"verdicts": {
+"4604": [
+[
+56,
+32,
+2,
+144,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+46,
+16,
+4,
+15,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+25,
+10,
+32,
+10,
+"alive",
+[
+"lambda=1/1179648 min=32 minM'=32"
+]
+]
+],
+"4605": [
+[
+56,
+32,
+2,
+144,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+46,
+16,
+4,
+15,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+25,
+10,
+32,
+10,
+"alive",
+[
+"lambda=1/1179648 min=32 minM'=32"
+]
+]
+],
+"4610": [
+[
+56,
+32,
+2,
+144,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+47,
+16,
+4,
+15,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+25,
+10,
+32,
+10,
+"alive",
+[
+"lambda=1/1179648 min=32 minM'=32"
+]
+]
+],
+"4611": [
+[
+56,
+32,
+2,
+144,
+"KILL",
+[
+"empty p-adic range at [2]",
+"no admissible lambda meets the minima"
+]
+],
+[
+47,
+16,
+4,
+15,
+"KILL",
+[
+"no admissible lambda meets the minima"
+]
+],
+[
+25,
+10,
+32,
+10,
+"alive",
+[
+"lambda=1/1179648 min=32 minM'=32"
+]
+]
+]
+}
+}

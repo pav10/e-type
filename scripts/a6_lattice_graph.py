@@ -155,6 +155,9 @@ if __name__ == '__main__':
     if sys.argv[1] == '--u42':
         R = 'research/rank84-rank96/routeA/'
         run_family(R + 'a6_u42_lattices.jsonl.gz', R + 'a6_u42_c.txt', 'u42_', 'results/a6_u42_verdict.json')
+    elif sys.argv[1] == '--e2':
+        R = 'research/rank84-rank96/routeA/'
+        run_family(R + 'a6_e2_lattices.jsonl.gz', R + 'a6_e2_c.txt', 'e2_', 'results/a6_e2_verdict.json')
     elif sys.argv[1] == '--d10':
         R = 'research/rank84-rank96/routeA/'
         run_family(R + 'a6_d10_lattices.jsonl.gz', R + 'a6_d10_c.txt', 'd10_', 'results/a6_d10_verdict.json')

@@ -216,3 +216,34 @@ None of these factors occurs in any other constituent of these characters. A fac
 - 2.(A6×A6).2²: 3;
 - 3^4.A6.D8: 2;
 - 2×2.M12: 1.
+
+## 2^{1+6}_-.2^4.A5 (31 Dec 2026) — 5 → 1
+
+**Group.**
+- G is built explicitly (`gap/a6_e2_build.g`). E = 2^{1+6}_- = Q8∘D8∘D8 acts on F_3^8.
+- Its normaliser N = E.O6^-(2) in GL(8,3) comes from intertwiners for Aut(E).
+- The untwisted preimage of 2^4:A5 in N' does **not** match the library table.
+- The extension twisted by the Sp4(3) cocycle does. It is the fibre product with Sp4(3) modulo the diagonal centre, as a permutation group of degree 320.
+
+**Modules.**
+- Coset modules of index 32 for 46, 47 and 25.
+- The faithful 32 (irr 56, the smallest faithful representation) comes from an orbit of 960 pairs.
+- Lattice classes: 144 (32), 15 (16s), 10 (10), all from the 2-adic graph; one class each at 3 and 5.
+- Glue exponents: c(32) = 2, c(16) = 4, c(10) = c(6) = 32. The rational 6 is irr 2 + 3 or 14 + 15, a Galois pair over ℚ(√5).
+
+**Theorem G.**
+- No admissible lattice exists for the 32 (c = 2) or for the 16s (c = 4).
+- Best margin over all 218 / 58 integral, even, in-range scalings: min L_S = 40 but min M' = 8/5 < 18/5, a factor of 0.44.
+- **4604, 4605, 4610, 4611 are impossible.**
+
+**4612 (2·32, isotypic) remains.**
+- End = M_2(ℚ), so there is no glue exponent and Theorem G does not apply.
+- No local obstruction at 2: N⊗e1 ⊕ N^#⊗e2 with S = diag(1, 7) (hyperbolic over ℚ_2) is even and 2-adically unimodular.
+- At 3 and 5, ψ mod p is irreducible, so L_p = N_p ⊗ M_p.
+- It needs a Hermitian-type treatment over M_2(ℚ).
+
+**Overall: the 136 group goes 89 → 49 → 29 → 19 → 11 → 7.** What is left:
+- 2.(A6×A6).2²: 3;
+- 3^4.A6.D8: 2;
+- 2×2.M12: 1;
+- 2^{1+6}_-.2^4.A5: 1 (4612).
