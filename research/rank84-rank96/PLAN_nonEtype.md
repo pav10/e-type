@@ -161,3 +161,23 @@ shows the norm-10 enumeration takes under a week.
 - enumerate to norm 8 and exhibit the counts at norms 18, 20 and 22 (6.7e12 at norm 22), which needs a large group.
 
 So the group requirement in A4 is not only heuristic: it is what makes the certificate cheap.
+
+
+## A3/A4 results (31 Dec 2026): component screen
+
+Full table: results/a4_screen.md. Code: gap/a3_chars64.g, gap/a3_cexp.g, gap/a3_maxes.g, scripts/a4_screen.py. Data: research/rank84-rank96/routeA/.
+
+- **Lemma.** Split V by a G-stable set S of constituents, rank r. If an element of ℤG acts as c on V_S and as 0 on the rest, then c·(L∩V_S)^# ⊂ L*. Hence min·min# of L∩V_S is at least 64.8/c², and the case dies if γ_r² < 64.8/c².
+- **How c is bounded.**
+  - Exact at p when the mod-p reductions share no Brauer constituent: no glue, c_p = 1.
+  - Otherwise the p-part of the least c reachable by class sums of G, or by class sums of G times class sums of a subgroup H.
+  - The bound is weaker than the full group algebra. On PSL₂(7) it gives 14, where E2 gives 2.
+- **Run.** 837 library groups of order 10^5–10^13 and 10 575 faithful 64-dimensional characters with allowed element types.
+  - 5 739 are killed directly.
+  - 2 138 more are killed via subgroups: stored subgroup tables, and every cyclic subgroup through power maps.
+  - **2 698 survive**, in 25 groups: 2.(A6×A6).2² has 1797, (3×U4(2)):2 has 586, and the rest are 2- and 3-locals, 2.M12 and the 2^{1+6}_-.U4(2) family.
+  - 135 two- and three-local tables are not covered, because the character enumeration was truncated.
+  - Example of a full kill: U5(2), whose 44 + 20 are Brauer-disjoint at every prime, so L would split orthogonally with a rank-20 summand.
+- **What is left is structural.** 2 590 of the survivors contain 1-dimensional constituents, i.e. a part on which a large perfect normal subgroup acts trivially.
+  - Their glue exponents need module-level bounds, such as coinvariants H_0(N, ·), or explicit groups with abelian subgroups (a Klein four-group would give c = 4).
+  - About 108 survivors (15 isotypic) need multiplicity-lattice classification or explicit construction (A5).
