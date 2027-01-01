@@ -1,0 +1,14 @@
+LoadPackage("ctbllib");
+O := GO(-1, 6, 2); Print("|GO-(6,2)| = ", Size(O), "\n");
+vecs := Filtered(Elements(GF(2)^6), v -> not IsZero(v));
+ph := ActionHomomorphism(O, vecs, OnRight); P := Image(ph);
+P := Image(SmallerDegreePermutationRepresentation(P)); Print("U4(2).2 degree ", NrMovedPoints(P), "\n");
+D := DerivedSubgroup(P); n := NrMovedPoints(P);
+s3 := Group((n+1, n+2, n+3), (n+1, n+2));
+out := First(GeneratorsOfGroup(P), g -> not g in D);
+G := Group(Concatenation(GeneratorsOfGroup(D), [(n+1, n+2, n+3), out * (n+1, n+2)]));
+Print("|G| = ", Size(G), "\n");
+tG := CharacterTable(G); tL := CharacterTable("(3xU4(2)):2");
+trn := TransformingPermutationsCharacterTables(tG, tL); Print("table match: ", trn <> fail, "\n");
+PrintTo("/tmp/claude-0/s/163932664219/scratchpad/a9/g_3u42.g", "GGENS := ", GeneratorsOfGroup(G), ";\n");
+QUIT;

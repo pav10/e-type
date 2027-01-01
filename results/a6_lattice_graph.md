@@ -439,3 +439,30 @@ Setup: N = N₅₀, the unique class with γ′(N)² = 1 exactly (min N = 491520
 For 2.(A6×A6).2² every character is 7 linear + 25 + 32, with t₂ = t₃ = 1. So |H| ≤ 48 and the bound is ≤ 9.9.
 
 **589 left**, listed in `results/a7_glue_rank_survivors.json`. Next step: subgroup-sum exponents and p′-subgroup fixed dimensions, computed on concrete groups.
+
+### A7, subgroup level (1 Jan 2027)
+
+**Method** (`gap/a7_subgroup_bound.g`, with runs `gap/a7_run_*.g` on the concrete groups `routeA/a7_group_*.g` built by `gap/a7_build_*.g`). Both quantities are computed over all subgroup classes Q, from class distributions:
+- **Exponent:** e_S = gcd(c_S, |Q|) over Q ≤ K_S without fixed vectors on V_rest.
+- **t_p:** the minimum over p′-subgroups Q ≤ K_S of dim V_rest^Q.
+
+**Totals** (`scripts/a7_combine.py` → `results/a7_status.json`): **2232 of 2542 killed.**
+
+| group | characters | killed |
+|---|---|---|
+| 2.(A6×A6).2² | 1792 | 1792 |
+| 3^4.A6.D8 | 90 | 90 |
+| 2.U4(2).2 | 14 | 14 |
+| (3×U4(2)):2 | 526 | 312 |
+| 3^4:(M10×2) | 70 | 22 |
+| (3×2.U4(2)):2 | 12 | 2 |
+
+**310 left:**
+- (3×U4(2)):2: 214
+- 3^4:(M10×2): 48 (no concrete group yet; (3^4:M10)×2 and the index-2 subgroups of 3^4:CO4^-(3) don't match the library table)
+- 2^(4+6):(A5×3):2: 12
+- (3×2.U4(2)):2: 10
+- 2^(1+6)_−.2^4.A5: 8 (subgroup run in progress; 12264 subgroup classes)
+- the 2^6 groups and P50: 18
+
+The survivors are limited by 1-dim pieces whose exponent is bounded only by c (e.g. 72). For d = 1 the bound is exact: min B·min P^# = h², with h the order of the cyclic glue. Killing these needs the true module-level exponent (h ≤ 8), as was done for 3^4.A6.D8 in A6i.

@@ -6,18 +6,19 @@ def g2(n):
     if n in EX: return EX[n] ** (2 / n)
     if n == 24: return 16.0
     return (4 * (CE[n] + 1e-5) ** (2 / n)) ** 2
-C = collections.Counter(); K = collections.Counter(); best = {}
-survivors = []
-for line in open('results/a7_glue_rank.txt'):
-    i, t, out = line.strip().split('|', 2); out = ast.literal_eval(out)
-    C[t] += 1; bb = 1e99; arg = None
-    for S, d, c, res in out:
-        if d > 32: continue
-        logH = sum(kp * min(tq, d) * math.log(p) for p, kp, tq in res)
-        b = g2(d) * math.exp(2 * logH / d)
-        if b < bb: bb, arg = b, (S, d, c, res)
-    if bb < 64.8: K[t] += 1
-    else: survivors.append((int(i), t, bb, arg))
-for t in C: print(C[t], 'killed', K[t], t)
-print('total killed', sum(K.values()), 'of', sum(C.values()))
-import json; json.dump(survivors, open('results/a7_glue_rank_survivors.json', 'w'))
+if __name__ == '__main__':
+    C = collections.Counter(); K = collections.Counter(); best = {}
+    survivors = []
+    for line in open('results/a7_glue_rank.txt'):
+        i, t, out = line.strip().split('|', 2); out = ast.literal_eval(out)
+        C[t] += 1; bb = 1e99; arg = None
+        for S, d, c, res in out:
+            if d > 32: continue
+            logH = sum(kp * min(tq, d) * math.log(p) for p, kp, tq in res)
+            b = g2(d) * math.exp(2 * logH / d)
+            if b < bb: bb, arg = b, (S, d, c, res)
+        if bb < 64.8: K[t] += 1
+        else: survivors.append((int(i), t, bb, arg))
+    for t in C: print(C[t], 'killed', K[t], t)
+    print('total killed', sum(K.values()), 'of', sum(C.values()))
+    import json; json.dump(survivors, open('results/a7_glue_rank_survivors.json', 'w'))
