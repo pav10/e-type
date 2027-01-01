@@ -493,8 +493,8 @@ All 214 subgroup-level survivors of (3×U4(2)):2 are killed. Three new tools did
 
 **Reproduce:** `python3 scripts/a7_3u42_attack.py` → `results/a7_3u42_verdict.json`, 214/214, with no new exact computations needed from the stored exponents. How the kills split:
 - split criterion, d = 1: 72
-- split criterion, d = 2: 102
-- split criterion, d = 3–20: 36
+- split criterion, d = 2: 106
+- split criterion, d = 3–20: 32
 - binary check, d = 2: 4
 
 **Totals** (`scripts/a7_combine.py`): **2456 of 2542 killed; 86 left.**
