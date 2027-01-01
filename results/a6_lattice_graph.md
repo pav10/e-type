@@ -413,3 +413,29 @@ Setup: N = N₅₀, the unique class with γ′(N)² = 1 exactly (min N = 491520
 **Conclusion.** Theorem I gives min L·min L^# ≤ (4/3)·1·16 = 64/3 ≈ 21.3 < 64.8. **4612 is impossible.** This replaces the failed exponent-2 lemma: the right statement is about T₂ acting on the mod-2 reduction, for one well-chosen class.
 
 **The 136 group is now 1 → 0. All 136 characters without 1-dimensional constituents are eliminated.**
+
+## A7: characters with linear constituents (1 Jan 2027)
+
+**Working set.** The A4 survivors, minus the Theorem-Q kills, that contain a linear constituent: **2542 characters** (`scripts/a7_make_list.py` → `routeA/a7_lin_list.g`). 133 survivors have no linear constituent; the 136 group was eliminated in A5–A6. This list replaces the "2590" quoted earlier.
+
+**Glue-rank lemma (proved).**
+- *Setup.* Let V_S be a G-invariant sum of constituents with complement V_rest and d = dim V_S. Put B = L ∩ V_S and P = π_S(L). Let K_S be the kernel of the action on V_S.
+- *The basic bound.* Since L is integral, B ⊆ P ⊆ B^#. Hence min L·min L^# ≤ min B·min P^# ≤ γ_d²·|P/B|^{2/d}.
+- *The glue.* H = P/B ≅ π_rest(L)/(L∩V_rest) is killed by the central glue exponent c_S.
+- *K_S acts trivially on H:* (k−1)l ∈ L∩V_rest for k ∈ K_S.
+- *Composition factors.* H_p ⊆ p^{−k}A/A with k = v_p(c_S), and this has k layers each ≅ A/pA. So the composition factors of H_p are K_S-trivial factors of A/pA, taken at most k times. Therefore |H_p| ≤ p^{k·min(t_p, d)}, where t_p is the total dimension of the K_S-trivial Brauer constituents of χ_rest mod p.
+- *Bounding t_p without a Brauer table.* For any p′-subgroup Q ≤ K_S, taking Q-fixed points is exact, so t_p ≤ ⟨χ_rest|_Q, 1⟩. Cyclic Q can be read off the ordinary table.
+
+**Result** (`gap/a7_glue_rank.g` → `results/a7_glue_rank.txt`; `scripts/a7_glue_rank_bound.py`): **1953 of 2542 killed.**
+
+| group | characters | killed |
+|---|---|---|
+| 2.(A6×A6).2² | 1792 | all 1792 |
+| (3×U4(2)):2 | 526 | 124 |
+| 3^4:(M10×2) | 70 | 22 |
+| 3^4.A6.D8 | 90 | 10 |
+| 2.U4(2).2 | 14 | 5 |
+
+For 2.(A6×A6).2² every character is 7 linear + 25 + 32, with t₂ = t₃ = 1. So |H| ≤ 48 and the bound is ≤ 9.9.
+
+**589 left**, listed in `results/a7_glue_rank_survivors.json`. Next step: subgroup-sum exponents and p′-subgroup fixed dimensions, computed on concrete groups.
