@@ -466,3 +466,40 @@ For 2.(A6×A6).2² every character is 7 linear + 25 + 32, with t₂ = t₃ = 1. 
 - the 2^6 groups and P50: 18
 
 The survivors are limited by 1-dim pieces whose exponent is bounded only by c (e.g. 72). For d = 1 the bound is exact: min B·min P^# = h², with h the order of the cyclic glue. Killing these needs the true module-level exponent (h ≤ 8), as was done for 3^4.A6.D8 in A6i.
+
+### A7: (3×U4(2)):2 fully eliminated (1 Jan 2027)
+
+All 214 subgroup-level survivors of (3×U4(2)):2 are killed. Three new tools did it.
+
+**(1) Annihilator glue lemma** (`scripts/a7_gamma_glue.py`).
+- *Statement.* Let α ∈ ℤG kill V_rest. For l ∈ L, αl = α·π_S(l) lies in L ∩ V_S = B. So H = P/B is killed by J_S = Γ ∩ (End V_S ⊕ 0), where Γ is the image of ℤG in End V_S ⊕ End V_rest (one block per distinct constituent).
+- *Bound.* With m_S the least scalar in J_S, |H_p| ≤ p^{v_p(m_S)·min(t_p, d)}.
+- *Relation to earlier bounds.* m_S divides the central exponent c_S and the subgroup-sum exponent e_S. Checked on 1466 cases: no violations; strictly sharper in 1054.
+- *Computation.*
+  - Γ is computed p-adically by spinning, with HNF mod p^K. This is exact because |G|·(maximal order) ⊆ ℤG, with K = v_p(|G|) + 4.
+  - v_p is subadditive over partitions of V_rest (products of annihilators). So constituents with zero pairwise exponent are dropped before the exact computation.
+  - Integral forms of the 20 irreducibles come from `gap/a7_3u42_irrmats.g`.
+- The 502 exact exponents are stored in `results/a7_3u42_mexp.json`.
+
+**(2) 5-modular split criterion.**
+- *Setup.* L_p is unimodular for p ≠ 5, so P_p = B_p^#. Also 5L^# ⊆ L, so B ⊆ P^# = L^# ∩ V_S ⊆ B/5 with [P^#:B] = 5^j, j ≤ d.
+- *Consequence.* det B = 5^j·|H| and det P^# = 5^{−j}·|H|. Apply Hermite separately: min B ≥ 18 and min P^# ≥ 18/5 must both hold for one integer j.
+- *Effect.* For d = 1 this forces h ≥ 18 instead of h ≥ 9.
+- *Other groups.* On the existing data it also kills all 8 characters of 2^6:3.S6 and 2 more of (3×2.U4(2)):2.
+
+**(3) Order bound and binary check** for λ-isotypic V_S.
+- *Order bound.* (V_rest/A)^λ has a filtration whose pieces embed into (W/N)^λ. So |H_p| ≤ ∏_W max_N |(W/N)^λ|_p^{mult W}, computed over all p-local lattices N of each irreducible W (`gap/a7_3u42_modord.g` → `results/a7_3u42_modord.txt`).
+- *Binary check.* For d = 2 there is an exhaustive search over integral binary B with min ≥ 18, discriminant exponent dividing m_S, p-parts within the caps, and P^# = B + (B^#)_5 with min ≥ 18/5 (`scripts/a7_binary.py`). For m_S = 12 the only solution is B = 12·[[2,1],[1,3]] with H ≅ (ℤ/12)². The order bound |H_2| ≤ 8 rules it out, which killed the last four (420, 550, 951, 1081).
+
+**Reproduce:** `python3 scripts/a7_3u42_attack.py` → `results/a7_3u42_verdict.json`, 214/214, with no new exact computations needed from the stored exponents. How the kills split:
+- split criterion, d = 1: 72
+- split criterion, d = 2: 102
+- split criterion, d = 3–20: 36
+- binary check, d = 2: 4
+
+**Totals** (`scripts/a7_combine.py`): **2456 of 2542 killed; 86 left.**
+- 3^4:(M10×2): 48
+- 2^(4+6):(A5×3):2: 12
+- (3×2.U4(2)):2: 8
+- 2^(1+6)_−.2^4.A5: 8
+- 2^6.U4(2)(.2), 2^6:U4(2).2, P50: 10
