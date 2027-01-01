@@ -316,7 +316,8 @@ The two isotypic families need an M_2(ℚ) treatment. Steps 2 and 3 do not trans
 **4612 = 2·56 of 2^{1+6}_-.2^4.A5.**
 - q = 2, with 144 classes (γ′² from 1 to 16). At 3 and 5 there is one class, and the reductions are absolutely irreducible.
 - The BFS does not close within hours: level counts 1, 15, 155, 450, 879, 1017, 1585, 3006, 4897, ...
-- Over all ~12 000 lattices of composition length ≤ 8, the bound is ≤ 64/3 ≈ 21.3, a margin of 3×. The spread with respect to N₀ never exceeds 4 (`results/a6_iso_4612_spreads_partial.txt`).
+- Over the ≈ 7 500 lattices processed (all of composition length ≤ 7, part of 8), the bound is ≤ 64/3 ≈ 21.3, a margin of 3×. The spread with respect to N₀ never exceeds 4.
+- The committed file `results/a6_iso_4612_spreads_partial.txt` holds the 2 638 lattices of a rerun, with the same maxima.
 - **What would close it:** if every normalised L had exponent ≤ 2 over N₀⊕N₀, the spread would be ≤ 4, and the bound ≤ (4/3)·4·4 < 64.8 with no enumeration at all. Proving this needs a lifting-depth lemma for End_G(N₀/2^kN₀). Alternatively, the enumeration could be reduced modulo GL₂(ℤ₂).
 
 **136 group: … → 6 → 4.** What is left: 4612 (bound supported but not proved), 3^4.A6.D8 (2), 2×2.M12 (1).
