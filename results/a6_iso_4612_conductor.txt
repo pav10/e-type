@@ -1,0 +1,5 @@
+class m_c (classes with gamma'^2 <= 2; order as in routeA/a6_iso_4612_classes.json.gz)
+50 m_c = 3
+28 m_c = 3
+35 m_c = 3
+1 m_c = 2

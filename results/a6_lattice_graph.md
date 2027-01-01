@@ -376,3 +376,22 @@ Character: 20a + 20b + 12a + 12b, with constituents χ₃₁(+χ₃₃), χ₃�
 - **Bounds and certificate.** Hermite bounds are Cohn–Elkies Table 3 (+10⁻⁵). Certificate script: `scripts/a6_m12_kill.py`, output `results/a6_m12_verdict.json`.
 
 **The 136 group is now 2 → 1. Only 4612 is left** (2·56 of 2^{1+6}_−.2⁴.A₅, open; see A6h).
+
+### 4612: uniform conductor bound (1 Jan 2027)
+
+Scripts: `scripts/a6_iso_4612_conductor.py`, `scripts/a6_iso_4612_gamma.py` (classes exported by `gap/a6_iso_4612_export.g` to `routeA/a6_iso_4612_classes.json.gz`). Outputs: `results/a6_iso_4612_conductor.txt`, `results/a6_iso_4612_gamma.json`.
+
+- **Correction.** 4612 is 2·χ₅₆ with χ₅₆ of degree 32, not 56. The 5-adic determinant gives v₅(det S) − 2a = 1, which is not a contradiction.
+- **Lemma (proved).** Let Γ = image of ℤ₂G in End(N_c), and suppose 2^m·End(N_c) ⊆ Γ. Then for every G-lattice L, glued or not, L ⊇ 2^m·End(N_c)·L = 2^m N_c ⊗ Λ_out. Hence Λ_in ⊇ 2^m Λ_out and spread_c(L) ≤ 4^m. This is uniform and needs no enumeration.
+- **Computed m_c.** Four classes were computed; the other two γ′² = 2 classes (60, 62) were not, because each takes about 8 minutes.
+
+  | class | γ′² | m_c |
+  |---|---|---|
+  | 50 | 1 | 3 |
+  | 28 | 2 | 3 |
+  | 35 | 2 | 3 |
+  | 1 | 4 | 2 |
+
+  The γ′² distribution over the 144 classes is unchanged: 1:1, 2:4, 4:25, 6:20, 8:42, 9:10, 12:20, 16:22.
+- **Resulting bound:** min L·min L^# ≤ (4/3)·γ′²·4^m = 85.3 (class 50 or class 1) against the 64.8 needed. That is one power of 2 short.
+- **What would close it.** It is enough to exclude the extreme case Λ_in(N₅₀, L) = 8·Λ_out(N₅₀, L), i.e. spread exactly 64 at class 50. Every other spread at class 50 is ≤ 32, giving a bound ≤ 42.7. This is a finite question about Γ-submodules of (N₅₀/8N₅₀)² that generate over End(N₅₀) and contain no 4·(N₅₀ ⊗ w̄). The same question at class 1 (excluding spread 16) would also suffice.
