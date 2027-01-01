@@ -343,3 +343,17 @@ Script: `gap/a6_iso_4612_structure.g`; output: `results/a6_iso_4612_structure.tx
 - Even the best slice types (exponent 4) give a worst bound of 256/3 ≈ 85.3 > 64.8.
 
 **Status.** 4612 stays open. Theorem I plus purely local class data doesn't settle it. What is needed is input that depends on S (the binary form), or a sharper glue estimate than the sandwich.
+
+## A6i: 3^4.A6.D8, i.e. 4707 and 4753 (1 Jan 2027). Both killed.
+
+Character: χ₃₃ or χ₃₄ (degree 60, faithful), plus 2·χ₅. Here χ₅ is the 2-dim rep of D₈ inflated through K = ker χ₅ = 3⁴.A₆. G is built as the affine group 3⁴:CO₄⁻(3) (`gap/a6_3a6_build.g`); its table matches the library. Write W = 2·χ₅, B = L∩W, P = π_W(L), and let A be the 60-part.
+
+1. **Reduction to W.** c = 9, so L_p = A_p ⊥ B_p for p ≠ 3. We have min L ≤ min B and min L^# ≤ min (L^#∩W) = min P^#.
+2. **Theorem I for the pair B ⊆ P.** Take N = ℤ² with the D₈ action, or its sublattice D = {x ≡ y mod 2}. In both cases γ′(N)² = 1. The argument (pure tensors plus Hermite in dimension 2) gives min B·min P^# ≤ (4/3)·γ′(N)²·[Λ_out(N,P) : Λ_in(N,B)]. The index is a product of local indices:
+   - **p odd, p ≠ 3:** the class is unique, N/pN is abs. irreducible, and B_p = P_p. Index 1.
+   - **p = 3:** the index is |H|^{1/2}, where H = P/B. H embeds in (A⊗ℚ₃/A)^K because K acts trivially on W. The elementary divisors of [g−1 : g ∈ gens K] were computed for all 144 3-local classes of each 60 (`gap/a6_3a6_run.g`, `results/a6_3a6_glue3.txt`). **The exponent is always 3**, the group orders ranging over 3⁰, …, 3⁶. Hence H ≅ (N/3N)^a with a ≤ 2, and the index is ≤ 9.
+     - Pure O = 3⁴-theory can't give this. Writing f for a weight function on the nonidentity elements of O, the condition Σ_{z∉Y} f(z) = m for all 40 hyperplanes Y forces 27 | m. So the module computation is needed.
+   - **p = 2:** BFS over D₈-invariant lattices in ℚ₂⁴ up to GL₂(ℚ₂). It terminates with 8 lattices (`gap/a6_3a6_d8.g`). Min over the two classes of the spread: 1, 2, 1, 4. So s₂ ≤ 4.
+3. **Conclusion.** min L·min L^# ≤ (4/3)·4·9 = 48 < 64.8, for every form. **4707 and 4753 are impossible.**
+
+The 136 group is now 4 → 2. Left: 4612 (2·56 of 2^{1+6}_−.2⁴.A₅; open, see A6h) and 2×2.M₁₂ (1).

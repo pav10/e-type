@@ -1,0 +1,26 @@
+{
+ "family": "3^4.A6.D8 (= 3^4:CO4^-(3))",
+ "characters": {
+  "4707": "chi33 (60) + 2*chi5",
+  "4753": "chi34 (60) + 2*chi5"
+ },
+ "verdict": "both impossible",
+ "bound": "min L * min L^# <= (4/3) * gamma'(N)^2 * s_2 * |H|^(1/2) <= (4/3)*1*4*9 = 48 < 64.8",
+ "steps": [
+  "c = 9: L_p = A_p + B_p for p != 3 (B = L cap W, W = 2*chi5, inflated from D8)",
+  "min L <= min B, min L^# <= min P^#, P = pi_W(L); Theorem I for the pair B <= P with N = Z^2 (D8 rep), gamma'^2 = 1",
+  "p odd, p != 3: N/pN abs. irreducible, unique class: local index 1",
+  "p = 3: index = |H|^(1/2), H = P/B embeds in (A (x) Q_3/A)^K, K = ker chi5 = 3^4.A6; exponent 3 for all 144 3-local classes of each 60 => H = (N/3N)^a, a <= 2, index <= 9",
+  "p = 2: 8 D8-invariant lattices up to GL2(Q_2) (BFS terminates); min over classes {Z^2, D} of the spread <= 4"
+ ],
+ "scripts": [
+  "gap/a6_3a6_build.g",
+  "gap/a6_3a6_subs.g",
+  "gap/a6_3a6_run.g",
+  "gap/a6_3a6_d8.g"
+ ],
+ "outputs": [
+  "results/a6_3a6_glue3.txt",
+  "results/a6_3a6_d8_spreads.txt"
+ ]
+}

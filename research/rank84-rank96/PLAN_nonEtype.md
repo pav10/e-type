@@ -280,3 +280,10 @@ See results/a6_lattice_graph.md.
 - Split lattices: bound ≤ 42.7. Non-scalar glue normal form proved, but 54 975 length-1 glues make it infeasible.
 - Unimodular-slice sandwich: ≤ 85.3, not enough.
 - 4612 open. Needs S-dependent input.
+
+## A6i (1 Jan 2027): 3^4.A6.D8 (4707, 4753) killed
+
+- Pair form of Theorem I on B = L∩W ⊆ P = π_W(L), W = 2·χ5 (D8).
+- 3-adic glue exponent 3 on all 144 classes of each 60, so index ≤ 9. 2-adic spread ≤ 4.
+- Bound 48 < 64.8.
+- 136 group: 4 → 2 (4612, 2x2.M12).
