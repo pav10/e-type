@@ -1,0 +1,28 @@
+(dim End, dim socle) distribution: [ [ [ 1, 2 ], 2 ], [ [ 1, 4 ], 1 ], 
+  [ [ 1, 8 ], 1 ], [ [ 2, 2 ], 1 ], [ [ 2, 4 ], 1 ], [ [ 3, 1 ], 11 ], 
+  [ [ 3, 2 ], 8 ], [ [ 3, 4 ], 10 ], [ [ 3, 5 ], 13 ], [ [ 3, 8 ], 3 ], 
+  [ [ 4, 1 ], 11 ], [ [ 4, 2 ], 3 ], [ [ 4, 5 ], 9 ], [ [ 5, 1 ], 12 ], 
+  [ [ 5, 2 ], 1 ], [ [ 5, 3 ], 15 ], [ [ 5, 5 ], 4 ], [ [ 5, 6 ], 1 ], 
+  [ [ 5, 8 ], 1 ], [ [ 6, 2 ], 31 ], [ [ 7, 2 ], 4 ], [ [ 7, 6 ], 1 ] ]
+best [ 1, 24 ] [ 1, 2 ]
+2-adic distance distribution: [ [ 0, 144 ], [ 1, 10626 ], [ 2, 9646 ], 
+  [ 3, 320 ] ]  diameter 3
+classes at depth t(N0, Y) >= 2 (with Y scaled to contain N0 but not N0/2): 62
+split lattices: worst Theorem-I bound 128/3 = 42.66666666666666 at 
+[ 38, 117, 1 ]
+edges 390
+simple types: dims [ 1, 4, 4 ] End dims [ 1, 2, 1 ]
+edges per type [ [ 1, 336 ], [ 2, 10 ], [ 3, 44 ] ]
+same-type edge pairs 57661, non-scalar (NS) pairs 54975 (of which End = F2: 
+54934)
+    if vmin(G2) < 0 or ForAny([1..Length(G2)], i -> v2(G2[i][i]) < 1) then con\
+tinue; fi;   # even integral (2-adically)
+    Add(slices, [x, m, e, Collected(ed), List([1..n], c -> sv(c, globs[x]) + t\
+v(c, Yb))]);
+even integral slice types: 3600  exponent distribution 
+[ [ 2, 2 ], [ 3, 43 ], [ 4, 112 ], [ 5, 144 ], [ 6, 144 ], [ 7, 144 ], 
+  [ 8, 144 ], [ 9, 144 ], [ 10, 144 ], [ 11, 144 ], [ 12, 144 ], [ 13, 144 ], 
+  [ 14, 144 ], [ 15, 144 ], [ 16, 144 ], [ 17, 144 ], [ 18, 144 ], 
+  [ 19, 144 ], [ 20, 144 ], [ 21, 144 ], [ 22, 144 ], [ 23, 144 ], 
+  [ 24, 144 ], [ 25, 144 ], [ 26, 144 ], [ 27, 142 ], [ 28, 101 ], [ 29, 32 ] 
+ ]

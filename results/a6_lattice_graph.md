@@ -321,3 +321,25 @@ The two isotypic families need an M_2(ℚ) treatment. Steps 2 and 3 do not trans
 - **What would close it:** if every normalised L had exponent ≤ 2 over N₀⊕N₀, the spread would be ≤ 4, and the bound ≤ (4/3)·4·4 < 64.8 with no enumeration at all. Proving this needs a lifting-depth lemma for End_G(N₀/2^kN₀). Alternatively, the enumeration could be reduced modulo GL₂(ℤ₂).
 
 **136 group: … → 6 → 4.** What is left: 4612 (bound supported but not proved), 3^4.A6.D8 (2), 2×2.M12 (1).
+
+### 4612: the exponent-2 lemma is false; structure of the 2-adic problem (1 Jan 2027)
+
+Script: `gap/a6_iso_4612_structure.g`; output: `results/a6_iso_4612_structure.txt`.
+
+**The lemma is false.** 62 of the 144 classes Y can be scaled so that N₀ ⊆ Y, Y ⊉ ½N₀ and Y ⊄ ½N₀. Then Y ⊕ N₀ is normalised with exponent 4. So the spread with respect to a *fixed* N₀ is not bounded by 4; for Y ⊕ Y′ it is 2^{d(N₀,Y)+d(N₀,Y′)}.
+
+**Split lattices are harmless.**
+- The 2-adic class graph has diameter 3 (distance counts 0:144, 1:10626, 2:9646, 3:320).
+- Taking the minimum over all classes in Theorem I, every split lattice Y ⊕ Y′ has bound ≤ 128/3 ≈ 42.7 < 64.8 (using LLL upper bounds for γ′²).
+- So the right statement is "some class is close to L", not "N₀ is".
+
+**Non-scalar glue normal form (proved).**
+1. Choose a basis of ℚ₂² minimising the glue order [P₁:X₁], where X_i are the slices and P_i the projections. Then the glue φ: P₁/X₁ ≅ P₂/X₂ is induced by no scalar 2^k on any sub-glue. Otherwise e₁ ↦ e₁ + c·e₂ would enlarge the slice.
+2. This property passes to sub-glues. So all L arise from a BFS over non-scalar glues, starting from the split lattices with both slices fixed, and the enumeration is complete once a level is empty.
+3. **In practice** there are 54 975 non-scalar length-1 glues (out of 57 661 same-type edge pairs; simple types of dimension 1, 4, 4), so this BFS is not feasible.
+
+**Unimodular-slice sandwich (proved, too weak).** L₂ is unimodular, so π_w(L) = L_w^#. Hence A ⊕ B ⊆ L ⊆ A^# ⊕ B^#, where A = L_w and B = L_{w⊥}, with glue ≅ D(A) ≅ D(B).
+- Every even integral slice has discriminant exponent ≥ 4.
+- Even the best slice types (exponent 4) give a worst bound of 256/3 ≈ 85.3 > 64.8.
+
+**Status.** 4612 stays open. Theorem I plus purely local class data doesn't settle it. What is needed is input that depends on S (the binary form), or a sharper glue estimate than the sandwich.

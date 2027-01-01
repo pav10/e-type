@@ -273,3 +273,10 @@ See results/a6_lattice_graph.md.
 - 3080 and 4522 are dead (worst bound 64 < 64.8).
 - 4612: bound ≤ 21.3 on ~12k lattices. Closing it needs an exponent-≤2 lemma or a GL2(Z_2)-orbit enumeration.
 - 136 group: 6 → 4.
+
+## A6h (1 Jan 2027): 4612, the exponent-2 lemma
+
+- The lemma is false (62 classes give exponent-4 normalised lattices).
+- Split lattices: bound ≤ 42.7. Non-scalar glue normal form proved, but 54 975 length-1 glues make it infeasible.
+- Unimodular-slice sandwich: ≤ 85.3, not enough.
+- 4612 open. Needs S-dependent input.
