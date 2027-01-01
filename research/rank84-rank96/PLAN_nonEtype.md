@@ -266,3 +266,10 @@ See results/a6_lattice_graph.md.
 - 3080 ~ 4522 (isotypic) remain.
 - 136 group: 7 → 6.
 - Next: an isotypic (M_2(Q)) method for 3080/4522 and 4612, or the 3^4.A6.D8 / 2x2.M12 families.
+
+## A6g (1 Jan 2027): isotypic method
+
+- Theorem I: min L·min L^# ≤ (4/3)·γ'(N)²·[Λ_out:Λ_in]. The index is q-local, so it reduces to a finite BFS at the one prime with several lattice classes.
+- 3080 and 4522 are dead (worst bound 64 < 64.8).
+- 4612: bound ≤ 21.3 on ~12k lattices. Closing it needs an exponent-≤2 lemma or a GL2(Z_2)-orbit enumeration.
+- 136 group: 6 → 4.

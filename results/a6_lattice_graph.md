@@ -279,3 +279,44 @@ None of these factors occurs in any other constituent of these characters. A fac
 - 2×2.M12: 1.
 
 The two isotypic families need an M_2(ℚ) treatment. Steps 2 and 3 do not transfer, since there is no ε-twist between equal constituents.
+
+## Isotypic method (1 Jan 2027): 3080 and 4522 eliminated; 4612 partial
+
+**Setting.** χ is rational and absolutely irreducible, the character is 2χ, V = W⊗ℚ², and the forms are F⊗S. For a G-lattice N ⊂ W:
+- Λ_in(N, L) = {w : N⊗w ⊆ L};
+- Λ_out(N, L) = the least M with L ⊆ N⊗M.
+
+**Theorem I.** For every G-lattice N ⊂ W,
+
+  min L · min L^# ≤ (4/3) · γ′(N)² · [Λ_out(N, L) : Λ_in(N, L)],  where γ′(N)² = min N · min N^#.
+
+*Proof.*
+1. N⊗Λ_in ⊆ L gives min L ≤ min N · min Λ_in, using pure tensors.
+2. L ⊆ N⊗Λ_out gives L^# ⊇ N^#⊗Λ_out^#, so min L^# ≤ min N^# · min Λ_out^#.
+3. By Hermite in dimension 2, min Λ_in · min Λ_out^# ≤ (4/3)·(det Λ_in / det Λ_out)^{1/2} = (4/3)·[Λ_out : Λ_in]. ∎
+
+**Properties of the index.**
+- It is form-free and depends only on the class of N.
+- It is 1 at every prime p where W_p has one lattice class and N/pN is absolutely irreducible, because then L_p = N_p⊗Λ_p.
+- So it is a purely q-local invariant of L_q, where q is the remaining prime.
+
+**Enumeration.**
+- Up to GL₂(ℚ_q) we may assume Λ_in(N₀, L) = ℤ_q².
+- Every such L contains N₀⊕N₀, and it is reached by a BFS through simple overlattices. Intermediate lattices stay normalised, and each step is a minimal submodule of L/qL (`gap/a6_iso_bfs.g`).
+- The target needs min L · min L^# ≥ 18 · 18/5 = 64.8.
+
+**3080 = 2·24 of 2.(A6×A6).2² (and 4522, its ε-twist).**
+- q = 3. At 2 and 5 there is one class, and the reductions are absolutely irreducible (MeatAxe).
+- The BFS terminates with 82 normalised lattices, with counts 1, 8, 18, 16, 17, 8, 14 by composition length.
+- The class γ′² values are 16/3, 16, 16, 16/3, 16, 16.
+- max over L of min over c of (4/3)·γ′_c²·spread_c = **64** < 64.8. The worst case is (4/3)·(16/3)·9.
+- **3080 and 4522 are impossible.**
+- Remark: the bound comes out at exactly n = 64.
+
+**4612 = 2·56 of 2^{1+6}_-.2^4.A5.**
+- q = 2, with 144 classes (γ′² from 1 to 16). At 3 and 5 there is one class, and the reductions are absolutely irreducible.
+- The BFS does not close within hours: level counts 1, 15, 155, 450, 879, 1017, 1585, 3006, 4897, ...
+- Over all ~12 000 lattices of composition length ≤ 8, the bound is ≤ 64/3 ≈ 21.3, a margin of 3×. The spread with respect to N₀ never exceeds 4 (`results/a6_iso_4612_spreads_partial.txt`).
+- **What would close it:** if every normalised L had exponent ≤ 2 over N₀⊕N₀, the spread would be ≤ 4, and the bound ≤ (4/3)·4·4 < 64.8 with no enumeration at all. Proving this needs a lifting-depth lemma for End_G(N₀/2^kN₀). Alternatively, the enumeration could be reduced modulo GL₂(ℤ₂).
+
+**136 group: … → 6 → 4.** What is left: 4612 (bound supported but not proved), 3^4.A6.D8 (2), 2×2.M12 (1).
