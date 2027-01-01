@@ -357,3 +357,22 @@ Character: χ₃₃ or χ₃₄ (degree 60, faithful), plus 2·χ₅. Here χ₅
 3. **Conclusion.** min L·min L^# ≤ (4/3)·4·9 = 48 < 64.8, for every form. **4707 and 4753 are impossible.**
 
 The 136 group is now 4 → 2. Left: 4612 (2·56 of 2^{1+6}_−.2⁴.A₅; open, see A6h) and 2×2.M₁₂ (1).
+
+## A6j: 2×2.M12, i.e. 4660 (1 Jan 2027). Killed.
+
+Character: 20a + 20b + 12a + 12b, with constituents χ₃₁(+χ₃₃), χ₃₂(+χ₃₄), χ₃₅, χ₃₆. G = C₂ × 2.M12, built from the perfect group library (`gap/a6_m12_build.g`); its table matches the library.
+- **Theorem G alone** (`gap/a6_m12_run.g`, `results/a6_m12_thmG.json`): 10 classes for each 12, c = 16. It doesn't kill; the survivors have min 32 or 160.
+- **Setup** (`gap/a6_m12_glue.g`, `gap/a6_m12_brauer.g`):
+  - The central element z₂ is +1 on X = 20a ⊕ 12a and −1 on Y = 20b ⊕ 12b.
+  - The X|Y glue has exponent 2, and glue inside X or Y has exponent 8. There is no odd glue.
+  - The 10s have field ℚ(√−2), where 5 is inert, so every piece is 5-adically homogeneous. Hence exactly one 12 and one 20 are 5-modular.
+  - Mod 2: the 20s have only 10-dim composition factors, and the 12s are 1 + 1 + 10.
+- **Case A1: both 5-modular pieces on one side (say X).** L_Y is even with det 2^k, k ≤ 32, so min L_Y ≤ 2γ₃₂ ≤ 9.94 < 18.
+- **Case A2: 12a and 20b are 5-modular** (the mirror case is symmetric). L_X has det 2^k·5¹², and Hermite gives min ≤ 17.78 unless k = 32.
+  - So k = 32, and L′ = L_X/√2 is integral, 2-unimodular, with min ≥ 9. Hence D(L′_20a) ≅ D(L′_12a) as G-modules.
+  - Each layer of this glue has dimension 0 or 10 (only 10-dim factors, rank ≤ 12), and the exponent is ≤ 8. So |D| = 2^h with h ∈ {0, 10, 20, 30}.
+  - Hermite on L′_20a (det 2^h, min ≥ 9) needs h ≥ 27.09, so h = 30 and D ≅ (ℤ/8)¹⁰.
+  - The 12a class would then need 2-adic elementary divisors (1, 1, 8¹⁰) up to scale. None of the 10 classes of either 12 has this; all relative exponents are 0 or 1.
+- **Bounds and certificate.** Hermite bounds are Cohn–Elkies Table 3 (+10⁻⁵). Certificate script: `scripts/a6_m12_kill.py`, output `results/a6_m12_verdict.json`.
+
+**The 136 group is now 2 → 1. Only 4612 is left** (2·56 of 2^{1+6}_−.2⁴.A₅, open; see A6h).

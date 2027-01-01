@@ -287,3 +287,10 @@ See results/a6_lattice_graph.md.
 - 3-adic glue exponent 3 on all 144 classes of each 60, so index ≤ 9. 2-adic spread ≤ 4.
 - Bound 48 < 64.8.
 - 136 group: 4 → 2 (4612, 2x2.M12).
+
+## A6j (1 Jan 2027): 2x2.M12 (4660) killed
+
+- The z2 eigenspaces X, Y (glue exponent 2) plus 5-adic homogeneity place one 12 and one 20 as the 5-modular pieces.
+- Hermite kills the case where both sit on one side.
+- Otherwise k = 32 forces L_X/√2 to be 2-unimodular. The 10-dim mod-2 factors force D = (Z/8)^10, a 2-adic shape no 12-class has.
+- 136 group: 2 → 1 (only 4612).

@@ -161,5 +161,8 @@ if __name__ == '__main__':
     elif sys.argv[1] == '--d10':
         R = 'research/rank84-rank96/routeA/'
         run_family(R + 'a6_d10_lattices.jsonl.gz', R + 'a6_d10_c.txt', 'd10_', 'results/a6_d10_verdict.json')
+    elif sys.argv[1] == '--m12':
+        R = 'research/rank84-rank96/routeA/'
+        run_family(R + 'a6_m12_lattices.jsonl', R + 'a6_m12_c.txt', 'm12_', 'results/a6_m12_thmG.json')
     else:
         main_old()
