@@ -395,3 +395,21 @@ Scripts: `scripts/a6_iso_4612_conductor.py`, `scripts/a6_iso_4612_gamma.py` (cla
   The γ′² distribution over the 144 classes is unchanged: 1:1, 2:4, 4:25, 6:20, 8:42, 9:10, 12:20, 16:22.
 - **Resulting bound:** min L·min L^# ≤ (4/3)·γ′²·4^m = 85.3 (class 50 or class 1) against the 64.8 needed. That is one power of 2 short.
 - **What would close it.** It is enough to exclude the extreme case Λ_in(N₅₀, L) = 8·Λ_out(N₅₀, L), i.e. spread exactly 64 at class 50. Every other spread at class 50 is ≤ 32, giving a bound ≤ 42.7. This is a finite question about Γ-submodules of (N₅₀/8N₅₀)² that generate over End(N₅₀) and contain no 4·(N₅₀ ⊗ w̄). The same question at class 1 (excluding spread 16) would also suffice.
+
+### 4612 killed (1 Jan 2027): spread ≤ 16 at class 50
+
+Scripts: `scripts/a6_iso_4612_layers.py`, `gap/a6_iso_4612_n2subs.g`, `scripts/a6_iso_4612_exclude.py`. Outputs: `results/a6_iso_4612_verdict.json`, `routeA/a6_iso_4612_n2subs.txt`.
+
+Setup: N = N₅₀, the unique class with γ′(N)² = 1 exactly (min N = 491520, min N^# = 1/491520). Γ is the image of ℤ₂G in R = End(N) ≅ M₃₂(ℤ₂), and T_j = {y ∈ R : 2^j y ∈ Γ}. Their reductions mod 2 have dimensions 404, 632, 984, 1024 for j = 0, 1, 2, 3. In particular T̄₃ = R̄, so 8R ⊆ Γ.
+
+**Lemma.** Every G-lattice L in W⊗ℚ₂² has Λ_in(N, L) ⊇ 4·Λ_out(N, L).
+
+**Proof.**
+1. Normalise Λ_out = ℤ₂² and put M̃ = N⊗ℤ₂². Then RL = M̃ and 8M̃ ⊆ L. Also 4T₂ ⊆ Γ, so L ⊇ 4T₂L + 8M̃.
+2. L̄ = (L + 2M̃)/2M̃ is a Γ̄-submodule of N̄² that lies in no line N̄⊗w̄ (otherwise Λ_out ⊆ ℤw + 2ℤ²).
+3. N̄ has a 1-dim socle and 19 submodules. N̄² has 1009 submodules: 954 admissible, of which 25 are minimal admissible.
+4. For each of the 25 minimal admissible V, T̄₂·V = N̄². Hence T₂L + 2M̃ = M̃ and 4M̃ ⊆ L. ∎
+
+**Conclusion.** Theorem I gives min L·min L^# ≤ (4/3)·1·16 = 64/3 ≈ 21.3 < 64.8. **4612 is impossible.** This replaces the failed exponent-2 lemma: the right statement is about T₂ acting on the mod-2 reduction, for one well-chosen class.
+
+**The 136 group is now 1 → 0. All 136 characters without 1-dimensional constituents are eliminated.**

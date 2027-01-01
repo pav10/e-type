@@ -294,3 +294,10 @@ See results/a6_lattice_graph.md.
 - Hermite kills the case where both sit on one side.
 - Otherwise k = 32 forces L_X/√2 to be 2-unimodular. The 10-dim mod-2 factors force D = (Z/8)^10, a 2-adic shape no 12-class has.
 - 136 group: 2 → 1 (only 4612).
+
+## A6k (1 Jan 2027): 4612 killed; the 136 group is done
+
+- Class 50 (γ'^2 = 1): T_2 = {y : 4y in Γ}, with T̄_2 of dimension 984.
+- T̄_2 V = N̄^2 for all 25 minimal admissible submodules V of N̄^2, so Λ_in ⊇ 4Λ_out for every lattice.
+- Bound 64/3 < 64.8.
+- All 136 characters without 1-dim constituents are eliminated. Next: the 2590 survivors with 1-dim constituents.

@@ -1,0 +1,18 @@
+{
+ "class": 50,
+ "gamma_prime_sq": 1,
+ "conductor_m": 3,
+ "dims_Tbar": {
+  "0": 404,
+  "1": 632,
+  "2": 984,
+  "3": 1024
+ },
+ "submodules_Nbar2": 1009,
+ "admissible": 954,
+ "minimal_admissible": 25,
+ "all_pass": true,
+ "spread_bound": 16,
+ "theorem_I_bound": "64/3",
+ "verdict": "4612 impossible"
+}
