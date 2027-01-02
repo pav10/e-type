@@ -10,5 +10,5 @@ G := Group(Concatenation(GeneratorsOfGroup(D), [(n+1, n+2, n+3), out * (n+1, n+2
 Print("|G| = ", Size(G), "\n");
 tG := CharacterTable(G); tL := CharacterTable("(3xU4(2)):2");
 trn := TransformingPermutationsCharacterTables(tG, tL); Print("table match: ", trn <> fail, "\n");
-PrintTo("/tmp/claude-0/s/163932664219/scratchpad/a9/g_3u42.g", "GGENS := ", GeneratorsOfGroup(G), ";\n");
+PrintTo("/home/user/e-type/research/rank84-rank96/routeA/a7_group_3u42.g", "GGENS := ", GeneratorsOfGroup(G), ";\n");
 QUIT;
