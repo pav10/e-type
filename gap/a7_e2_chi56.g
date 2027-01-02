@@ -1,0 +1,18 @@
+LoadPackage("ctbllib"); Read("/home/user/e-type/gap/a6_lattice_graph.g"); Read("/home/user/e-type/research/rank84-rank96/routeA/a7_group_e2.g");
+G := Group(GGENS); tG := CharacterTable(G); tL := CharacterTable("2^(1+6)_-.2^4.A5"); irr := Irr(tL);
+trn := TransformingPermutationsCharacterTables(tG, tL);
+ccG := ConjugacyClasses(tG); ccL := List([1..Length(irr)], i -> ccG[i^(trn.columns^-1)]);
+OnG := k -> Permuted(ValuesOfClassFunction(irr[k]), trn.columns^-1);
+ClassOf := function(x) return PositionProperty(ccL, C -> x in C); end;
+Zc := Centre(G); Print("centre ", Size(Zc), "\n");
+reps := List(ConjugacyClassesSubgroups(G), Representative);
+reps := Filtered(reps, U -> not IsSubgroup(U, Zc) and Index(G, U) <= 5000); SortBy(reps, U -> Index(G, U));
+Print(Length(reps), " candidate subgroups\n");
+PC := function(U) local v, c; v := List(irr, x -> 0); for c in ConjugacyClasses(U) do v[ClassOf(Representative(c))] := v[ClassOf(Representative(c))] + Size(c); od; return v; end;
+q := First([1..Length(reps)], j -> PC(reps[j]) * ValuesOfClassFunction(irr[56]) / Size(reps[j]) = 1);
+Print("multiplicity-one subgroup index ", Index(G, reps[q]), "\n");
+hom := FactorCosetAction(G, reps[q]);
+md := LGModule(G, ConjugacyClasses(tG), OnG(56), [1..Index(G, reps[q])], function(x, g) return x^Image(hom, g); end);
+Print("dim ", md.dim, " traces ok ", List(GGENS, g -> irr[56][ClassOf(g)]) = List(md.mats, TraceMat), "\n");
+AppendTo("/home/user/e-type/research/rank84-rank96/routeA/a7_86/mats_e2.txt", 56, "|", md.mats, "\n");
+QUIT;

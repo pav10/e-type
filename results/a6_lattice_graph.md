@@ -503,3 +503,44 @@ All 214 subgroup-level survivors of (3×U4(2)):2 are killed. Three new tools did
 - (3×2.U4(2)):2: 8
 - 2^(1+6)_−.2^4.A5: 8
 - 2^6.U4(2)(.2), 2^6:U4(2).2, P50: 10
+
+### A7: the last 86 (2 Jan 2027): 82 killed, 4 open
+
+**Concrete groups** (`gap/a7_build_86.g`, checked against the library tables; stored in `routeA/a7_group_*.g`):
+
+| group | construction |
+|---|---|
+| 2^6:U4(2).2 | affine 2^6:GO^-(6,2) |
+| 2^6.U4(2), P50 | PerfectGroup(1658880, 2) and PerfectGroup(1658880, 1) |
+| 2^6.U4(2).2 | index-2 subgroup of N_{S54}(2^6.U4(2)) |
+| 3^4:(M10×2) | 3^4:(M10 × ⟨−I⟩); the earlier failure was taking ×2 as a direct factor |
+| 2^(4+6):(A5×3):2 | a maximal subgroup of PrimitiveGroup(416, 4) = G2(4).2 |
+
+**Integral forms.**
+- `gap/a7_prep_modules.g`: multiplicity-one coset actions, plus max order and exponent of (W/N)^λ over the p-local lattices N.
+- `gap/a7_faithful_modules.g` and `gap/a7_e2_chi56.g`: faithful constituents, from subgroups that avoid the central involution.
+- LGModule matrices form an *anti*-homomorphism (m_g m_h = m_{hg}). This does not affect annihilators or invariant lattices, but it matters when restricting to a subgroup.
+
+**Killed:**
+
+| group | killed | argument |
+|---|---|---|
+| 2^6 family (2^6:U4(2).2, 2^6.U4(2), 2^6.U4(2).2, P50) | 10/10 | λ + 27 + 36 with λ of multiplicity 1, so H is cyclic and h ≤ 2^{Σ exponents} ≤ 16 < 18 (split criterion) |
+| 3^4:(M10×2) | 48/48 | the annihilator ignores multiplicities: 2-glue only between distinct linears (exact over G/G'); 3-glue only with the 60-dim, bounded by its lattice exponents and orders |
+| (3×2.U4(2)):2 | 8/8 | exact annihilator including the faithful 8-dims (the (1+z) bound alone was one power of 2 short); order bound at 3, where the faithful constituents contribute 0; binary check |
+| 2^(4+6):(A5×3):2 | 12/12 | see below |
+| 2^(1+6)_−.2^4.A5 | 4/8 | central-involution bound on the faithful χ56 plus exact annihilator on the rest |
+
+Details for 2^(4+6):(A5×3):2:
+- Take S = the O_2-trivial part (both linears and χ3, d = 4).
+- The sum over O_2 (which is 1024) kills the 60-dim, so there is no glue at 3 or 5.
+- At 2, restrict to U ≤ K = ker χ3, with |U| = 10240. The 60-dim splits over U as 3 × 20, and the exact annihilator over ℤU gives exponent ≤ 4 for each of χ29–χ32 (`scripts/a7_a5x3_usub.py` → `results/a7_a5x3_usub.txt`).
+- So |H| ≤ 4^4 and γ_4²·|H|^{1/2} = 32 < 64.8.
+
+Verdicts: `results/a7_86_verdict.json`; evaluators: `scripts/a7_eval_lambda.py`, `scripts/a7_eval_central.py`.
+
+**Open: 4600, 4603, 4606, 4609** (2^(1+6)_−.2^4.A5, character 32 + 16 + 10 + 5 + λ).
+- The exact annihilator gives m_S = 24 including χ56, so the split criterion forces h = 24, B = ℤb with b·b ∈ {24, 120}, and H ≅ ℤ/24 with λ-action.
+- The z-splitting argument (L_± = L ∩ V^{±z} are 2-elementary and D_+ ≅ D_−) would kill these if the trivial module were not a composition factor of χ56 mod 2. It is, with multiplicity 8, so the argument doesn't close.
+
+**Status: 2538 of 2542 characters with linear constituents eliminated.** The 133 characters without linear constituents were eliminated in A5–A6. So Route A is down to these four characters.

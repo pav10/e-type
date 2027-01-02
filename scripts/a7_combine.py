@@ -18,7 +18,7 @@ for f in ['results/a7_glue_rank.txt'] + sorted(glob.glob('results/a7_sub_*.txt')
             if split_killed(d, logH): split.add(i)
             b = g2(d) * math.exp(2 * logH / d)
             if b < best.get(i, (1e99,))[0]: best[i] = (b, f, S, d, c, res)
-ann = {int(i) for i, v in json.load(open('results/a7_3u42_verdict.json')).items() if v[0] == 'KILLED'}
+ann = {int(i) for f in ('results/a7_3u42_verdict.json', 'results/a7_86_verdict.json') for i, v in json.load(open(f)).items() if v[0] == 'KILLED'}
 dead = {i for i in best if best[i][0] < 64.8} | split | ann
 C = collections.Counter(table.values()); K = collections.Counter(table[i] for i in dead)
 for t in C: print('%5d  killed %5d  %s' % (C[t], K[t], t))

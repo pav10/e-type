@@ -1,0 +1,1014 @@
+{
+"4639": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 3,
+"3": 0,
+"5": 0
+}
+]
+],
+"4642": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 2,
+"3": 0,
+"5": 0
+}
+]
+],
+"4643": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 3,
+"3": 0,
+"5": 0
+}
+]
+],
+"4644": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 3,
+"3": 0,
+"5": 0
+}
+]
+],
+"4645": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 2,
+"3": 0,
+"5": 0
+}
+]
+],
+"4656": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 2,
+"3": 0,
+"5": 0
+}
+]
+],
+"4657": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 4,
+"3": 0,
+"5": 0
+}
+]
+],
+"4658": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 4,
+"3": 0,
+"5": 0
+}
+]
+],
+"4659": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 2,
+"3": 0,
+"5": 0
+}
+]
+],
+"4755": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4756": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4757": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+3,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4759": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+10,
+3,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4760": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4761": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4762": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+3,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4763": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4764": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4765": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4766": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4767": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4768": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+4,
+"split",
+{
+"2": 0,
+"3": 2,
+"5": 0
+}
+]
+],
+"4770": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4771": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4773": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+10,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4774": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+1,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4775": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4776": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4777": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4778": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4780": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4782": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4783": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4784": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4787": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4790": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+10,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4791": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+2,
+"split",
+{
+"2": 2,
+"3": 2,
+"5": 0
+}
+]
+],
+"4792": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+9,
+3,
+"split",
+{
+"2": 1,
+"3": 2,
+"5": 0
+}
+]
+],
+"4794": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4795": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4796": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4797": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4798": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4799": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4800": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4801": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+3,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4802": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+2,
+3,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4805": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4806": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4808": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4809": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4810": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4811": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4812": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 1,
+"3": 1,
+"5": 0
+}
+]
+],
+"4815": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4817": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4818": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+2,
+"split",
+{
+"2": 2,
+"3": 1,
+"5": 0
+}
+]
+],
+"4829": [
+"KILLED",
+"lambda-isotypic annihilator/order bound",
+[
+1,
+1,
+"split",
+{
+"2": 4,
+"3": 0,
+"5": 0
+}
+]
+],
+"18": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+1,
+2,
+"binary",
+18
+]
+],
+"19": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+1,
+"split",
+12
+]
+],
+"20": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+2,
+"split",
+6
+]
+],
+"24": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+2,
+"binary",
+18
+]
+],
+"26": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+1,
+2,
+"binary",
+18
+]
+],
+"27": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+1,
+"split",
+12
+]
+],
+"28": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+2,
+"split",
+6
+]
+],
+"32": [
+"KILLED",
+"exact annihilator incl. faithful",
+[
+2,
+2,
+"binary",
+18
+]
+],
+"4601": [
+"KILLED",
+"annihilator + central involution",
+[
+13,
+1,
+"split",
+8
+]
+],
+"4602": [
+"KILLED",
+"annihilator + central involution",
+[
+1,
+1,
+"split",
+8
+]
+],
+"4607": [
+"KILLED",
+"annihilator + central involution",
+[
+13,
+1,
+"split",
+8
+]
+],
+"4608": [
+"KILLED",
+"annihilator + central involution",
+[
+1,
+1,
+"split",
+8
+]
+],
+"4622": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4623": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4624": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4626": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4627": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4628": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4630": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4631": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4632": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4634": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4635": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4636": [
+"KILLED",
+"S = O_2-trivial part (d=4); v_2 <= 2 via subgroup U of order 10240; |H| <= 4^4",
+null
+],
+"4600": [
+"open",
+"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+null
+],
+"4603": [
+"open",
+"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+null
+],
+"4606": [
+"open",
+"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+null
+],
+"4609": [
+"open",
+"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+null
+]
+}

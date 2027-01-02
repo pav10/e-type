@@ -1,0 +1,6 @@
+PARI stack size set to 6000000000 bytes, maximum size set to 6000001024
+PARI stack size set to 4000000000 bytes, maximum size set to 6000001024
+29 pieces (29048, 29054, 29057) single [2, 2, 2] v_2 <= 2
+30 pieces (30048, 30054, 30057) single [2, 2, 2] v_2 <= 2
+31 pieces (31048, 31050, 31061) single [2, 2, 2] v_2 <= 2
+32 pieces (32048, 32050, 32061) single [2, 2, 2] v_2 <= 2
