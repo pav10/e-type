@@ -301,3 +301,17 @@ See results/a6_lattice_graph.md.
 - T̄_2 V = N̄^2 for all 25 minimal admissible submodules V of N̄^2, so Λ_in ⊇ 4Λ_out for every lattice.
 - Bound 64/3 < 64.8.
 - All 136 characters without 1-dim constituents are eliminated. Next: the 2590 survivors with 1-dim constituents.
+
+## A7 outcome (2 Jan 2027)
+
+The A4 stop rule is met: every surviving character of the 837 screened groups (order 10^5–10^13) is eliminated. Caveat: the 135 two- and three-local tables with truncated character enumeration are not covered. Details are in results/a6_lattice_graph.md, sections A5–A7.
+
+New theoretical tools from A7:
+- annihilator glue lemma
+- 5-modular split criterion
+- order bound
+- binary check
+- central-involution and O_p-twisted projections
+- subgroup restriction of the annihilator
+
+Next: C1 (route C cap), and the 135 truncated local tables.

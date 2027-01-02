@@ -992,23 +992,23 @@ null
 null
 ],
 "4600": [
-"open",
-"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+"KILLED",
+"S = lambda + lambda(x)chi5 (d=6), odd glue 0 (Q-twisted projection), |H_S| <= h_lambda * 2^(5*2) <= 2^13 < 12755 (split)",
 null
 ],
 "4603": [
-"open",
-"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+"KILLED",
+"S = lambda + lambda(x)chi5 (d=6), odd glue 0 (Q-twisted projection), |H_S| <= h_lambda * 2^(5*2) <= 2^13 < 12755 (split)",
 null
 ],
 "4606": [
-"open",
-"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+"KILLED",
+"S = lambda + lambda(x)chi5 (d=6), odd glue 0 (Q-twisted projection), |H_S| <= h_lambda * 2^(5*2) <= 2^13 < 12755 (split)",
 null
 ],
 "4609": [
-"open",
-"h = 24 forced (m_S = 24 exact); B = Zb, b.b in {24,120}",
+"KILLED",
+"S = lambda + lambda(x)chi5 (d=6), odd glue 0 (Q-twisted projection), |H_S| <= h_lambda * 2^(5*2) <= 2^13 < 12755 (split)",
 null
 ]
 }

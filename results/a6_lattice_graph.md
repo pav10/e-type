@@ -544,3 +544,23 @@ Verdicts: `results/a7_86_verdict.json`; evaluators: `scripts/a7_eval_lambda.py`,
 - The z-splitting argument (L_± = L ∩ V^{±z} are 2-elementary and D_+ ≅ D_−) would kill these if the trivial module were not a composition factor of χ56 mod 2. It is, with multiplicity 8, so the argument doesn't close.
 
 **Status: 2538 of 2542 characters with linear constituents eliminated.** The 133 characters without linear constituents were eliminated in A5–A6. So Route A is down to these four characters.
+
+### A7: the last four killed (2 Jan 2027). Route A screen exhausted.
+
+These are 4600, 4603, 4606 and 4609 in 2^(1+6)_−.2^4.A5, with character 32 + 16 + 10 + 5′ + λ and 5′ = λ ⊗ χ5 (so χ17 = χ13 ⊗ χ5).
+- **Setup.** Let Q = O_2 (order 2048). By Clifford, only λ and λ ⊗ χ5 contain λ|_Q on restriction to Q. So V_S = V_λ ⊕ V_5′ is the λ|_Q-isotypic part.
+- **No odd glue.** (1/|Q|)·Σ_q λ(q)^{−1} q is p-integral for odd p, acts as 1 on V_S and as 0 on the rest. Hence H_S is a 2-group.
+- **Bounding the 2-group.**
+  - L ∩ V_S ⊇ (L∩V_λ) ⊕ (L∩V_5′) and π_S(L) ⊆ π_λ(L) ⊕ π_5′(L), so |H_S| ≤ h_λ·|H_5′|.
+  - h_λ has 2-part ≤ 8, because m_λ = 24 exactly.
+  - |H_5′| ≤ 2^{5·v}, where v = v_2(5′, rest) = 2 is the exact annihilator exponent (`scripts/a7_e2_last4.py` → `results/a7_e2_last4.txt`).
+  - So |H_S| ≤ 2^13.
+- **Kill.** The split criterion at d = 6 needs |H| ≥ 12755. (The exponent for V_S as a whole is 3, which alone would only give 2^18.)
+
+**Result of the A4–A7 screen: all 2542 + 133 surviving characters are eliminated (status: `results/a7_status.json`).**
+
+Scope of the statement. No extremal 5-modular lattice of rank 64 (det 5^32, min 18) admits a faithful action of any of the 837 ctbllib groups of order 10^5–10^13 screened in A3/A4, through any of its 10 575 admissible 64-dimensional characters. Two caveats:
+- The 135 two- and three-local tables where the character enumeration was truncated are not covered.
+- Groups outside the library, and orders below 10^5, are not covered.
+
+By the plan's stop rule, the next step is C1.
