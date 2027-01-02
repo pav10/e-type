@@ -315,3 +315,7 @@ New theoretical tools from A7:
 - subgroup restriction of the annihilator
 
 Next: C1 (route C cap), and the 135 truncated local tables.
+
+## A8 (2 Jan 2027): the 135 truncated tables
+
+A new enumerator makes the character enumeration complete on all 135 tables. With the new 5-adic lemma, 122 are eliminated and 13 remain open. Details: results/a8_truncated135.md.
